@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>X AI 资讯速递 · xainews · AI HOT</title>
+<meta name="description" content="X（Twitter）AI 资讯每日扫描归档：近三日新增书签、为你推荐、正在关注与通知的结构化速递。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI HOT · X AI 资讯速递">
+<meta property="og:title" content="X AI 资讯速递 · xainews · AI HOT">
+<meta property="og:description" content="X（Twitter）AI 资讯每日扫描归档：近三日新增书签与信息流的结构化速递。">
+<meta property="og:url" content="https://linus-code.github.io/ai-hot-briefing/xainews/index.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="X AI 资讯速递 · xainews · AI HOT">
+<meta name="twitter:description" content="X（Twitter）AI 资讯每日扫描归档。">
+<style>
+  :root {
+    --bg:#ffffff; --bg2:#fafafa; --card:#ffffff; --border:#e7e7ea;
+    --text:#18181b; --muted:#52525b; --faint:#a1a1aa; --accent:#2563eb;
+    --shadow:0 1px 3px rgba(0,0,0,.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg:#0c0c0f; --bg2:#141418; --card:#16161a; --border:#26262c;
+      --text:#f4f4f5; --muted:#a1a1aa; --faint:#71717a; --accent:#3b82f6;
+      --shadow:0 1px 3px rgba(0,0,0,.4);
+    }
+  }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html,body { height:100%; }
+  body {
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    background:var(--bg); color:var(--text); line-height:1.6; -webkit-font-smoothing:antialiased;
+    display:flex; flex-direction:column;
+  }
+  header {
+    flex:none; display:flex; align-items:center; justify-content:space-between; gap:12px;
+    padding:10px 16px; min-height:52px; background:var(--card); border-bottom:1px solid var(--border);
+  }
+  .brand { display:flex; align-items:center; gap:10px; min-width:0; }
+  .brand .mark { width:6px; height:18px; border-radius:3px; background:var(--accent); flex:none; }
+  .brand h1 { font-size:15px; font-weight:650; letter-spacing:-.01em; white-space:nowrap; }
+  .brand .sub { font-size:12px; color:var(--faint); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  header .nav { display:flex; gap:14px; }
+  header .nav a { font-size:12.5px; color:var(--accent); text-decoration:none; white-space:nowrap; }
+  header .nav a:hover { text-decoration:underline; }
+  main { flex:1; min-height:0; display:flex; }
+  .viewer-wrap { flex:1; min-width:0; min-height:0; }
+  iframe { width:100%; height:100%; border:0; background:var(--card); display:block; }
+  aside {
+    width:300px; flex:none; background:var(--card); border-left:1px solid var(--border);
+    padding:14px 12px; overflow:auto;
+  }
+  .aside-head { font-size:12px; font-weight:700; color:var(--faint); text-transform:uppercase;
+    letter-spacing:.5px; margin-bottom:10px; padding:0 6px; }
+  ul { list-style:none; display:flex; flex-direction:column; gap:3px; }
+  li a { display:block; padding:8px 11px; border-radius:8px; text-decoration:none; color:var(--text);
+    font-size:14px; border:1px solid transparent; transition:background .12s; }
+  li a:hover { background:var(--bg2); }
+  li a.active { background:var(--accent); color:#fff; }
+  li a .d { display:block; font-family:"SF Mono",ui-monospace,monospace; font-size:11px; color:var(--faint); }
+  li a .n { display:block; font-size:13px; line-height:1.45; margin-top:2px; }
+  li a.active .d { color:rgba(255,255,255,.85); }
+  .picker { display:none; }
+  @media (max-width:820px) {
+    header { min-height:46px; padding:8px 12px; }
+    .brand h1 { font-size:13.5px; }
+    .brand .sub, header .nav { display:none; }
+    main { flex-direction:column; }
+    .picker { display:block; flex:none; width:100%; padding:10px 36px 10px 14px; font-size:14px;
+      font-family:inherit; color:var(--text); background-color:var(--card); border:0;
+      border-bottom:1px solid var(--border); -webkit-appearance:none; appearance:none; cursor:pointer;
+      background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);
+      background-position:calc(100% - 18px) 50%,calc(100% - 13px) 50%; background-size:5px 5px,5px 5px; background-repeat:no-repeat; }
+    aside { display:none; }
+  }
+</style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <span class="mark"></span>
+      <h1>X AI 资讯速递 · xainews</h1>
+      <span class="sub">近三日新增书签 · 每日扫描归档</span>
+    </div>
+    <div class="nav">
+      <a href="../index.html">每日资讯速递</a>
+      <a href="../Interpret/index.html">深度解读</a>
+    </div>
+  </header>
+  <select id="picker" class="picker" aria-label="选择资讯速递"></select>
+  <main>
+    <div class="viewer-wrap"><iframe id="viewer" src="" title="资讯速递预览"></iframe></div>
+    <aside>
+      <div class="aside-head">扫描归档（近三日书签）</div>
+      <ul id="list"></ul>
+    </aside>
+  </main>
+<script>
+/* ------------------------------------------------------------------
+   X AI 资讯速递清单（MANIFEST）
+   每日扫描上传后，只需在此数组顶部追加一条，并把报告 HTML 放进本目录：
+   { date:"YYYY-MM-DD", name:"标题", file:"x-ainews-YYYYMMDD.html" }
+   列表按数组顺序渲染，默认展示第一条（最新）。
+   ------------------------------------------------------------------ */
+const MANIFEST = [
+  {"date":"2026-12-03","name":"X AI 资讯速递 · 12月3日","file":"x-ainews-20261203.html"},
+  {"date":"2026-12-02","name":"X AI 资讯速递 · 12月2日","file":"x-ainews-20261202.html"},
+  {"date":"2026-12-01","name":"X AI 资讯速递 · 12月1日","file":"x-ainews-20261201.html"},
+  {"date":"2026-11-30","name":"X AI 资讯速递 · 11月30日","file":"x-ainews-20261130.html"},
+  {"date":"2026-11-29","name":"X AI 资讯速递 · 11月29日","file":"x-ainews-20261129.html"},
+  {"date":"2026-11-28","name":"X AI 资讯速递 · 11月28日","file":"x-ainews-20261128.html"},
+  {"date":"2026-11-26","name":"X AI 资讯速递 · 11月26日","file":"x-ainews-20261126.html"}
+];
+
+const viewer = document.getElementById('viewer');
+const list = document.getElementById('list');
+const picker = document.getElementById('picker');
+function setActive(a) {
+  document.querySelectorAll('#list a').forEach(x => x.classList.remove('active'));
+  a.classList.add('active');
+}
+MANIFEST.forEach((it, idx) => {
+  const li = document.createElement('li');
+  const a = document.createElement('a');
+  a.href = it.file;
+  a.innerHTML = '<span class="d">' + it.date + '</span>' +
+    '<span class="n">' + it.name + '</span>';
+  if (idx === 0) { a.classList.add('active'); viewer.src = a.href; }
+  a.onclick = (e) => { e.preventDefault(); viewer.src = a.href; setActive(a); picker.value = a.href; };
+  li.appendChild(a); list.appendChild(li);
+
+  const o = document.createElement('option');
+  o.value = it.file;
+  o.textContent = it.date + ' · ' + it.name;
+  if (idx === 0) o.selected = true;
+  picker.appendChild(o);
+});
+picker.onchange = () => {
+  viewer.src = picker.value;
+  document.querySelectorAll('#list a').forEach(a => a.classList.toggle('active', a.getAttribute('href') === picker.value));
+};
+</script>
+</body>
+</html>
