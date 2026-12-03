@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>X 书签与近 3 天关键信息扫描 · 2026-11-26</title>
+<style>
+:root{
+  /* 中性 */
+  --bg:#ffffff;
+  --bg-subtle:#fafafa;
+  --bg-muted:#f4f4f5;
+  --text-1:#18181b;
+  --text-2:#52525b;
+  --text-3:#a1a1aa;
+  --border:#e7e7ea;
+  --border-2:#d4d4d8;
+  /* 强调色（2026-11-23 起） */
+  --accent:#2563eb;
+  --accent-hover:#1d4ed8;
+  --accent-soft:#eff6ff;
+  --accent-border:#bfdbfe;
+  /* 深色节奏块 */
+  --dark:#0c0c0f;
+  /* 语义 + A股涨跌 */
+  --success:#059669;
+  --success-soft:#ecfdf5;
+  --warning:#d97706;
+  --warning-soft:#fffbeb;
+  --danger:#dc2626;
+  --danger-soft:#fef2f2;
+  --up:#dc2626;
+  --down:#059669;
+  /* 字体 */
+  --font-sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  --font-mono:"SF Mono","JetBrains Mono","Fira Code",ui-monospace,Menlo,Consolas,monospace;
+  /* 圆角 */
+  --r-sm:6px;
+  --r:8px;
+  --r-lg:10px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:var(--font-sans);
+  font-size:15px;
+  line-height:1.7;
+  color:var(--text-1);
+  background:var(--bg-subtle);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+.wrap{max-width:980px;margin:0 auto;padding:0 24px 96px}
+a{color:var(--accent);text-decoration:none}
+a:hover{color:var(--accent-hover);text-decoration:underline}
+code,.mono{font-family:var(--font-mono);font-size:.88em}
+
+/* header */
+.hero{padding:64px 0 32px;border-bottom:1px solid var(--border)}
+.kicker{
+  display:inline-block;font-family:var(--font-mono);font-size:12px;letter-spacing:.08em;
+  color:var(--accent);background:var(--accent-soft);border:1px solid var(--accent-border);
+  padding:4px 10px;border-radius:999px;margin-bottom:20px;
+}
+h1{font-size:32px;line-height:1.3;font-weight:700;letter-spacing:-.02em;margin-bottom:12px}
+.sub{font-size:16px;color:var(--text-2);max-width:720px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.meta-chip{
+  display:inline-flex;align-items:center;gap:7px;font-size:12.5px;color:var(--text-2);
+  background:var(--bg);border:1px solid var(--border);border-radius:999px;padding:5px 12px;
+}
+.meta-chip b{font-family:var(--font-mono);font-weight:500;color:var(--text-1)}
+.swatch{width:11px;height:11px;border-radius:50%;border:1px solid rgba(0,0,0,.08);flex:none}
+
+/* toc */
+.toc{
+  display:flex;flex-wrap:wrap;gap:6px 18px;padding:18px 0;margin-bottom:8px;
+  border-bottom:1px solid var(--border);position:sticky;top:0;z-index:10;
+  background:rgba(250,250,250,.94);backdrop-filter:blur(10px);
+}
+.toc a{font-size:12.5px;color:var(--text-2);font-family:var(--font-mono)}
+.toc a:hover{color:var(--accent);text-decoration:none}
+.toc a .num{color:var(--accent);margin-right:5px}
+
+/* section */
+section{padding-top:52px}
+.sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:8px}
+.sec-num{font-family:var(--font-mono);font-size:13px;color:var(--accent);font-weight:600}
+h2{font-size:21px;font-weight:650;letter-spacing:-.01em;line-height:1.4}
+.sec-desc{color:var(--text-2);font-size:14px;margin-bottom:22px;max-width:760px}
+h3{font-size:15px;font-weight:600;margin:26px 0 10px;display:flex;align-items:center;gap:8px}
+h3::before{content:"";width:3px;height:14px;background:var(--accent);border-radius:2px;flex:none}
+p{margin:10px 0;color:var(--text-2);font-size:14px}
+strong{color:var(--text-1);font-weight:600}
+ul,ol{margin:10px 0 10px 20px;color:var(--text-2);font-size:14px}
+li{margin:5px 0}
+
+/* card */
+.card{
+  background:var(--bg);border:1px solid var(--border);border-radius:var(--r-lg);
+  padding:20px 22px;margin:14px 0;
+}
+.card-title{font-weight:600;font-size:14px;margin-bottom:6px;color:var(--text-1)}
+.grid{display:grid;gap:12px}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}
+
+/* table */
+.table-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:var(--r);background:var(--bg);margin:14px 0}
+table{border-collapse:collapse;width:100%;min-width:540px;font-size:13.5px}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--border);vertical-align:top}
+th{font-weight:600;color:var(--text-1);background:var(--bg-subtle);white-space:nowrap;font-size:12.5px}
+td{color:var(--text-2)}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:var(--bg-subtle)}
+td .t{color:var(--text-1);font-weight:600}
+td .small{display:block;font-size:12px;color:var(--text-3);line-height:1.5}
+
+/* callout */
+.callout{
+  border:1px solid var(--border);border-left-width:3px;border-radius:var(--r);
+  padding:12px 16px;margin:14px 0;font-size:13.5px;line-height:1.65;color:var(--text-2);
+  background:var(--bg);
+}
+.callout .t{font-weight:600;color:var(--text-1);display:block;margin-bottom:2px}
+.callout.info{border-left-color:var(--accent);background:var(--accent-soft);border-color:var(--accent-border)}
+.callout.warn{border-left-color:var(--warning);background:var(--warning-soft);border-color:#fde68a}
+.callout.success{border-left-color:var(--success);background:var(--success-soft);border-color:#a7f3d0}
+.callout.danger{border-left-color:var(--danger);background:var(--danger-soft);border-color:#fecaca}
+
+/* chips demo */
+.chip-row{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.chip-demo{
+  font-family:var(--font-mono);font-size:12px;padding:4px 10px;border-radius:var(--r-sm);
+  border:1px solid var(--border);background:var(--bg-subtle);color:var(--text-2);
+}
+.chip-demo.a{color:var(--accent);background:var(--accent-soft);border-color:var(--accent-border)}
+.chip-demo.g{color:var(--success);background:var(--success-soft);border-color:#a7f3d0}
+.chip-demo.w{color:var(--warning);background:var(--warning-soft);border-color:#fde68a}
+.chip-demo.r{color:var(--danger);background:var(--danger-soft);border-color:#fecaca}
+
+/* insight card */
+.insight{border-left:3px solid var(--accent);padding-left:14px;margin:10px 0 0;font-size:13.5px;color:var(--text-2)}
+.insight b{color:var(--accent);font-family:var(--font-mono);font-size:12px;letter-spacing:.04em;display:block;margin-bottom:2px}
+.item{border:1px solid var(--border);border-radius:var(--r);padding:16px 18px;margin:12px 0;background:var(--bg)}
+.item .ih{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;margin-bottom:6px}
+.item .ih .who{font-weight:600;color:var(--text-1);font-size:14px}
+.item .ih .time{font-family:var(--font-mono);font-size:12px;color:var(--text-3)}
+.item .ih .ml{font-family:var(--font-mono);font-size:11.5px;color:var(--text-3);margin-left:auto}
+.item .body{font-size:13.5px;color:var(--text-2)}
+.item .body a{word-break:break-all}
+
+footer{
+  margin-top:64px;padding-top:24px;border-top:1px solid var(--border);
+  font-size:12.5px;color:var(--text-3);display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;
+}
+footer .mono{color:var(--text-2)}
+.backtop{position:fixed;right:24px;bottom:24px;font-family:var(--font-mono);font-size:12px;background:var(--bg);border:1px solid var(--border-2);border-radius:var(--r-sm);padding:7px 12px;color:var(--text-2);box-shadow:0 1px 4px rgba(0,0,0,.05)}
+.backtop:hover{border-color:var(--accent);color:var(--accent)}
+
+@media(max-width:720px){
+  .wrap{padding:0 16px 64px}
+  .hero{padding:40px 0 24px}
+  h1{font-size:26px}
+  .sub{font-size:15px}
+  .g3{grid-template-columns:1fr}
+  .g2{grid-template-columns:1fr}
+  .toc{gap:5px 14px}
+  .toc a{font-size:11.5px}
+  body{font-size:14px}
+  p,li,.card-title{font-size:14px}
+  .card{padding:16px}
+  .backtop{right:16px;bottom:16px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <span class="kicker">X DIGEST · 2026-11-26</span>
+    <h1>X 书签与近 3 天关键信息扫描</h1>
+    <p class="sub">对账号 AI老张（@linus8890）的 X 书签全量清单，以及 11 月 24–26 日主页推荐流、关注流与通知中的关键信息做一次结构化盘点，并给出逐条解读与原帖跳转入口。</p>
+    <div class="meta">
+      <span class="meta-chip">账号 <b>@linus8890</b></span>
+      <span class="meta-chip">抓取 <b>2026-11-26/27 CST</b></span>
+      <span class="meta-chip">书签 <b>10 条（全量）</b></span>
+      <span class="meta-chip">信息流 <b>推荐 + 关注 + 通知</b></span>
+      <span class="meta-chip"><span class="swatch" style="background:#2563eb"></span>强调色 <b>#2563eb</b></span>
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="目录">
+    <a href="#s0"><span class="num">00</span>核心结论</a>
+    <a href="#s1"><span class="num">01</span>近 3 天关键信息</a>
+    <a href="#s2"><span class="num">02</span>书签全量清单</a>
+    <a href="#s3"><span class="num">03</span>通知与趋势</a>
+    <a href="#s4"><span class="num">04</span>方法说明</a>
+  </nav>
+
+  <main>
+
+  <!-- 00 -->
+  <section id="s0">
+    <div class="sec-head"><span class="sec-num">00</span><h2>核心结论</h2></div>
+    <p class="sec-desc">三句话版本：书签是一个稳定的「AI 工具 / Skill 资料库」；近 3 天信息流的主线是 Agent 与知识库的打通、视频工具开源化、以及黑五订阅优惠；平台侧出现视频加权与移动端 Agent 两个值得跟踪的信号。</p>
+    <div class="grid g3">
+      <div class="card">
+        <div class="card-title">① 书签画像</div>
+        <p>10 条中 <strong>6 条</strong>围绕 AI Skills / Agent 案例 / 知识库，2 条生活效率，2 条技术尝鲜。近 3 天仅新增 1 条，收藏节奏偏慢、偏工具型。</p>
+      </div>
+      <div class="card">
+        <div class="card-title">② 近 3 天主线</div>
+        <p><strong>Obsidian 官方智能体连接器</strong>把知识库变成 Agent 的共享记忆层；<strong>Hermes Agent</strong> 移动端公测；<strong>VideoAgent / HyperFrames</strong> 同日开源。</p>
+      </div>
+      <div class="card">
+        <div class="card-title">③ 可行动项</div>
+        <p>黑五 <strong>Google AI Pro $99.99</strong> 老用户价值得核对；<strong>VPS 汇总站</strong>与 <strong>$10/月 API 抵用金</strong>是明确的成本优化点。</p>
+      </div>
+    </div>
+    <div class="callout info">
+      <span class="t">解读口径</span>
+      本报告把"关键信息"按<strong>与你（AI 工具 / 知识库 / Agent 方向）的相关度</strong>排序，而非单纯按热度。阅读量高但与你无关的娱乐类内容已折叠在末尾简表中。
+    </div>
+  </section>
+
+  <!-- 01 -->
+  <section id="s1">
+    <div class="sec-head"><span class="sec-num">01</span><h2>近 3 天关键信息（11/24–11/26）</h2></div>
+    <p class="sec-desc">每条含：发布时间（由 tweet ID 精确换算为北京时间）、热度、原帖跳转，以及一段"为什么说它重要"的解读。</p>
+
+    <h3>A · Agent 与知识库（最值得关注）</h3>
+
+    <div class="item">
+      <div class="ih">
+        <span class="who">Teknium @Teknium 转发 Obsidian 官方</span>
+        <span class="time">11/26 23:32</span>
+        <span class="ml">242 赞 · 5,330 看</span>
+      </div>
+      <div class="body">Obsidian 现在为所有智能体提供<strong>官方连接器</strong>，智能体可访问共享知识库。
+        <div class="insight"><b>WHY IT MATTERS</b>这是本周最贴近你方向的一条：本地 Markdown 知识库正式成为 Agent 的"外挂大脑"，你此前收藏的「企业 AI 知识库从 demo 到真正用起来」（见书签 #3）正好是这个趋势的落地案例。建议优先试连。</div>
+        <a href="https://x.com/Teknium/status/2125976093794689220" target="_blank" rel="noopener">↗ 查看原帖</a>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="ih">
+        <span class="who">Florian E. @fl_rn_st（经 Teknium 转发）</span>
+        <span class="time">11/26 09:46</span>
+        <span class="ml">202 赞 · 1.5 万看</span>
+      </div>
+      <div class="body">Hermes Agent 移动端公测版 <strong>build 49</strong>：智能推送通知、内联 HTML 预览、项目分支选择、应用内模型提供商设置；需更新至 v0.23.4。同期 Jonathan Vitela @Jvitela91 在 11/26 19:33 测试 iOS TestFlight 版。
+        <div class="insight"><b>WHY IT MATTERS</b>你的书签里已有「Hermes Agent 237 个实战案例」，这条是它的产品化进展。推送 + 分支 + 模型切换意味着 Agent 正从"对话工具"变成"持续运行的个人助理"，与 Obsidian 连接器是同一条主线。</div>
+        <a href="https://x.com/fl_rn_st/status/2125768079791579235" target="_blank" rel="noopener">↗ 原帖（build 49）</a> · <a href="https://x.com/Jvitela91/status/2125915761126645836" target="_blank" rel="noopener">↗ iOS 测试帖</a> · <a href="https://hermes-agent.nousresearch.com" target="_blank" rel="noopener">↗ 官网</a>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="ih">
+        <span class="who">Fran Pradas @franpradasAI</span>
+        <span class="time">11/26 04:17</span>
+        <span class="ml">2,327 赞 · 14 万看</span>
+      </div>
+      <div class="body">GEMINI 智能体团队提示词（多 Agent 协作模板），近 3 天推荐流中互动量最高的一条。
+        <div class="insight"><b>WHY IT MATTERS</b>与"团队级 Agent"范式直接相关，可以直接拿来做多角色分工的实验；高互动也说明这类可复用模板正处在新鲜期。</div>
+        <a href="https://x.com/franpradasAI/status/2125685211421978874" target="_blank" rel="noopener">↗ 查看原帖</a>
+      </div>
+    </div>
+
+    <h3>B · 开源工具与 Skill</h3>
+
+    <div class="item">
+      <div class="ih">
+        <span class="who">lumxss @bkdgiffug</span>
+        <span class="time">11/26 19:34</span>
+        <span class="ml">41 赞 · 2,542 看</span>
+      </div>
+      <div class="body">港大开源 <strong>VideoAgent</strong>：AI 视频剪辑，仓库 <a href="https://github.com/HKUDS/VideoAgent" target="_blank" rel="noopener">github.com/HKUDS/VideoAgent</a>。
+        <div class="insight"><b>WHY IT MATTERS</b>学术团队出品的视频剪辑 Agent，与下面 HyperFrames 同日出现，说明视频生成/剪辑的开源化正在加速，值得放进工具雷达。</div>
+        <a href="https://x.com/bkdgiffug/status/2125915973354147898" target="_blank" rel="noopener">↗ 查看原帖</a>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="ih">
+        <span class="who">炼金金 @Timojoy713</span>
+        <span class="time">11/26 16:24</span>
+        <span class="ml">40 赞 · 2,125 看</span>
+      </div>
+      <div class="body"><strong>HyperFrames</strong> 开源自动剪视频系统（HeyGen 团队背景，引用者称 9 万星），并引用其 11/25 的六平台分发开源项目帖。
+        <div class="insight"><b>WHY IT MATTERS</b>"自动剪辑 + 多平台分发"组合，对做内容批量生产的人是一条完整工具链线索；与 VideoAgent 对照看能判断哪条路线更成熟。</div>
+        <a href="https://x.com/Timojoy713/status/2125868390971514991" target="_blank" rel="noopener">↗ 查看原帖</a>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="ih">
+        <span class="who">陈发财 @Chenfacai0</span>
+        <span class="time">11/26 17:36</span>
+        <span class="ml">56 赞 · 3,914 看</span>
+      </div>
+      <div class="body">开源 <strong>geo-sleuth</strong> skill：从照片反推拍摄位置。
+        <div class="insight"><b>WHY IT MATTERS</b>典型的 OSINT 类 Skill——能力有趣，但隐私含义也明显；与你收藏的多个 Skill 同属"可安装的能力包"生态，可作为 Skill 设计范例参考。</div>
+        <a href="https://x.com/Chenfacai0/status/2125886277635723588" target="_blank" rel="noopener">↗ 查看原帖</a>
+      </div>
+    </div>
+
+    <h3>C · 优惠与成本</h3>
+
+    <div class="item">
+      <div class="ih">
+        <span class="who">知识猫 @GeekCatX</span>
+        <span class="time">11/26 20:43 / 21:06</span>
+        <span class="ml">183 赞 · 2 万看</span>
+      </div>
+      <div class="body">黑五 <strong>Google AI Pro 年费 $99.99</strong>（美区常规 $199.99），部分符合条件的老用户可见；含每月 $10 API 抵用金（12 个月）、Colab 200 算力点、5TB Drive。配套长文《榨干 Google AI Pro 全家桶硬核落地手册》给出 7 套玩法。
+        <div class="insight"><b>WHY IT MATTERS</b>折算每月 $8.33，且 API 抵用金年化 $120 已超过订阅费本身——若有美区资格，这是本周最实在的成本优化点。注意：资格按账号而异，先到自己的订阅页看报价。</div>
+        <a href="https://x.com/GeekCatX/status/2125933350330515724" target="_blank" rel="noopener">↗ 原帖</a> · <a href="https://x.com/GeekCatX/status/2125939374764507522" target="_blank" rel="noopener">↗ 落地手册</a>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="ih">
+        <span class="who">东逆 @donniy520</span>
+        <span class="time">11/25 18:54</span>
+        <span class="ml">2,194 赞 · 25 万看</span>
+      </div>
+      <div class="body">整理 @lengs4189 的黑五 VPS 汇总站 <a href="https://vps.xbuding.com" target="_blank" rel="noopener">vps.xbuding.com</a>。
+        <div class="insight"><b>WHY IT MATTERS</b>高热度实用帖：若有自建服务/海外节点需求，黑五是年度低价窗口；注意甄别商家可靠性与合规边界。</div>
+        <a href="https://x.com/donniy520/status/2125543703033106453" target="_blank" rel="noopener">↗ 查看原帖</a>
+      </div>
+    </div>
+
+    <h3>D · 平台与生态动向</h3>
+
+    <div class="item">
+      <div class="ih">
+        <span class="who">ahhhhhfs @abskoop</span>
+        <span class="time">11/26 21:45</span>
+        <span class="ml">4 赞 · 5,628 看</span>
+      </div>
+      <div class="body">截图观察：<strong>X 开始加推 Video</strong>。
+        <div class="insight"><b>WHY IT MATTERS</b>平台算法倾斜短视频，会直接影响内容分发策略——如果你在 X 上做技术内容，视频化值得提前试水。</div>
+        <a href="https://x.com/abskoop/status/2125948940394836218" target="_blank" rel="noopener">↗ 查看原帖</a>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="ih">
+        <span class="who">CuiMao @CuiMao</span>
+        <span class="time">11/26 23:25 / 23:34</span>
+        <span class="ml">31 赞 · 5,118 看</span>
+      </div>
+      <div class="body">连续发帖：Fackcui 迭代 6 个月仍不开源，随后表示"可以把 skill 删掉开源壳子"；11/25 另有吐槽阿里千问 go 没推广、个人助理生态的帖子（未读通知来源）。
+        <div class="insight"><b>WHY IT MATTERS</b>大厂个人助理"产品先行、推广缺位"的观察，与 Hermes/Obsidian 的开放路线形成对照——Agent 赛道的竞争点正在从模型能力转向生态与分发。</div>
+        <a href="https://x.com/CuiMao/status/2125974126720655437" target="_blank" rel="noopener">↗ 原帖</a> · <a href="https://x.com/CuiMao" target="_blank" rel="noopener">↗ 主页</a>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="ih">
+        <span class="who">Tinyfool @tinyfool</span>
+        <span class="time">11/26 20:37</span>
+        <span class="ml">10 赞 · 2,229 看</span>
+      </div>
+      <div class="body">引用 11/25 帖子：App Store 中国区上架条件又变难，"我自己全部 app 都不上架中国区"。
+        <div class="insight"><b>WHY IT MATTERS</b>出海/独立开发者的渠道风向标：若考虑把 Skill 或工具做成 App，不要默认国内商店是可行渠道。</div>
+        <a href="https://x.com/tinyfool/status/2125932031154790902" target="_blank" rel="noopener">↗ 查看原帖</a>
+      </div>
+    </div>
+
+    <h3>E · 其他高热度条目（简表）</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>时间</th><th>作者 / 内容</th><th>热度</th><th>原帖</th></tr></thead>
+        <tbody>
+          <tr><td class="mono">11/26 10:09</td><td><span class="t">露西的百宝箱 @Lucy_love_AI</span><span class="small">ChatGPT 真实照片 9 个提示词技巧，降低 AI 味</span></td><td class="mono">21 赞 / 3,380 看</td><td><a href="https://x.com/Lucy_love_AI/status/2125773791066501465" target="_blank" rel="noopener">↗</a></td></tr>
+          <tr><td class="mono">11/26 09:50</td><td><span class="t">Ye Su @allen_su1024</span><span class="small">国产模型 + 卡兹克开源框架 + Grok bot 做每日 AI 早报</span></td><td class="mono">66 赞 / 9,535 看</td><td><a href="https://x.com/allen_su1024/status/2125769179043123259" target="_blank" rel="noopener">↗</a></td></tr>
+          <tr><td class="mono">11/27 00:03</td><td><span class="t">Larus Canus @MrLarus</span><span class="small">AI 自然艺术海报（群鸟/水/盐/年轮）+ 低饱和青蓝提示词模板</span></td><td class="mono">2 赞 / 208 看</td><td><a href="https://x.com/MrLarus/status/2125983796768178361" target="_blank" rel="noopener">↗</a></td></tr>
+          <tr><td class="mono">11/26 21:23</td><td><span class="t">产品经理老王霸 @laowangbabababa</span><span class="small">弹力球解压 + 引用"前苹果设计师用 AI 手搓开源修图软件"</span></td><td class="mono">1 赞 / 212 看</td><td><a href="https://x.com/laowangbabababa/status/2125943481575276769" target="_blank" rel="noopener">↗</a></td></tr>
+          <tr><td class="mono">11/26 21:58</td><td><span class="t">知识猫 @GeekCatX</span><span class="small">dzyai.online 网站分享</span></td><td class="mono">7 赞 / 1,046 看</td><td><a href="https://x.com/GeekCatX/status/2125952443578290624" target="_blank" rel="noopener">↗</a></td></tr>
+          <tr><td class="mono">11/26 21:59</td><td><span class="t">CuiMao @CuiMao</span><span class="small">吐槽黄果视频 + 自制 AI 生成图</span></td><td class="mono">360 赞 / 7.3 万看</td><td><a href="https://x.com/CuiMao/status/2125952540441469108" target="_blank" rel="noopener">↗</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 02 -->
+  <section id="s2">
+    <div class="sec-head"><span class="sec-num">02</span><h2>书签全量清单（10 条）</h2></div>
+    <p class="sec-desc">已滚动到列表末尾确认无更多。时间为 tweet ID 换算的北京时间，链接直达原帖。</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>#</th><th>时间</th><th>作者 / 内容</th><th>热度</th><th>原帖</th></tr></thead>
+        <tbody>
+          <tr><td class="mono">1</td><td class="mono">11/26 14:52</td><td><span class="t">Ekooo @Ekoouu</span><span class="small">「个人意义设计手册」长文感想：原来追寻的东西早已被自己拥有</span></td><td class="mono">3 赞 / 981 看</td><td><a href="https://x.com/Ekoouu/status/2125845244990349519" target="_blank" rel="noopener">↗</a></td></tr>
+          <tr><td class="mono">2</td><td class="mono">10/18 21:17</td><td><span class="t">DaBin.Binah @yedabinbinah</span><span class="small">华为云新加坡服务器当 VPN 翻墙教程</span></td><td class="mono">115 赞 / 6.6 万看</td><td><a href="https://x.com/yedabinbinah/status/2111808868925997518" target="_blank" rel="noopener">↗</a></td></tr>
+          <tr><td class="mono">3</td><td class="mono">10/22 15:44</td><td><span class="t">Hedy Zhang @xiaomanhedy</span><span class="small">一线 FDE 复盘：企业 AI 知识库从 demo 到真正用起来</span></td><td class="mono">131 赞 / 1.6 万看</td><td><a href="https://x.com/xiaomanhedy/status/2113174733344673956" target="_blank" rel="noopener">↗</a></td></tr>
+          <tr><td class="mono">4</td><td class="mono">10/11 20:09</td><td><span class="t">Dmiao 豆苗 @nima2qisi2</span><span class="small">AI 女友图 prompt（Dating time 黑裙系列）</span></td><td class="mono">1,641 赞 / 23 万看</td><td><a href="https://x.com/nima2qisi2/status/2109255101466489280" target="_blank" rel="noopener">↗</a></td></tr>
+          <tr><td class="mono">5</td><td class="mono">10/10 20:01</td><td><span class="t">龙海 @longhaiqwe123</span><span class="small">工位身体重置手册：12 个极简动作 + 监工插件</span></td><td class="mono">236 赞 / 5.4 万看</td><td><a href="https://x.com/longhaiqwe123/status/2108890680118637051" target="_blank" rel="noopener">↗</a></td></tr>
+          <tr><td class="mono">6</td><td class="mono">06/01 12:40</td><td><span class="t">Serena 木瓜 @369Serena</span><span class="small">Codex 中文创作者十大必装 Skills（Humanizer-zh 去 AI 味等）</span></td><td class="mono">3,593 赞 / 20 万看</td><td><a href="https://x.com/369Serena/status/2061306852990931229" target="_blank" rel="noopener">↗</a></td></tr>
+          <tr><td class="mono">7</td><td class="mono">05/28 09:43</td><td><span class="t">歸藏 @op7418</span><span class="small">开源 Skill：小红书/小绿书配图 guizang-ppt-skill 后续</span></td><td class="mono">2,345 赞 / 83 万看</td><td><a href="https://x.com/op7418/status/2059812895803011449" target="_blank" rel="noopener">↗</a></td></tr>
+          <tr><td class="mono">8</td><td class="mono">05/31 23:14</td><td><span class="t">nini @Layla_KCEX</span><span class="small">SIT skill：岗位 JD→项目→简历（<a href="https://github.com/LiuMengxuan04/shushu-internship-tool" target="_blank" rel="noopener">github.com/LiuMengxuan04/shushu-internship-tool</a>）</span></td><td class="mono">472 赞 / 2.7 万看</td><td><a href="https://x.com/Layla_KCEX/status/2061103999139414444" target="_blank" rel="noopener">↗</a></td></tr>
+          <tr><td class="mono">9</td><td class="mono">06/01 09:19</td><td><span class="t">币世王 @0xKingsKuan</span><span class="small">Hermes Agent（Nous Research）237 个实战案例汇总</span></td><td class="mono">68 赞 / 7,110 看</td><td><a href="https://x.com/0xKingsKuan/status/2061256220313632873" target="_blank" rel="noopener">↗</a></td></tr>
+          <tr><td class="mono">10</td><td class="mono">05/26 22:47</td><td><span class="t">阿泽 AZe @Chenzeze777</span><span class="small">30 个"非法却合法"AI 网站（raphael.ai / krea.ai / magnific.ai / clipdrop.co…）</span></td><td class="mono">5,937 赞 / 41 万看</td><td><a href="https://x.com/Chenzeze777/status/2059285311293886946" target="_blank" rel="noopener">↗</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout success">
+      <span class="t">书签解读</span>
+      这份清单本质是<strong>一份"可复用能力"清单</strong>：Skills（#6/#7/#8）、Agent 案例（#9）、知识库落地（#3）、工具站合集（#10）构成主线，且多条都是"装了就能用"的实操型内容。唯一近 3 天新增的 #1 偏个人成长，说明收藏行为近期从"囤工具"向"意义感"轻微偏移。若要做知识库整理，#3 + #6 + #9 是天然的一组。
+    </div>
+  </section>
+
+  <!-- 03 -->
+  <section id="s3">
+    <div class="sec-head"><span class="sec-num">03</span><h2>通知与趋势</h2></div>
+    <p class="sec-desc">3 条未读通知中仅 1 条在近 3 天窗口内；侧栏趋势为新加坡地区。</p>
+    <div class="grid g2">
+      <div class="card">
+        <div class="card-title">通知（3 条）</div>
+        <ul>
+          <li><strong>11/25</strong> · CuiMao 新帖：吐槽阿里千问 go 没推广、个人助理生态</li>
+          <li><strong>11/05</strong> · X Money 推广（窗口外）</li>
+          <li><strong>11/03</strong> · X 周年纪念（窗口外）</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">趋势（新加坡）</div>
+        <div class="chip-row">
+          <span class="chip-demo a">USAID</span>
+          <span class="chip-demo">zone aa</span>
+          <span class="chip-demo">#BTSTickets</span>
+          <span class="chip-demo">#BABYMONSTERSG</span>
+          <span class="chip-demo">#MySecretBoyfriendsEP3</span>
+          <span class="chip-demo">#pureflow</span>
+        </div>
+        <p>与你关注的 AI / Agent 主题无交集，仅作环境记录。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 -->
+  <section id="s4">
+    <div class="sec-head"><span class="sec-num">04</span><h2>方法说明</h2></div>
+    <div class="card">
+      <div class="card-title">数据获取</div>
+      <p>通过 ego 浏览器登录 X（@linus8890）后，分别抓取：书签页（新版 X 已并入 <code>/i/history</code>，书签 Tab，滚动至末尾）、主页「为你推荐」与「正在关注」两路时间线（各滚动约 5 屏）、通知页。</p>
+      <p>时间戳由 tweet ID（Twitter Snowflake，epoch 1288834974657）换算为北京时间（Asia/Shanghai），精度到分钟；热度数字为抓取瞬间快照。</p>
+    </div>
+    <div class="callout warn">
+      <span class="t">限制</span>
+      X 的信息流为算法排序且持续刷新，本报告覆盖的是<strong>抓取时点可见内容</strong>，不保证完整穷尽近 3 天全部帖子。广告帖已剔除，仅保留与主题相关或有信息价值者。
+    </div>
+  </section>
+
+  </main>
+
+  <footer>
+    <span>X 书签与近 3 天关键信息扫描 · 生成于 2026-11-27 CST</span>
+    <span class="mono">accent: #2563eb · base: 4px · breakpoint: 720px · 单文件 / 零外依赖</span>
+  </footer>
+</div>
+<a class="backtop" href="#" aria-label="返回顶部">↑ TOP</a>
+</body>
+</html>
