@@ -40,10 +40,38 @@ else
   if (echo > /dev/tcp/127.0.0.1/7890) 2>/dev/null; then
     GIT_PROXY=(-c http.proxy=http://127.0.0.1:7890)
   fi
-  # lowSpeed*：传输停滞（<1KB/s 持续 20s）时快速失败，timeout 90 兜底
-  PUSH_ERR=$(timeout 90 git "${GIT_PROXY[@]}" -c http.lowSpeedLimit=1000 -c http.lowSpeedTime=20 push "$PUSH_URL" "HEAD:${BRANCH}" 2>&1); RC=$?
+  do_push() {
+    timeout 90 git "${GIT_PROXY[@]}" -c http.lowSpeedLimit=1000 -c http.lowSpeedTime=20 push "$PUSH_URL" "HEAD:${BRANCH}" 2>&1
+  }
+  PUSH_ERR=$(do_push); RC=$?
   if [ $RC -eq 0 ]; then
     echo "pushed."
+  elif printf '%s' "$PUSH_ERR" | grep -qE 'non-fast-forward|fetch first|Updates were rejected|before pushing again|fast-forward'; then
+    # 远端被其他自动化（如 xainews）并行推送导致分叉：先 fetch + rebase，再重推
+    echo "push rejected: 远端有新提交（并行推送），自动 rebase 后重推..."
+    FETCH_ERR=$(timeout 90 git "${GIT_PROXY[@]}" fetch origin "${BRANCH}" 2>&1); FRC=$?
+    if [ $FRC -ne 0 ]; then
+      git reset --soft "HEAD~1"
+      echo "push failed: 拉取远端失败，本次提交已暂存待推。错误摘要："
+      echo "$FETCH_ERR" | tail -2
+    else
+      REBASE_ERR=$(git rebase "origin/${BRANCH}" 2>&1); RRC=$?
+      if [ $RRC -ne 0 ]; then
+        git rebase --abort 2>/dev/null || true
+        git reset --soft "HEAD~1"
+        echo "push failed: rebase 冲突（远端与本地改动重叠），已回退暂存待人工处理。错误摘要："
+        echo "$REBASE_ERR" | tail -3
+      else
+        PUSH_ERR=$(do_push); RC=$?
+        if [ $RC -eq 0 ]; then
+          echo "pushed. (自动 rebase 后)"
+        else
+          git reset --soft "HEAD~1"
+          echo "push failed (rc=$RC): rebase 后重推仍失败，本次提交已暂存待推。错误摘要："
+          echo "$PUSH_ERR" | tail -2
+        fi
+      fi
+    fi
   else
     git reset --soft "HEAD~1"   # 回退提交，保留改动，下次有凭证后再推
     if [ -z "$TOKEN" ]; then
