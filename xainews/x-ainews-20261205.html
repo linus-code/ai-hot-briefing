@@ -1,0 +1,113 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>X 每日扫描 · 2026-12-05</title><meta name="description" content="AI老张 @linus8890 的 X 每日扫描：近三日 AI 关键信息，含 Agent 框架图谱、Hermes 智能体市场、生图与界面审美、行业信任与密码学争议。"><meta property="og:title" content="X 每日扫描 · 2026-12-05"><meta property="og:description" content="Agent Harness 图解指南、Hermes 智能体市场、AI 界面审美上限与密码学争议——近三日 AI 信息精选。"><meta property="og:type" content="article"><style>
+:root{--bg:#ffffff;--bg-subtle:#fafafa;--bg-muted:#f4f4f5;--text-1:#18181b;--text-2:#52525b;--text-3:#a1a1aa;--border:#e7e7ea;--border-2:#d4d4d8;--accent:#2563eb;--accent-hover:#1d4ed8;--accent-soft:#eff6ff;--accent-border:#bfdbfe;--dark:#0c0c0f;--success:#059669;--success-soft:#ecfdf5;--warning:#d97706;--warning-soft:#fffbeb;--danger:#dc2626;--danger-soft:#fef2f2;--up:#dc2626;--down:#059669;--font-sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;--font-mono:"SF Mono","JetBrains Mono","Fira Code",ui-monospace,Menlo,Consolas,monospace;--r-sm:6px;--r:8px;--r-lg:10px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:var(--font-sans);font-size:15px;line-height:1.7;color:var(--text-1);background:var(--bg-subtle);-webkit-font-smoothing:antialiased}
+.wrap{max-width:980px;margin:0 auto;padding:0 24px 96px}
+a{color:var(--accent);text-decoration:none}a:hover{color:var(--accent-hover);text-decoration:underline}
+code,.mono{font-family:var(--font-mono);font-size:.88em}
+.hero{padding:64px 0 32px;border-bottom:1px solid var(--border)}
+.kicker{display:inline-block;font-family:var(--font-mono);font-size:12px;letter-spacing:.08em;color:var(--accent);background:var(--accent-soft);border:1px solid var(--accent-border);padding:4px 10px;border-radius:999px;margin-bottom:20px}
+h1{font-size:32px;line-height:1.3;font-weight:700;letter-spacing:-.02em;margin-bottom:12px}
+.sub{font-size:16px;color:var(--text-2);max-width:720px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.meta-chip{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;color:var(--text-2);background:var(--bg);border:1px solid var(--border);border-radius:999px;padding:5px 12px}
+.meta-chip b{font-family:var(--font-mono);font-weight:500;color:var(--text-1)}
+.toc{display:flex;flex-wrap:wrap;gap:6px 18px;padding:18px 0;margin-bottom:8px;border-bottom:1px solid var(--border);position:sticky;top:0;z-index:10;background:rgba(250,250,250,.94);backdrop-filter:blur(10px)}
+.toc a{font-size:12.5px;color:var(--text-2);font-family:var(--font-mono)}.toc a:hover{color:var(--accent);text-decoration:none}.toc a .num{color:var(--accent);margin-right:5px}
+section{padding-top:52px}.sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:8px}
+.sec-num{font-family:var(--font-mono);font-size:13px;color:var(--accent);font-weight:600}
+h2{font-size:21px;font-weight:650;letter-spacing:-.01em;line-height:1.4}
+.sec-desc{color:var(--text-2);font-size:14px;margin-bottom:22px;max-width:760px}
+h3{font-size:15px;font-weight:600;margin:26px 0 10px}h3::before{content:"";width:3px;height:14px;background:var(--accent);border-radius:2px;display:inline-block;vertical-align:-2px;margin-right:8px}
+p{margin:10px 0;color:var(--text-2);font-size:14px}strong{color:var(--text-1);font-weight:600}
+.card{background:var(--bg);border:1px solid var(--border);border-radius:var(--r-lg);padding:20px 22px;margin:14px 0}
+.card-title{font-weight:600;font-size:14px;margin-bottom:6px;color:var(--text-1)}
+.grid{display:grid;gap:12px}.g3{grid-template-columns:repeat(3,1fr)}
+.callout{border:1px solid var(--border);border-left-width:3px;border-radius:var(--r);padding:12px 16px;margin:14px 0;font-size:13.5px;line-height:1.65;color:var(--text-2);background:var(--bg)}
+.callout .t{font-weight:600;color:var(--text-1);display:block;margin-bottom:2px}
+.callout.info{border-left-color:var(--accent);background:var(--accent-soft);border-color:var(--accent-border)}
+.item{background:var(--bg);border:1px solid var(--border);border-radius:var(--r-lg);padding:18px 20px;margin:14px 0}
+.item-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;margin-bottom:8px}
+.item-h a.title{font-size:15px;font-weight:650;color:var(--text-1)}
+.item-h a.title:hover{color:var(--accent)}
+.item-meta{font-family:var(--font-mono);font-size:11.5px;color:var(--text-3)}
+.badge{font-family:var(--font-mono);font-size:10.5px;color:var(--accent);background:var(--accent-soft);border:1px solid var(--accent-border);border-radius:4px;padding:1px 6px}
+.summary{font-size:14px;color:var(--text-2);margin:8px 0 10px}
+.why{font-size:13px;color:var(--text-1);background:var(--accent-soft);border-left:3px solid var(--accent);border-radius:var(--r-sm);padding:9px 13px}
+.why b{color:var(--accent);font-family:var(--font-mono);font-size:11.5px;letter-spacing:.03em}
+footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--border);font-size:12.5px;color:var(--text-3);display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+@media(max-width:720px){.wrap{padding:0 16px 64px}.hero{padding:40px 0 24px}h1{font-size:26px}.sub{font-size:15px}.g3{grid-template-columns:1fr}.toc{gap:5px 14px}.toc a{font-size:11.5px}body{font-size:14px}p,.summary,.card-title{font-size:14px}.item{padding:16px}}
+</style></head><body><div class="wrap">
+<header class="hero"><span class="kicker">X DAILY DIGEST · 2026-12-05</span>
+<h1>X 每日扫描：近三日 AI 关键信息</h1>
+<p class="sub">账号 AI老张 @linus8890 · 覆盖 12-02 至 12-05 · 抓取时点 2026-12-05 15:20 CST。本期主线：Agent 框架与智能体市场集中亮相、AI 界面审美与生图提示词方法论、以及围绕密码学突破与平台信任的行业争议。</p>
+<div class="meta"><span class="meta-chip">推荐流 <b>42</b></span><span class="meta-chip">关注流 <b>136</b></span><span class="meta-chip">近三日新增书签 <b>1</b></span><span class="meta-chip">精选 <b>19</b></span><span class="meta-chip">强调色 <b>#2563eb</b></span></div></header>
+<nav class="toc" aria-label="目录"><a href="#s0"><span class="num">00</span>核心结论</a><a href="#s1"><span class="num">01</span>Agent 框架与智能体市场</a><a href="#s2"><span class="num">02</span>生图、界面与提示词</a><a href="#s3"><span class="num">03</span>大厂与行业争议</a><a href="#s4"><span class="num">04</span>工作流与独立开发</a><a href="#s5"><span class="num">05</span>书签与通知</a><a href="#s6"><span class="num">06</span>方法说明</a></nav>
+<section id="s0"><div class="sec-head"><span class="sec-num">00</span><h2>核心结论</h2></div><div class="grid g3">
+<div class="card"><div class="card-title">今日画像</div><p>信息流从「模型发布潮」转向<strong>怎么用好 Agent</strong>：四大开源 Agent 框架的源码级横评中文版刷屏，Hermes 智能体市场正式上架第一个插件，MCP 接入自有站点也被做成产品功能。</p></div>
+<div class="card"><div class="card-title">主线</div><p>一边是<strong>方法论沉淀</strong>——界面精美上限等于审美上限、短剧选角六维立人设、两提示词深读文章；另一边是<strong>信任与争议</strong>——Google AI 赠金绑卡押金、P=BQP 传言与辟谣、黄仁勋听证余波。</p></div>
+<div class="card"><div class="card-title">可行动项</div><p>优先看：① Agent Harness 图解指南（22 张架构图）；② 短剧选角 Skill 的六维人设法；③ GPT Image 拦截率最低的实测提示词；④ Google AI 会员绑卡前先看清 $30 押金条款。</p></div>
+</div></section>
+
+<section id="s1"><div class="sec-head"><span class="sec-num">01</span><h2>Agent 框架与智能体市场</h2></div>
+<p class="sec-desc">今天最值得收藏的一组：把四大开源 Agent 框架放到源码层面横评，加上 Hermes 智能体市场落地与 MCP 产品化，Agent 正从「会用」走向「会挑、会装、会接」。</p>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/jiangding01/status/2129033771806790099" target="_blank" rel="noopener">Agent Harness 图解指南中文译：Pi / OpenCode / Hermes / OpenClaw 源码级横评 ↗</a><span class="badge">jiangding01</span><span class="item-meta">12-05 10:03 · 热度 互动数未完整显示</span></div>
+<p class="summary">一页繁华把 Maarten Grootendorst 爆火的《Agent Harness 图解指南》完整译成中文，从源码视角横向拆解 Pi、OpenCode、Hermes 和 OpenClaw 四大开源框架在上下文预算、记忆系统和多端架构上的真实差异，整理了 22 张核心架构图。这不是概念科普，而是逐 framework 看代码怎么组织 context 和 memory。</p><div class="why"><b>WHY IT MATTERS</b>　选框架最容易踩的坑是只看功能列表；上下文预算和记忆系统才是决定 Agent 能不能长跑的底层变量。有源码级对照表，选型可以从「听说」变成「比对」。</div></div>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/Teknium/status/2129031467196162389" target="_blank" rel="noopener">Hermes Agent 市场迎来第一个上架插件 treg ↗</a><span class="badge">Teknium</span><span class="item-meta">12-05 09:53 · 热度 互动数未完整显示</span></div>
+<p class="summary">NousResearch 的 Hermes Agent 应用市场正式上架 treg，安装只需一行命令 <code>hermes plugins install treg</code>。官方介绍说 treg 补上了 Hermes 缺失的「数据」能力——Hermes 本身能记住信息、按计划运行，并通过 20 多个平台联系你。</p><div class="why"><b>WHY IT MATTERS</b>　Agent 市场从「有概念」走到「第一行命令就能装」，这是生态成型的信号；插件化也意味着能力可以按需拼装，而不是每个框架重造一遍。</div></div>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/laowangbabababa/status/2129021210570969282" target="_blank" rel="noopener">产品经理老王霸：MCP 功能上线，素材/选题/内容一键接入自有网站 ↗</a><span class="badge">laowangbabababa</span><span class="item-meta">12-05 09:13 · 热度 互动数未完整显示</span></div>
+<p class="summary">老王霸宣布 MCP 功能上线：做好的素材、选题、内容可以一键接入自己的网站。功能包括拉取近 7 天抖音、小红书、AI 热点、GitHub、YouTube 的公共选题库（会员免费），以及读取已有资产继续加工。他还有一条 0 基础 Skill 教学，几分钟讲透 Skill 是什么。</p><div class="why"><b>WHY IT MATTERS</b>　MCP 正在从开发者协议变成普通产品功能——「脱离我的网站、接回你自己的工具链」，这类可迁移性是判断一个 AI 产品是否值得长期投入的关键。</div></div>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/DarthJML/status/2129089886569545991" target="_blank" rel="noopener">Teknium 转帖：所有模型在 Hermes Agent 里表现都更好 ↗</a><span class="badge">DarthJML</span><span class="item-meta">12-05 13:46 · 热度 互动数未完整显示</span></div>
+<p class="summary">Teknium 转帖表示，据他个人体验，所有模型在 Hermes Agent 里的表现都更好——每次有人抱怨 Claude 时，他在 Hermes 里都没遇到同样的问题；遇到模型波动还可以在 Nous 子项目里改用谷歌模型绕开。原帖特意声明「这可能大错特错，只是个人体验」。</p><div class="why"><b>WHY IT MATTERS</b>　同一个模型换个 Agent 外壳体验就不同，说明 harness 对上下文与工具调用的组织方式影响很大；这条属于个人体验，当作选型线索而非结论。</div></div>
+</section>
+
+<section id="s2"><div class="sec-head"><span class="sec-num">02</span><h2>生图、界面与提示词</h2></div>
+<p class="sec-desc">今天有一批很具体的「怎么做」：界面精美度取决于审美判断、短剧角色六维立人设、生图避开语义塌陷、两提示词深读文章。共同点是——把方法论写成可复用的结构，而不是堆长提示词。</p>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/AdrianPunk115/status/2129006839409115358" target="_blank" rel="noopener">AI 做界面的精美上限，就是你审美判断的上限 ↗</a><span class="badge">AdrianPunk115</span><span class="item-meta">12-05 08:16 · 热度 20万+浏览</span></div>
+<p class="summary">Adrian Punk 推荐 Ian 的文章：20 万+浏览，没开 Figma、也没写长提示词，用 Gemini 4 Neon 磨出一套界面。他的总结很直接——很多人第一反应是塞 Skill、堆长提示词，结果反而把模型框死了；真正决定上限的是你的审美判断。</p><div class="why"><b>WHY IT MATTERS</b>　这条对「提示词越长越好」的惯性是有效纠偏：先能判断什么是好界面，再让模型去做，否则堆再多约束也只是把平庸锁死。</div></div>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/GeekCatX/status/2129106828441100463" target="_blank" rel="noopener">把文章丢给 Agent 做成短剧选角 Skill：六维立人设，干掉 AI 塑料脸 ↗</a><span class="badge">GeekCatX</span><span class="item-meta">12-05 14:53 · 热度 互动数未完整显示</span></div>
+<p class="summary">知识猫给出一套可直接照做的流程：丢剧本 → Skill 按六维拆出全剧角色词 → 批量出定妆照 → 生成三视图入库。六维是「年龄 + 职业身份 + 面部特征 + 发型 + 服装 + 配饰」，核心是主动写进大小眼、鱼尾纹、晒斑、工牌这类不完美细节，避免角色长得千篇一律。</p><div class="why"><b>WHY IT MATTERS</b>　「不完美细节」是可迁移的提示词技巧：不管是角色一致性还是产品图，主动引入具体瑕疵比堆「真实感」形容词更有效。</div></div>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/liyue_ai/status/2129012124626178140" target="_blank" rel="noopener">GPT 网页端 5.6 对应 GPT Image：目前最开放、拦截率最低，附测试提示词 ↗</a><span class="badge">liyue_ai</span><span class="item-meta">12-05 08:37 · 热度 互动数未完整显示</span></div>
+<p class="summary">李岳称 GPT 网页端 5.6 对应的 GPT Image 模型是目前最开放、拦截率最低的生图模型，并给出一段可直接复制测试的提示词：9:16 竖版、高精度风格化半写实 3D CG 东方女性人像，含日式电影角色渲染、梦幻夏日光线等关键词，建议拿同一段去横向对比不同模型效果。</p><div class="why"><b>WHY IT MATTERS</b>　用一段固定提示词横评模型，是比看评测榜更靠谱的判断方式；「拦截率」也是选型时容易被忽略的硬指标。</div></div>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/nanyuan0412/status/2128977391511077336" target="_blank" rel="noopener">南鸢：seedream 5.5 生成「普通但不大众」的 AI 人像，附 10 组提示词 ↗</a><span class="badge">nanyuan0412</span><span class="item-meta">12-05 06:18 · 热度 互动数未完整显示</span></div>
+<p class="summary">南鸢分享用 seedream 5.5 生成不落俗套人像的方法，附 10 组提示词案例。她点出这个模型有个明显毛病：语义绑定和语义塌陷——写「普通人」容易塌成网红脸，写具体身份又容易被某个词带偏，需要针对这两个问题调整提示词结构。</p><div class="why"><b>WHY IT MATTERS</b>　「语义塌陷」是生图最常见的失败模式之一；把模型的具体缺陷和对应提示词策略一起给出，比只晒成图有用得多。</div></div>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/123dghas/status/2129110690585608349" target="_blank" rel="noopener">真正会用 ChatGPT 的人怎么读文章：两个提示词把知识讲透 ↗</a><span class="badge">123dghas</span><span class="item-meta">12-05 15:08 · 热度 互动数未完整显示</span></div>
+<p class="summary">野生观察员转述 Dan Koe 的方法：别只让 AI 帮你总结文章，而是先让 AI 结合你的知识背景、工作经历和兴趣，分析文章里哪些内容真正值得学，再逐个展开讨论。整个过程只需要两个提示词，能把知识讲透，还能帮你思考怎么用到实际工作和生活里。</p><div class="why"><b>WHY IT MATTERS</b>　从「摘要」升级到「与个人语境对齐的筛选 + 展开」，正是解决收藏了不看的实操办法；两个提示词的成本极低，值得马上试。</div></div>
+</section>
+
+<section id="s3"><div class="sec-head"><span class="sec-num">03</span><h2>大厂与行业争议</h2></div>
+<p class="sec-desc">三组值得留意的争议：Google AI 会员赠金的绑卡条款、P=BQP 传言与量子破解担忧、黄仁勋听证后的舆论余波。共同点是信息真假混杂，别急着下结论。</p>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/AdrianPunk115/status/2129112284605620653" target="_blank" rel="noopener">提醒：领 Google AI 会员 API 赠金，绑卡可能被强制预充 $30 押金 ↗</a><span class="badge">AdrianPunk115</span><span class="item-meta">12-05 15:15 · 热度 互动数未完整显示</span></div>
+<p class="summary">Adrian Punk 提醒：照长文去领 Google AI 会员每月送的 API 赠金，绑卡时系统可能强制要求先预充 30 美元押金，且不可退款、一年过期。他的建议是——重度用 Gemini API 的人可以当作预存，只想白嫖试试的先看清楚再点支付，务必关掉自动充值。</p><div class="why"><b>WHY IT MATTERS</b>　「免费赠金」背后的预充与自动续费条款是典型成本陷阱；这类提醒要在付款前看到才有价值。</div></div>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/jason_chen998/status/2129021360286654713" target="_blank" rel="noopener">Anthropic 与 OpenAI 先后暗示密码学被攻破？先看辟谣 ↗</a><span class="badge">jason_chen998</span><span class="item-meta">12-05 09:13 · 热度 2185互动</span></div>
+<p class="summary">Jason 转述：Anthropic 暗示密码学被攻破、成立安全小组联名上书美国政府；OpenAI 随后通过消息人士称已向情报机构披露攻破 P=BQP。蓝狐 @lanhubiji 明确辟谣：这完全捕风捉影，既无靠谱来源也无独立证据；技术上也不严谨——即便真证明 P=BQP（目前仍是开放问题），主要影响 RSA、ECC、DH 这类基于阿贝尔群的经典公钥密码，后量子密码（尤其 LWE 格密码）、哈希、对称加密基本不受影响。</p><div class="why"><b>WHY IT MATTERS</b>　这是典型的「技术名词 + 大厂暗示」型传言：影响范围被夸大，且会直接扰动加密资产情绪。判断时先问来源，再看受影响的具体算法类别。</div></div>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/punk2898/status/2129077738405556299" target="_blank" rel="noopener">「GPU 一年可破比特币私钥」说法引发恐慌，同日分析师称周期底部已到 ↗</a><span class="badge">punk2898</span><span class="item-meta">12-05 12:57 · 热度 互动数未完整显示</span></div>
+<p class="summary">Punk 转述一个说法：按泄露的算法，动用现有全部 GPU、花 7300 亿美元、一年可破解中本聪的 BTC 私钥，单一地址回报高达 500 万美元。同日分析师 Plan C 认为周期底部已到，依据是价格从未跌破 CVDD、交易所成交量达平时 7.8 倍、百分位模型处历史第二低，并指出触发因素正是量子加密担忧。</p><div class="why"><b>WHY IT MATTERS</b>　与上一条是同一传言的市场面回响：技术存疑，但情绪影响真实。看这类内容要把「技术可行性」和「市场叙事」分开。</div></div>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/pu3he/status/2129008572252246459" target="_blank" rel="noopener">黄仁勋听证余波：CNN 记者在工地旁追问特朗普为何不约谈英伟达 ↗</a><span class="badge">pu3he</span><span class="item-meta">12-05 08:22 · 热度 85万浏览</span></div>
+<p class="summary">Jay 分享一段 47 秒视频：黄仁勋刚在国会挨完连轴拷问，CNN 记者 Kaitlan Collins 转头在户外工地旁堵住特朗普，质问司法部都没约谈黄仁勋，凭什么说他没事了。视频获得 85 万浏览，成为听证会后续讨论的焦点。</p><div class="why"><b>WHY IT MATTERS</b>　听证会本身已结束，但舆论把芯片出口管制问题推向行政分支；后续是否有司法部动作，是算力供应链的观察点。</div></div>
+</section>
+
+<section id="s4"><div class="sec-head"><span class="sec-num">04</span><h2>工作流与独立开发</h2></div>
+<p class="sec-desc">两条实操价值很高的工作流：用 AI 搭全天候英语环境、用老用户邮件列表零成本推广 App。另有 grok bot 可读取 Apple 健康数据的新能力。</p>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/AdrianPunk115/status/2129044869322830291" target="_blank" rel="noopener">用 5 个 AI 工具搭一套全天候英语环境 ↗</a><span class="badge">AdrianPunk115</span><span class="item-meta">12-05 10:47 · 热度 1582互动</span></div>
+<p class="summary">Adrian Punk 指出多数人学英语卡住的不是背单词，而是没环境、不敢开口、写出来怕不地道。他挑了 5 个顺手的工具：Grammarly 实时检查语法、拼写和语气，把生硬的中式英语润色成地道表达；沉浸式翻译把网页和视频字幕变成中英双语对照，看不懂瞄一眼中文就行，不用来回切翻译软件。其余工具在长文里展开。</p><div class="why"><b>WHY IT MATTERS</b>　「环境」比「课程」更决定语言学习效果；用插件把输入侧变成双语、输出侧实时纠错，是低成本可复制的搭法。</div></div>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/tinyfool/status/2129002812868608142" target="_blank" rel="noopener">Tinyfool：一分钱不花，视频推广 App 三天拿下 3 万次下载 ↗</a><span class="badge">tinyfool</span><span class="item-meta">12-05 08:00 · 热度 互动数未完整显示</span></div>
+<p class="summary">2019 年 11 月底，Tinyfool 发布「英语轻松读」，把推广视频发到 YouTube 和 B 站：YouTube 1.5 万播放，B 站视频被推荐拿到 16 万播放，仅前三天 App 获得 3 万次下载。他同一频道还在拆 Joe Allen 的字幕 App Captions——上线首日约 1 万次下载，靠的是做提词器时积累的老用户邮件列表，预订约 1 万笔。</p><div class="why"><b>WHY IT MATTERS</b>　两个案例指向同一件事：冷启动不靠投放，靠已有用户资产（邮件列表）和能被推荐的视频内容；这对独立开发者比「做爆款」更可复制。</div></div>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/abskoop/status/2129014967433363535" target="_blank" rel="noopener">grok bot 现在可读取 Apple 健康数据 ↗</a><span class="badge">abskoop</span><span class="item-meta">12-05 08:48 · 热度 6672互动</span></div>
+<p class="summary">ahhhhfs 发现 grok bot 可以读取 Apple 的健康数据，但不能直接点授权，需要在对话里主动发起读取才可以。这条被多位用户转发测试。</p><div class="why"><b>WHY IT MATTERS</b>　健康数据是个高敏感权限；「对话中发起读取」比常驻授权更克制，这种交互边界值得同类 AI 助手参考。</div></div>
+</section>
+
+<section id="s5"><div class="sec-head"><span class="sec-num">05</span><h2>书签与通知</h2></div>
+<div class="callout info"><span class="t">书签清单：近三日新增 1 条</span>按收藏时间用推文 ID（Snowflake）换算北京时间核对，书签页现有 39 条中仅 1 条为近三日新增，其余均为 5–11 月旧书签，本期不重复收录。</div>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/yyyole/status/2128711703462637658" target="_blank" rel="noopener">Diagram Design Skill：54 种图表类型 ↗</a><span class="badge">yyyole</span><span class="item-meta">12-04 12:43 收藏 · 热度 9656浏览 · 3赞 · 30转 · 138</span></div>
+<p class="summary">@yyyole 收藏的 Diagram Design Skill，覆盖 54 种图表类型，把常见图表的设计规范整理成可直接交给 Agent 使用的 Skill。收藏时间为 12 月 4 日 12:43，是本期唯一近三日新增书签。</p><div class="why"><b>WHY IT MATTERS</b>　把设计规范做成 Skill，是「让 Agent 按统一标准出图」的典型做法；54 种图表的覆盖面也适合当作检查清单。</div></div>
+<div class="callout"><span class="t">通知：无近三日未读要闻</span>通知页仅有已在关注流抓到的黄仁勋听证相关帖，以及 12 月 1–2 日的旧动态（新关注、卡兹克旧帖推送），无需要单独进入本报告的近三日未读内容。</div>
+</section>
+
+<section id="s6"><div class="sec-head"><span class="sec-num">06</span><h2>方法说明</h2></div>
+<p>数据来源为账号 @linus8890 的 X 推荐流、关注流、书签与通知，抓取时点 2026-12-05 15:20 CST。推文时间由 ID 按 Snowflake 规则换算北京时间：<code>(id &gt;&gt; 22) + 1288834974657</code> 毫秒。推荐流与关注流合并去重后共 175 条，近三日有效帖经 AI 主题筛选后精选 19 条，剔除广告帖（Genrok AI、Stringers、a16z 推广等）与纯行情/八卦内容。</p>
+<p>每条含时间、热度（抓取时点快照）、原帖链接、「稍微详细的总结」与「为什么值得关注」。热度数字会随时间变化，仅代表抓取瞬间；部分引用帖与视频帖未显示完整互动数据，标注为「互动数未完整显示」。涉及密码学突破、量子破解与市场的说法均为单方陈述并附辟谣，不构成技术或投资结论。</p>
+</section>
+
+<footer><span>X DAILY DIGEST · 2026-12-05 · 由 @linus8890 每日扫描任务生成</span><span><a href="index.html">返回索引</a> · <a href="../index.html">每日资讯首页</a></span></footer>
+</div></body></html>
