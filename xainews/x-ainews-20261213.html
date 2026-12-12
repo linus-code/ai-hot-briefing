@@ -1,0 +1,112 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>X 每日扫描 · 2026-12-13</title><meta name="description" content="AI老张 @linus8890 的 X 每日扫描：近三日 AI 关键信息。本期为发布后消化日，无厂商硬新闻；主线是 GPT-6.3 落地的硬件瓶颈、auto-hillclimb 递归自我改进开源、16 条研究法则。"><meta property="og:title" content="X 每日扫描 · 2026-12-13"><meta property="og:description" content="GPT-6.3 Astra 进入社区消化期：卡兹克爆内存下单 128G MacStudio、auto-hillclimb 递归自我改进开源、16 条研究法则，附 Gemini 地区待核实线索。"><meta property="og:type" content="article"><style>
+:root{--bg:#ffffff;--bg-subtle:#fafafa;--bg-muted:#f4f4f5;--text-1:#18181b;--text-2:#52525b;--text-3:#a1a1aa;--border:#e7e7ea;--border-2:#d4d4d8;--accent:#2563eb;--accent-hover:#1d4ed8;--accent-soft:#eff6ff;--accent-border:#bfdbfe;--dark:#0c0c0f;--success:#059669;--success-soft:#ecfdf5;--warning:#d97706;--warning-soft:#fffbeb;--danger:#dc2626;--danger-soft:#fef2f2;--up:#dc2626;--down:#059669;--font-sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;--font-mono:"SF Mono","JetBrains Mono","Fira Code",ui-monospace,Menlo,Consolas,monospace;--r-sm:6px;--r:8px;--r-lg:10px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:var(--font-sans);font-size:15px;line-height:1.7;color:var(--text-1);background:var(--bg-subtle);-webkit-font-smoothing:antialiased}
+.wrap{max-width:980px;margin:0 auto;padding:0 24px 96px}
+a{color:var(--accent);text-decoration:none}a:hover{color:var(--accent-hover);text-decoration:underline}
+code,.mono{font-family:var(--font-mono);font-size:.88em}
+.hero{padding:64px 0 32px;border-bottom:1px solid var(--border)}
+.kicker{display:inline-block;font-family:var(--font-mono);font-size:12px;letter-spacing:.08em;color:var(--accent);background:var(--accent-soft);border:1px solid var(--accent-border);padding:4px 10px;border-radius:999px;margin-bottom:20px}
+h1{font-size:32px;line-height:1.3;font-weight:700;letter-spacing:-.02em;margin-bottom:12px}
+.sub{font-size:16px;color:var(--text-2);max-width:720px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.meta-chip{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;color:var(--text-2);background:var(--bg);border:1px solid var(--border);border-radius:999px;padding:5px 12px}
+.meta-chip b{font-family:var(--font-mono);font-weight:500;color:var(--text-1)}
+.toc{display:flex;flex-wrap:wrap;gap:6px 18px;padding:18px 0;margin-bottom:8px;border-bottom:1px solid var(--border);position:sticky;top:0;z-index:10;background:rgba(250,250,250,.94);backdrop-filter:blur(10px)}
+.toc a{font-size:12.5px;color:var(--text-2);font-family:var(--font-mono)}.toc a:hover{color:var(--accent);text-decoration:none}.toc a .num{color:var(--accent);margin-right:5px}
+section{padding-top:52px}.sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:8px}
+.sec-num{font-family:var(--font-mono);font-size:13px;color:var(--accent);font-weight:600}
+h2{font-size:21px;font-weight:650;letter-spacing:-.01em;line-height:1.4}
+.sec-desc{color:var(--text-2);font-size:14px;margin-bottom:22px;max-width:760px}
+h3{font-size:15px;font-weight:600;margin:26px 0 10px}h3::before{content:"";width:3px;height:14px;background:var(--accent);border-radius:2px;display:inline-block;vertical-align:-2px;margin-right:8px}
+p{margin:10px 0;color:var(--text-2);font-size:14px}strong{color:var(--text-1);font-weight:600}
+.card{background:var(--bg);border:1px solid var(--border);border-radius:var(--r-lg);padding:20px 22px;margin:14px 0}
+.card-title{font-weight:600;font-size:14px;margin-bottom:6px;color:var(--text-1)}
+.grid{display:grid;gap:12px}.g3{grid-template-columns:repeat(3,1fr)}
+.callout{border:1px solid var(--border);border-left-width:3px;border-radius:var(--r);padding:12px 16px;margin:14px 0;font-size:13.5px;line-height:1.65;color:var(--text-2);background:var(--bg)}
+.callout .t{font-weight:600;color:var(--text-1);display:block;margin-bottom:2px}
+.callout.info{border-left-color:var(--accent);background:var(--accent-soft);border-color:var(--accent-border)}
+.callout.warn{border-left-color:var(--warning);background:var(--warning-soft);border-color:#fde68a}
+.item{background:var(--bg);border:1px solid var(--border);border-radius:var(--r-lg);padding:18px 20px;margin:14px 0}
+.item-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;margin-bottom:8px}
+.item-h a.title{font-size:15px;font-weight:650;color:var(--text-1)}
+.item-h a.title:hover{color:var(--accent)}
+.item-meta{font-family:var(--font-mono);font-size:11.5px;color:var(--text-3)}
+.badge{font-family:var(--font-mono);font-size:10.5px;color:var(--accent);background:var(--accent-soft);border:1px solid var(--accent-border);border-radius:4px;padding:1px 6px}
+.summary{font-size:14px;color:var(--text-2);margin:8px 0 10px}
+.why{font-size:13px;color:var(--text-1);background:var(--accent-soft);border-left:3px solid var(--accent);border-radius:var(--r-sm);padding:9px 13px}
+.why b{color:var(--accent);font-family:var(--font-mono);font-size:11.5px;letter-spacing:.03em}
+.table-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:var(--r);background:var(--bg);margin:14px 0}
+table{border-collapse:collapse;width:100%;min-width:540px;font-size:13.5px}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--border);vertical-align:top}
+th{font-weight:600;color:var(--text-1);background:var(--bg-subtle);white-space:nowrap;font-size:12.5px}
+td{color:var(--text-2)}tbody tr:last-child td{border-bottom:none}tbody tr:hover{background:var(--bg-subtle)}
+footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--border);font-size:12.5px;color:var(--text-3);display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+@media(max-width:720px){.wrap{padding:0 16px 64px}.hero{padding:40px 0 24px}h1{font-size:26px}.sub{font-size:15px}.g3{grid-template-columns:1fr}.toc{gap:5px 14px}.toc a{font-size:11.5px}body{font-size:14px}p,.summary,.card-title{font-size:14px}.item{padding:16px}}
+</style></head><body><div class="wrap">
+<header class="hero"><span class="kicker">X DAILY DIGEST · 2026-12-13</span>
+<h1>X 每日扫描：近三日 AI 关键信息</h1>
+<p class="sub">账号 AI老张 @linus8890 · 覆盖 12-10 至 12-13 · 抓取时点 2026-12-13 04:01–04:06 CST。今天没有新的厂商级硬新闻，是前天 GPT-6.3 Astra 发布后的<strong>社区消化日</strong>：焦点落在「模型能力上来后，硬件和操作方法跟不跟得上」——从爆内存的机器、让 Agent 自己改自己的开源项目，到把研究质量拉满的法则。近三日无新增书签。</p>
+<div class="meta"><span class="meta-chip">推荐 / 关注去重 <b>17</b></span><span class="meta-chip">近三日新增书签 <b>0</b></span><span class="meta-chip">精选 <b>3</b></span><span class="meta-chip">AI 硬新闻 <b>0</b></span></div></header>
+<nav class="toc" aria-label="目录"><a href="#s0"><span class="num">00</span>核心结论</a><a href="#s1"><span class="num">01</span>GPT-6.3 落地摩擦</a><a href="#s2"><span class="num">02</span>递归自我改进开源</a><a href="#s3"><span class="num">03</span>16 条研究法则</a><a href="#s4"><span class="num">04</span>待核实线索</a><a href="#s5"><span class="num">05</span>简表与书签</a><a href="#s6"><span class="num">06</span>方法说明</a></nav>
+<section id="s0"><div class="sec-head"><span class="sec-num">00</span><h2>核心结论</h2></div><div class="grid g3">
+<div class="card"><div class="card-title">今日画像</div><p>大发布后的平静一天。近三日窗口内、推荐与关注两路去重后共 <strong>17 条</strong>可见内容，<strong>无厂商级硬新闻</strong>。绝大多数是 GPT-6.3 Astra 上线后的二次讨论——玩梗、吐槽硬件、谈审美，夹杂几条真正有实操价值的技术与研究方法内容。近三日新增书签为 <strong>0</strong>。</p></div>
+<div class="card"><div class="card-title">今日主线</div><p>主线是<strong>「能力之外」的配套问题浮上台面</strong>：卡兹克为跑 GPT-6.3 爆了一天内存、直接下单 128G MacStudio，说明本地硬件正成为新瓶颈；技术侧出现 <strong>auto-hillclimb</strong>，让 Agent 框架按评估集逐轮改自己；方法侧有人把 VC/咨询的研究心法压成 16 条可直接喂给 AI 的法则。</p></div>
+<div class="card"><div class="card-title">可行动项</div><p>① 想在本地跑新一代模型的，注意内存门槛（见第 01 节）；② 做 Agent 工作流的，值得盯 <code>auto-hillclimb</code> 的递归自改进思路（第 02 节）；③ 16 条研究法则可收进提示词库（第 03 节）；④ Gemini 支持中国大陆为<strong>待核实线索</strong>（第 04 节），先别当成定论。</p></div>
+</div></section>
+
+<section id="s1"><div class="sec-head"><span class="sec-num">01</span><h2>GPT-6.3 落地摩擦：瓶颈第一次卡在硬件上</h2></div>
+<p class="sec-desc">发布后的社区反应里，最值得看的不是吹捧，而是「真用起来卡在哪」。</p>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/Khazix0918/status/2131669139999891918" target="_blank" rel="noopener">为跑 GPT-6.3 爆内存，卡兹克下单 128G MacStudio ↗</a><span class="badge">@Khazix0918</span><span class="item-meta">12-12 16:35 · 22.9 万浏览 · 约 884 赞</span></div>
+<p class="summary">数字生命卡兹克发帖：「限制 GPT-6.3 Astra 大人痛快发挥能力的瓶颈，头一回卡在了硬件上，爆了一天的内存。为了做出好的效果，忍无可忍，直接下单了一台 128G 的 MacStudio，一会接着干。」抓取时约 22.9 万浏览、约 884 赞，是今天互动最高的技术类帖之一。这条是对前天发布帖里「能在单个请求上投入超过一天、反复实验」的侧面印证——官方讲的是能力，用户实测撞上的是内存墙。</p><div class="why"><b>WHY IT MATTERS</b>　新模型的「持久模式」鼓励反复试错、跑长任务，代价就是算力与内存占用陡增；卡兹克这条说明瓶颈已经从「模型会不会」转到「机器扛不扛得住」。对做本地部署或重度 Agent 的人，这是明确的硬件信号：想吃到长任务红利，得先把内存和算力预算算进去。也提示评估模型时不能只看能力分数，实际可跑的吞吐同样关键。</div></div>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/gaoyy9/status/2131582158649323814" target="_blank" rel="noopener">「用 GPT-6.3 前一定要先升级架构」刷屏 ↗</a><span class="badge">@gaoyy9</span><span class="item-meta">12-12 10:49 · 46.2 万浏览 · 约 1639 赞</span></div>
+<p class="summary">博主 @gaoyy9 把「GPT‑6.3 Astra 使用前一定要先升级架构」这句话连刷四遍，没有更多说明。抓取时约 46.2 万浏览、约 1639 赞，是今天浏览最高的一条。它本身不是新闻，更像一句社区梗——借「先升级架构」调侃新模型对配套（硬件、提示方式、工作流）的要求高，和卡兹克爆内存那条形成呼应。</p><div class="why"><b>WHY IT MATTERS</b>　一条高浏览的梗，反映的是集体情绪：大家已经接受「换了新模型不等于直接变强，配套也得跟上」。判断值不值得追新，看的是这种社区体感背后的真实成本（硬件、改造工作量），而不是发布会的漂亮话。这里只作现象记录，不含可验证的技术结论。</div></div>
+</section>
+
+<section id="s2"><div class="sec-head"><span class="sec-num">02</span><h2>技术前沿：auto-hillclimb 让 Agent 框架递归改自己</h2></div>
+<p class="sec-desc">今天技术含量最高的一条，来自关注流，发布时间就在今晨。</p>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/intrstllrninja/status/2131826781770706968" target="_blank" rel="noopener">开源 auto-hillclimb：面向 Agent 框架的递归自我改进循环 ↗</a><span class="badge">@intrstllrninja</span><span class="item-meta">12-13 03:01 · 约 1221 浏览</span></div>
+<p class="summary">开发者 interstellarninja 开源了 <code>auto-hillclimb</code>：一个面向智能体运行框架的「递归自我改进（RSI）」循环。用法是把自己的 Agent 框架（如 hermes、openclaw、pi）接进来，以 Claude Code 作为操作者，它就会一轮一轮（epoch by epoch）自动爬山优化。作者给出的实例：hermes 的爬山过程自己找到一个修复方案，在评估集上取得改进，并在 GitHub 上开了一个 PR。抓取时约 1221 浏览，属刚发布、热度尚低的技术帖。</p><div class="why"><b>WHY IT MATTERS</b>　这和做 Agent、自动化工作流的方向高度相关：把「优化框架本身」变成可自动跑的循环，用评估集当裁判、让 Agent 自己找修复并提 PR，等于给「持续改Prompt/改编排」这一重复劳动上了自动化。值得关注它的实现思路，可借鉴到自己的迭代流程里。当前只是一个个人开源项目、案例单一，实际效果和稳定性需要在自己的任务上验证；帖中未给出仓库地址，有兴趣需进一步找原项目确认。</div></div>
+</section>
+
+<section id="s3"><div class="sec-head"><span class="sec-num">03</span><h2>实用向：让 AI 研究能力强 10 倍的 16 条法则</h2></div>
+<p class="sec-desc">一条长文译介，适合直接存进提示词库。</p>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/Hamburgerai/status/2131293738903433657" target="_blank" rel="noopener">[译] 让研究能力强到可怕：直接喂给 AI 的 16 条法则 ↗</a><span class="badge">@Hamburgerai</span><span class="item-meta">12-11 15:43 · 7.1 万浏览 · 约 767 赞</span></div>
+<p class="summary">博主蛋黄堡译介了风投从业者 Paul Klay 的长文（原文约 17 分钟阅读，抓取时约 7.1 万浏览）。核心观点：AI 时代信息获取已经廉价，真正稀缺的是从噪音里筛出真洞察；但多数 AI 深度研究工具只会堆资料、分不清什么值得关注，而人如果不知道「好研究」长什么样，也看不出 AI 报告的问题。作者把一线心法加上哈佛、斯坦福、麦肯锡的方法压成 16 条法则，前三条是：① 先想清「真问题」——谁用、要做什么决策、为什么现在拍板；② 好问题没有「一眼能抄到的答案」，要多盯冲突点和违和感；③ 按「对结果的影响」排优先级，而不是平均用力。帖子建议把这 16 条直接贴给 AI Agent，同时自己也通读一遍。</p><div class="why"><b>WHY IT MATTERS</b>　这条对「用 AI 做调研」的人直接可用：它把模糊的「帮我研究一下」拆成可检查的步骤，本质是把判断标准前置给人、再由人去验收 AI 的产出——和做深度研究、写报告的实际流程一致。16 条法则可作为提示词模板收藏，尤其适合需要高质量调研的场景。信息为社区译介、原文来自个人作者，方法论可参考，具体效果因人而异。</div></div>
+</section>
+
+<section id="s4"><div class="sec-head"><span class="sec-num">04</span><h2>待核实线索：Gemini 支持地区新增中国大陆</h2></div>
+<p class="sec-desc">来自通知的一条线索，可能重要，但目前只有个人转述，列为待跟踪。</p>
+<div class="callout warn"><span class="t">待核实 · 来源为通知里的个人帖</span>通知中 @James 约 04-13 01:00 发帖称：Gemini 更新了支持地区名单，<strong>中国大陆在列</strong>；并关联此前「OpenAI 到中国开公司、谷歌放开香港限制」等一系列动向，猜测是否放开。帖子附了 Gemini 官方帮助页（support.google.com/gemini/answer/…）作为线索，但抓取时未拿到可核验的原帖链接与官方公告全文。这条若属实是区域性产品可用性的重要变化，但目前只有个人转述、未经官方确认，先按<strong>待核实线索</strong>记录，不做定论。建议以 Gemini 官方支持页和实际访问情况为准再判断。</div>
+</section>
+
+<section id="s5"><div class="sec-head"><span class="sec-num">05</span><h2>简表与通知、书签</h2></div>
+<p class="sec-desc">以下条目相关度低、属玩梗、广告、二手内容或社会议题，按 SOP 只作简表记录，不展开。</p>
+<div class="table-wrap"><table>
+<thead><tr><th>内容</th><th>作者 / 时间</th><th>一句话说明</th></tr></thead>
+<tbody>
+<tr><td>苏茶「量大管饱的订阅清单」</td><td>@Suercha007 · 12-12 10:00</td><td>订阅整理帖，正文为图片，抓取无文字清单，暂不展开。</td></tr>
+<tr><td>CuiMao「人不能没有审美」</td><td>@CuiMao · 12-13 02:47</td><td>看完 GPT-6.3 后的感受帖，情绪向、无实质结论。</td></tr>
+<tr><td>OpenCils 译制直播</td><td>@OpenCils · 12-12 20:07</td><td>他人直播的译制视频，二手内容，非原创动态。</td></tr>
+<tr><td>Grok 购物比价推广</td><td>@elonmusk（标注「已推广」）· 12-13</td><td>Grok 购物助手广告帖，按广告剔除。</td></tr>
+<tr><td>Polkadot 应用上线 Android</td><td>@Polkadot（标注「已推广」）</td><td>加密钱包推广，非 AI 主题，剔除。</td></tr>
+<tr><td>Mediacorp 2027 跨年派对</td><td>@mediacorp</td><td>活动广告，非 AI 主题，剔除。</td></tr>
+<tr><td>木原君「大佬认知」、蛋黄堡研究法则二次讨论</td><td>@JJCC520、@Hamburgerai 等 · 12-11 至 12-12</td><td>情绪/转述向，无独立信息，省略。</td></tr>
+<tr><td>纽约梁案等社会议题帖</td><td>@Hanya Hu、@Nick Sortor、@FatParrot、@徐可KeXu 等 · 12-13</td><td>社会事件与个人情绪，与 AI 主题无关，省略。</td></tr>
+</tbody></table></div>
+<div class="callout info"><span class="t">通知：无近三日未读 AI 要闻</span>通知页当前可见 2 条：一条是 @James 关于 Gemini 支持地区的线索（已列入第 04 节待核实），一条是 @数字生命卡兹克 12-01 的旧帖推送（谈 Agent 调度层交互）。除 Gemini 线索外，无近三日新增要闻。</div>
+<div class="callout info"><span class="t">书签清单：近三日无新增</span>书签页（新版已并入 /i/history，/i/bookmarks 会 302 跳转）逐条用推文 ID（Snowflake）换算收藏时间核对，当前可见 9 条，最新一条为 @Lonely__MH「一个人的自媒体矩阵全线打通」（12-09 20:02），距今天 4 天，已超出近三日（12-10 起）窗口。故本期<strong>近三日无新增书签</strong>，不列旧书签充数。</div>
+</section>
+
+<section id="s6"><div class="sec-head"><span class="sec-num">06</span><h2>方法说明</h2></div>
+<h3>数据来源与口径</h3>
+<p>来源为账号 AI老张 @linus8890 的 X 时间线，抓取顺序按 SOP：书签 → 为你推荐 → 正在关注 → 通知。抓取时点为 2026-12-13 04:01–04:06 CST；「为你推荐」去重后 8 条、「正在关注」去重后 9 条，两路无重叠，合计 17 条。时间戳由 tweet ID 经 Snowflake 换算为北京时间，即 <code>ts_ms = (id &gt;&gt; 22) + 1288834974657</code> 再按 Asia/Shanghai 格式化。热度为抓取瞬间快照，部分帖子的互动数未在列表中完整显示，故如实标注，不做估算。</p>
+<h3>限制</h3>
+<p>X 信息流为算法排序且持续刷新，本报告只覆盖抓取时点可见内容，可能遗漏此前发布但未出现在当次信息流中的帖子。今天无厂商级硬新闻、内容以发布后讨论为主，这是信息流实际状态，不是抓取失败。广告帖、社会议题、情绪/段子及与 AI 主题无关的帖子只作简表或省略。Gemini 支持中国大陆一条来自通知里的个人转述，未拿到官方公告核验，已明确标为待核实线索，请先以 Gemini 官方支持页和实际访问为准。auto-hillclimb 为个人开源项目、案例单一，帖中未给出仓库地址。16 条研究法则为社区译介、方法论供参考。所有内容均为外部信息，未经二次事实核查。</p>
+</section>
+
+<footer>
+<span>X 每日扫描 · 2026-12-13 · AI老张 @linus8890</span>
+<span class="mono">accent: #2563eb · base: 4px · breakpoint: 720px</span>
+</footer>
+</div></body></html>
