@@ -1,0 +1,110 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>X 每日扫描 · 2026-12-14</title><meta name="description" content="AI老张 @linus8890 的 X 每日扫描：近三日 AI 关键信息。本期无厂商硬新闻；主线是 Agent 工程化资料集中出现——Anthropic 20 篇官方工程文章被整理成免费教科书、社区 22 条多 Agent 模式清单，附 Gemini 4 Harness 指南与 Gemini 地区待核实线索。"><meta property="og:title" content="X 每日扫描 · 2026-12-14"><meta property="og:description" content="Agent 工程化资料井喷：Anthropic 20 篇教科书、22 条多 Agent 模式清单、Gemini 4 Harness 指南；无厂商硬新闻，近三日无新增书签。"><meta property="og:type" content="article"><style>
+:root{--bg:#ffffff;--bg-subtle:#fafafa;--bg-muted:#f4f4f5;--text-1:#18181b;--text-2:#52525b;--text-3:#a1a1aa;--border:#e7e7ea;--border-2:#d4d4d8;--accent:#2563eb;--accent-hover:#1d4ed8;--accent-soft:#eff6ff;--accent-border:#bfdbfe;--dark:#0c0c0f;--success:#059669;--success-soft:#ecfdf5;--warning:#d97706;--warning-soft:#fffbeb;--danger:#dc2626;--danger-soft:#fef2f2;--up:#dc2626;--down:#059669;--font-sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;--font-mono:"SF Mono","JetBrains Mono","Fira Code",ui-monospace,Menlo,Consolas,monospace;--r-sm:6px;--r:8px;--r-lg:10px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:var(--font-sans);font-size:15px;line-height:1.7;color:var(--text-1);background:var(--bg-subtle);-webkit-font-smoothing:antialiased}
+.wrap{max-width:980px;margin:0 auto;padding:0 24px 96px}
+a{color:var(--accent);text-decoration:none}a:hover{color:var(--accent-hover);text-decoration:underline}
+code,.mono{font-family:var(--font-mono);font-size:.88em}
+.hero{padding:64px 0 32px;border-bottom:1px solid var(--border)}
+.kicker{display:inline-block;font-family:var(--font-mono);font-size:12px;letter-spacing:.08em;color:var(--accent);background:var(--accent-soft);border:1px solid var(--accent-border);padding:4px 10px;border-radius:999px;margin-bottom:20px}
+h1{font-size:32px;line-height:1.3;font-weight:700;letter-spacing:-.02em;margin-bottom:12px}
+.sub{font-size:16px;color:var(--text-2);max-width:720px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.meta-chip{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;color:var(--text-2);background:var(--bg);border:1px solid var(--border);border-radius:999px;padding:5px 12px}
+.meta-chip b{font-family:var(--font-mono);font-weight:500;color:var(--text-1)}
+.toc{display:flex;flex-wrap:wrap;gap:6px 18px;padding:18px 0;margin-bottom:8px;border-bottom:1px solid var(--border);position:sticky;top:0;z-index:10;background:rgba(250,250,250,.94);backdrop-filter:blur(10px)}
+.toc a{font-size:12.5px;color:var(--text-2);font-family:var(--font-mono)}.toc a:hover{color:var(--accent);text-decoration:none}.toc a .num{color:var(--accent);margin-right:5px}
+section{padding-top:52px}.sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:8px}
+.sec-num{font-family:var(--font-mono);font-size:13px;color:var(--accent);font-weight:600}
+h2{font-size:21px;font-weight:650;letter-spacing:-.01em;line-height:1.4}
+.sec-desc{color:var(--text-2);font-size:14px;margin-bottom:22px;max-width:760px}
+h3{font-size:15px;font-weight:600;margin:26px 0 10px}h3::before{content:"";width:3px;height:14px;background:var(--accent);border-radius:2px;display:inline-block;vertical-align:-2px;margin-right:8px}
+p{margin:10px 0;color:var(--text-2);font-size:14px}strong{color:var(--text-1);font-weight:600}
+.card{background:var(--bg);border:1px solid var(--border);border-radius:var(--r-lg);padding:20px 22px;margin:14px 0}
+.card-title{font-weight:600;font-size:14px;margin-bottom:6px;color:var(--text-1)}
+.grid{display:grid;gap:12px}.g3{grid-template-columns:repeat(3,1fr)}
+.callout{border:1px solid var(--border);border-left-width:3px;border-radius:var(--r);padding:12px 16px;margin:14px 0;font-size:13.5px;line-height:1.65;color:var(--text-2);background:var(--bg)}
+.callout .t{font-weight:600;color:var(--text-1);display:block;margin-bottom:2px}
+.callout.info{border-left-color:var(--accent);background:var(--accent-soft);border-color:var(--accent-border)}
+.callout.warn{border-left-color:var(--warning);background:var(--warning-soft);border-color:#fde68a}
+.item{background:var(--bg);border:1px solid var(--border);border-radius:var(--r-lg);padding:18px 20px;margin:14px 0}
+.item-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;margin-bottom:8px}
+.item-h a.title{font-size:15px;font-weight:650;color:var(--text-1)}
+.item-h a.title:hover{color:var(--accent)}
+.item-meta{font-family:var(--font-mono);font-size:11.5px;color:var(--text-3)}
+.badge{font-family:var(--font-mono);font-size:10.5px;color:var(--accent);background:var(--accent-soft);border:1px solid var(--accent-border);border-radius:4px;padding:1px 6px}
+.summary{font-size:14px;color:var(--text-2);margin:8px 0 10px}
+.why{font-size:13px;color:var(--text-1);background:var(--accent-soft);border-left:3px solid var(--accent);border-radius:var(--r-sm);padding:9px 13px}
+.why b{color:var(--accent);font-family:var(--font-mono);font-size:11.5px;letter-spacing:.03em}
+.table-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:var(--r);background:var(--bg);margin:14px 0}
+table{border-collapse:collapse;width:100%;min-width:540px;font-size:13.5px}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--border);vertical-align:top}
+th{font-weight:600;color:var(--text-1);background:var(--bg-subtle);white-space:nowrap;font-size:12.5px}
+td{color:var(--text-2)}tbody tr:last-child td{border-bottom:none}tbody tr:hover{background:var(--bg-subtle)}
+footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--border);font-size:12.5px;color:var(--text-3);display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+@media(max-width:720px){.wrap{padding:0 16px 64px}.hero{padding:40px 0 24px}h1{font-size:26px}.sub{font-size:15px}.g3{grid-template-columns:1fr}.toc{gap:5px 14px}.toc a{font-size:11.5px}body{font-size:14px}p,.summary,.card-title{font-size:14px}.item{padding:16px}}
+</style></head><body><div class="wrap">
+<header class="hero"><span class="kicker">X DAILY DIGEST · 2026-12-14</span>
+<h1>X 每日扫描：近三日 AI 关键信息</h1>
+<p class="sub">账号 AI老张 @linus8890 · 覆盖 12-11 至 12-14 · 抓取时点 2026-12-14 04:00–04:06 CST。今天没有新的厂商级硬新闻，主线是<strong>「怎么造 Agent」的工程资料集中出现</strong>：Anthropic 官方的 20 篇工程文章被整理成免费图解教科书，社区有人把多 Agent 系统的实践压成 22 条可命名的模式；再往前还有一篇 Gemini 4 运行框架指南可作背景。近三日无新增书签。</p>
+<div class="meta"><span class="meta-chip">推荐 / 关注去重 <b>20</b></span><span class="meta-chip">近三日新增书签 <b>0</b></span><span class="meta-chip">重点 <b>2</b></span><span class="meta-chip">AI 硬新闻 <b>0</b></span></div></header>
+<nav class="toc" aria-label="目录"><a href="#s0"><span class="num">00</span>核心结论</a><a href="#s1"><span class="num">01</span>Anthropic 教科书</a><a href="#s2"><span class="num">02</span>22 条 Agent 模式</a><a href="#s3"><span class="num">03</span>背景：Harness 指南</a><a href="#s4"><span class="num">04</span>待核实线索</a><a href="#s5"><span class="num">05</span>简表与书签</a><a href="#s6"><span class="num">06</span>方法说明</a></nav>
+<section id="s0"><div class="sec-head"><span class="sec-num">00</span><h2>核心结论</h2></div><div class="grid g3">
+<div class="card"><div class="card-title">今日画像</div><p>连续第二天的平静期。近三日窗口内、推荐与关注两路去重后共 <strong>20 条</strong>可见内容（已剔除 4 条广告），<strong>无厂商级硬新闻</strong>。与前两天讨论「模型能力」不同，今天值得看的内容几乎都指向同一件事：把构建智能体的经验沉淀成可查阅、可复用的工程知识。近三日新增书签为 <strong>0</strong>。</p></div>
+<div class="card"><div class="card-title">今日主线</div><p>主线是<strong>「Agent 工程化」资料井喷</strong>：一条把 Anthropic 工程师的 20 篇官方文章整理成免费教科书，覆盖模式、工具、运行框架、安全、规模化五章；另一条把多 Agent 系统的实战经验总结成 22 条带名字的模式。两者一官方、一民间，共同说明智能体构建正从手艺活变成有章可循的工程学科。</p></div>
+<div class="card"><div class="card-title">可行动项</div><p>① 做 Agent 的，Anthropic 教科书值得收藏，尤其「上下文工程」「用 MCP 执行代码降 token」「评估」几节可直接借鉴（第 01 节）；② 多 Agent 编排的，22 条模式可当术语表用来对齐团队讨论（第 02 节）；③ Gemini 中国大陆支持仍是<strong>待核实线索</strong>，昨天已记，今天仍无官方确认（第 04 节）。</p></div>
+</div></section>
+
+<section id="s1"><div class="sec-head"><span class="sec-num">01</span><h2>Anthropic 20 篇工程文章被整理成免费教科书</h2></div>
+<p class="sec-desc">今天信息流里信息密度最高的一条，内容是 Anthropic 官方工程文章的合集整理。</p>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/EdgeFillAI/status/2131841774012477949" target="_blank" rel="noopener">Anthropic 构建 AI 智能体完整教科书：20 篇、5 章、免费 ↗</a><span class="badge">@EdgeFillAI</span><span class="item-meta">12-13 04:01 · 距今 1 天</span></div>
+<p class="summary">博主 @EdgeFillAI 发帖称，Anthropic 自家工程师发布了一套完整的构建 AI 智能体教程，共 20 篇文章，他逐篇画成图解并附上原文链接，直达 anthropic.com/research/ 工程文章库，无课程、无付费墙。内容按 5 章组织：<strong>模式</strong>——构建高效智能体（工作流与自主循环、路由、编排器-评估器）、多智能体研究系统（主智能体协调并行子智能体）、上下文工程（压缩与结构化笔记）、上下文检索（文本块前附上下文，结合嵌入与 BM25）；<strong>工具</strong>——为智能体编写工具、高级工具使用（1000+ 工具目录里的动态搜索）、用 MCP 执行代码（token 从 150K 降到 2K，降 98.7%）、智能体技能（渐进式披露，任务匹配时才加载 SKILL.md）；<strong>运行框架</strong>——长时运行 harness、规划器-构建器-评审器循环、扩展托管智能体（大脑与容器解耦）、智能体评估（代码评分器 + LLM 评判者）；<strong>安全</strong>——Claude Code 沙箱（操作系统级隔离）、自动模式（用户已批准 93% 提示词，改由分类器自动审查风险操作）、约束 Claude、机密推理；<strong>规模化</strong>——评估中的基础设施噪声（CPU／内存／超时对基准的影响可能超过模型本身）、16 个 Claude 并行编写能启动 Linux 内核的 Rust C 编译器。</p><div class="why"><b>WHY IT MATTERS</b>　这套材料把「怎么造 Agent」从零散经验变成结构化的工程知识，覆盖从设计模式到安全边界的完整链路，且免费、直达官方原文，是可以反复查阅的手册。对我们自己做 Agent 框架有直接参考价值：上下文工程、用 MCP 执行代码大幅降 token、以及用代码评分器加 LLM 评判者做评估，都是能落到日常开发里的具体做法。需要说明：文章出自 Anthropic 工程师，把它整理成图解并称为「教科书」的是这位社区博主。</div></div>
+</section>
+
+<section id="s2"><div class="sec-head"><span class="sec-num">02</span><h2>社区总结：多 Agent 系统的 22 条模式</h2></div>
+<p class="sec-desc">一条实操经验清单，把多 Agent 协作里的常见坑命名为可复用的模式。</p>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/dashen_wang/status/2132111683413815587" target="_blank" rel="noopener">Token 足够多能做什么：22 条 Agent 模式清单 ↗</a><span class="badge">@dashen_wang</span><span class="item-meta">12-13 21:53 · 距今 1 天</span></div>
+<p class="summary">博主 @dashen_wang 发帖：「有时候 Token 足够多，真的可以做很多意想不到的事情，只要你敢许愿，AI 敢接活儿」，随后列出 22 条常用模式。节选与工程直接相关的：狗粮循环（Agent 自己开发、使用、找毛病、修）、盲测（让不知情的 Agent 体验产品挑问题）、双生机制（一个干活、一个挑刺）、看门狗（盯住卡死／摸鱼／跑偏的 Agent）、事件锁（防止多个 Agent 抢同一件事互相覆盖代码）、故障注入（故意断网杀进程看能否自愈）、影子运行（新旧系统同时跑，先观察再上线）、能力沉淀（把解决过的问题封装成 Skill／MCP／API）、幂等性（执行百遍不产生百份结果）、检查点恢复（换模型接着干）、反例驱动（设法证明自己错）、任务重放（记录失败现场反复重跑）、权力分离（开发／监督／审批／验收分工）、确定性门禁（硬规矩写死在程序里）、异构协作（不同模型各干各的），另有组织即代码、组织宪章、组织涌现、无进展熔断等条目（原文在此处截断）。</p><div class="why"><b>WHY IT MATTERS</b>　这份清单的价值在于把多 Agent 系统的真实痛点——并发冲突、卡死跑偏、上下文污染、跨窗口恢复、组织协作——提炼成有名字的模式，团队讨论时可以直接「指名道姓」，不必每次从头描述问题。其中能力沉淀、检查点恢复、确定性门禁几条与 DSH 自身的 Agent 机制高度契合，可对照检查现有实现。需要说明：这是社区个人经验总结，不是厂商结论，具体效果因场景而异。</div></div>
+</section>
+
+<section id="s3"><div class="sec-head"><span class="sec-num">03</span><h2>背景参考：Gemini 4 运行框架完整指南</h2></div>
+<p class="sec-desc">这条发布于 12-08，已超出近三日窗口，只作背景，与本期主题互为印证。</p>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/Kiiiiira777/status/2129991946303156239" target="_blank" rel="noopener">How to Build an Agent Harness on Gemini 4（英，11 分钟阅读） ↗</a><span class="badge">@Kiiiiira777</span><span class="item-meta">12-08 01:30 · 距今 6 天 · 超窗口背景</span></div>
+<p class="summary">博主 @Kiiiiira777 分享的一篇英文长文，讲如何在 Gemini 4 上搭一套完整的智能体运行框架（agent harness）。文中要点：Gemini 4 Neon 发布两周后，Sundar Pichai 称 Google API 处理量达 100 万亿 token、Antigravity 日活增长超 60%；Google 官方文档把托管智能体描述为提供「可配置的 agent harness」——强调这是一套运行框架，而非单个模型或聊天机器人。文章梳理了配套的 API 更新：只回答 yes/no 与打分题、零输出 token 的模型（11-11）、工具搜索（11-19，大型工具库不必每轮全量加载）、会话中途加规则不丢缓存（12-03）、缓存前缀最长存活 12 小时（12-04）；再叠加此前的钩子、token 预算、托管智能体的定时触发，指出这些拼起来已是框架的绝大部分，但仍有 7 个缺口，指南逐一把它们接起来并划清 Google 负责到哪、使用者要自己补哪。</p><div class="why"><b>WHY IT MATTERS</b>　最值得注意的不是某个功能，而是「harness（运行框架）」被 Google 官方当作一个独立的产品层明确提出，并在 API 侧补齐沙箱、钩子、缓存等部件——这与本期 Anthropic 教科书把「运行框架」单列一章是同一个信号：智能体运行框架正在成为行业公认的一层，而不是模型的附属品。这条不在近三日窗口内，仅作背景参考。</div></div>
+</section>
+
+<section id="s4"><div class="sec-head"><span class="sec-num">04</span><h2>待核实线索：Gemini 支持地区新增中国大陆</h2></div>
+<p class="sec-desc">沿用昨日的线索，今天通知中未见新的官方确认，继续跟踪。</p>
+<div class="callout warn"><span class="t">待核实 · 来源为通知里的个人帖</span>通知中 @James 于 12-13 发帖称：Gemini 更新了支持地区名单，<strong>中国大陆在列</strong>，并关联此前「OpenAI 到中国开公司、谷歌放开香港限制」等一系列动向作猜测。昨日报告已将其列为待核实线索；今天复查通知，仍只有这条个人转述，未拿到官方公告或页面可核验。请继续以 Gemini 官方支持页与实际访问情况为准，暂不作为定论。</div>
+</section>
+
+<section id="s5"><div class="sec-head"><span class="sec-num">05</span><h2>简表与通知、书签</h2></div>
+<p class="sec-desc">以下条目相关度低、属玩梗、广告、二手内容或流程分享，只作简表记录，不展开。</p>
+<div class="table-wrap"><table>
+<thead><tr><th>内容</th><th>作者 / 时间</th><th>一句话说明</th></tr></thead>
+<tbody>
+<tr><td>Agent + Obsidian 搭第二大脑</td><td>@aiwaremax · 12-13 14:26</td><td>把智能体与笔记库结合的用法分享，个人实践向，无独立新闻。</td></tr>
+<tr><td>agency-agents 角色库获高星</td><td>@haoge6699 · 12-13 05:43</td><td>智能体角色模板仓库的高星动态，未展开正文，仅记录。</td></tr>
+<tr><td>「跑付」操作流程分享</td><td>@WY_mask 12-14 01:18、@0xAllen 12-13 18:52</td><td>涉及买账号、搭 IP 环境的流程分享，合规风险高，不展开、不推荐。</td></tr>
+<tr><td>「用 GPT-6.3 前先升级架构」梗</td><td>@gaoyy9 · 12-12 10:49</td><td>延续前一日的高浏览社区梗，无实质技术结论。</td></tr>
+<tr><td>《I'm 30》及多条二次加工</td><td>@DAN KOE 12-14 01:02，及多位转载者</td><td>文章与情绪向二次加工，与本期技术主线无关，省略。</td></tr>
+<tr><td>智能冰箱梗、活动与悼念帖</td><td>Telegram 智能冰箱、晓辉博士、Midu Yang 等</td><td>玩梗、活动与非 AI 主题，省略。</td></tr>
+<tr><td>Funded Trading、什么值得做、Recl、Tripo</td><td>推荐 / 关注流标注推广</td><td>广告帖，按 SOP 剔除。</td></tr>
+<tr><td>梁杰才等社会议题帖</td><td>@梁杰才 等 · 12-13</td><td>社会事件与个人观点，与 AI 主题无关，省略。</td></tr>
+</tbody></table></div>
+<div class="callout info"><span class="t">通知：无近三日新增 AI 要闻</span>通知页当前可见 2 条：一条是 @James 关于 Gemini 支持地区的线索（已列入第 04 节待核实），一条是 @数字生命卡兹克 12-01 的旧帖推送。除 Gemini 线索外，无近三日新增要闻。</div>
+<div class="callout info"><span class="t">书签清单：近三日无新增</span>书签页（新版已并入 /i/history，/i/bookmarks 会 302 跳转）逐条用推文 ID（Snowflake）换算收藏时间核对，当前可见 4 条，最新一条为 @Lonely__MH「一个人的自媒体矩阵全线打通」（12-09 20:02），距今天 5 天，已超出近三日（12-11 起）窗口。故本期<strong>近三日无新增书签</strong>，不列旧书签充数。</div>
+</section>
+
+<section id="s6"><div class="sec-head"><span class="sec-num">06</span><h2>方法说明</h2></div>
+<h3>数据来源与口径</h3>
+<p>来源为账号 AI老张 @linus8890 的 X 时间线，抓取顺序按 SOP：书签 → 为你推荐 → 正在关注 → 通知。抓取时点为 2026-12-14 04:00–04:06 CST；「为你推荐」去重后 8 条、「正在关注」去重后 12 条，两路无重叠，合计 20 条，其中 4 条为广告、已剔除。时间戳由 tweet ID 经 Snowflake 换算为北京时间，即 <code>ts_ms = (id &gt;&gt; 22) + 1288834974657</code> 再按 Asia/Shanghai 格式化。热度为抓取瞬间快照，本次信息流未完整显示各帖互动数，故不列具体浏览／点赞数字，不做估算。作者只有显示名而没有 @handle 的，按 SOP 应经 X 用户搜索补全 handle。</p>
+<h3>限制</h3>
+<p>X 信息流为算法排序且持续刷新，本报告只覆盖抓取时点可见内容，可能遗漏此前发布但未出现在当次信息流中的帖子。今天无厂商级硬新闻、内容以工程方法整理为主，这是信息流实际状态，不是抓取失败。广告帖、社会议题、情绪段子、流程分享及与 AI 主题无关的帖子只作简表或省略。Anthropic「教科书」的说法与图解整理来自社区博主，文章本身出自 Anthropic 工程师；22 条模式为社区个人经验总结，效果因场景而异；Gemini 4 Harness 指南发布于 12-08、超出近三日窗口，仅作背景；Gemini 支持中国大陆一条为通知里的个人转述，未拿到官方公告核验，已标为待核实线索。所有内容均为外部信息，未经二次事实核查。</p>
+</section>
+
+<footer>
+<span>X 每日扫描 · 2026-12-14 · AI老张 @linus8890</span>
+<span class="mono">accent: #2563eb · base: 4px · breakpoint: 720px</span>
+</footer>
+</div></body></html>
