@@ -1,0 +1,100 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>X 每日扫描 · 2026-12-16</title><meta name="description" content="AI老张 @linus8890 的 X 每日扫描：近三日 AI 关键信息。昨日发布高峰后今天回归平静，无新厂商级重磅发布；主线是社区工具与平台整合——Claude Science 并入 Claude、HeyGen 开源 AI 视频编辑器 Hyperframes、用大模型搭智能体团队与 Orca 指挥 Agent 的教程，附近三日书签核查。"><meta property="og:title" content="X 每日扫描 · 2026-12-16"><meta property="og:description" content="发布热潮后回归平静：Claude Science 并入主应用、HeyGen 开源视频编辑器 Hyperframes、智能体团队与 Orca 教程；近三日无新增书签。"><meta property="og:type" content="article"><style>
+:root{--bg:#ffffff;--bg-subtle:#fafafa;--bg-muted:#f4f4f5;--text-1:#18181b;--text-2:#52525b;--text-3:#a1a1aa;--border:#e7e7ea;--border-2:#d4d4d8;--accent:#2563eb;--accent-hover:#1d4ed8;--accent-soft:#eff6ff;--accent-border:#bfdbfe;--dark:#0c0c0f;--success:#059669;--success-soft:#ecfdf5;--warning:#d97706;--warning-soft:#fffbeb;--danger:#dc2626;--danger-soft:#fef2f2;--up:#dc2626;--down:#059669;--font-sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;--font-mono:"SF Mono","JetBrains Mono","Fira Code",ui-monospace,Menlo,Consolas,monospace;--r-sm:6px;--r:8px;--r-lg:10px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:var(--font-sans);font-size:15px;line-height:1.7;color:var(--text-1);background:var(--bg-subtle);-webkit-font-smoothing:antialiased}
+.wrap{max-width:980px;margin:0 auto;padding:0 24px 96px}
+a{color:var(--accent);text-decoration:none}a:hover{color:var(--accent-hover);text-decoration:underline}
+code,.mono{font-family:var(--font-mono);font-size:.88em}
+.hero{padding:64px 0 32px;border-bottom:1px solid var(--border)}
+.kicker{display:inline-block;font-family:var(--font-mono);font-size:12px;letter-spacing:.08em;color:var(--accent);background:var(--accent-soft);border:1px solid var(--accent-border);padding:4px 10px;border-radius:999px;margin-bottom:20px}
+h1{font-size:32px;line-height:1.3;font-weight:700;letter-spacing:-.02em;margin-bottom:12px}
+.sub{font-size:16px;color:var(--text-2);max-width:720px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.meta-chip{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;color:var(--text-2);background:var(--bg);border:1px solid var(--border);border-radius:999px;padding:5px 12px}
+.meta-chip b{font-family:var(--font-mono);font-weight:500;color:var(--text-1)}
+.toc{display:flex;flex-wrap:wrap;gap:6px 18px;padding:18px 0;margin-bottom:8px;border-bottom:1px solid var(--border);position:sticky;top:0;z-index:10;background:rgba(250,250,250,.94);backdrop-filter:blur(10px)}
+.toc a{font-size:12.5px;color:var(--text-2);font-family:var(--font-mono)}.toc a:hover{color:var(--accent);text-decoration:none}.toc a .num{color:var(--accent);margin-right:5px}
+section{padding-top:52px}.sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:8px}
+.sec-num{font-family:var(--font-mono);font-size:13px;color:var(--accent);font-weight:600}
+h2{font-size:21px;font-weight:650;letter-spacing:-.01em;line-height:1.4}
+.sec-desc{color:var(--text-2);font-size:14px;margin-bottom:22px;max-width:760px}
+h3{font-size:15px;font-weight:600;margin:26px 0 10px}h3::before{content:"";width:3px;height:14px;background:var(--accent);border-radius:2px;display:inline-block;vertical-align:-2px;margin-right:8px}
+p{margin:10px 0;color:var(--text-2);font-size:14px}strong{color:var(--text-1);font-weight:600}
+.card{background:var(--bg);border:1px solid var(--border);border-radius:var(--r-lg);padding:20px 22px;margin:14px 0}
+.card-title{font-weight:600;font-size:14px;margin-bottom:6px;color:var(--text-1)}
+.grid{display:grid;gap:12px}.g3{grid-template-columns:repeat(3,1fr)}
+.callout{border:1px solid var(--border);border-left-width:3px;border-radius:var(--r);padding:12px 16px;margin:14px 0;font-size:13.5px;line-height:1.65;color:var(--text-2);background:var(--bg)}
+.callout .t{font-weight:600;color:var(--text-1);display:block;margin-bottom:2px}
+.callout.info{border-left-color:var(--accent);background:var(--accent-soft);border-color:var(--accent-border)}
+.callout.warn{border-left-color:var(--warning);background:var(--warning-soft);border-color:#fde68a}
+.item{background:var(--bg);border:1px solid var(--border);border-radius:var(--r-lg);padding:18px 20px;margin:14px 0}
+.item-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;margin-bottom:8px}
+.item-h a.title{font-size:15px;font-weight:650;color:var(--text-1)}
+.item-h a.title:hover{color:var(--accent)}
+.item-meta{font-family:var(--font-mono);font-size:11.5px;color:var(--text-3)}
+.badge{font-family:var(--font-mono);font-size:10.5px;color:var(--accent);background:var(--accent-soft);border:1px solid var(--accent-border);border-radius:4px;padding:1px 6px}
+.badge.hot{color:var(--danger);background:var(--danger-soft);border-color:#fecaca}
+.summary{font-size:14px;color:var(--text-2);margin:8px 0 10px}
+.why{font-size:13px;color:var(--text-1);background:var(--accent-soft);border-left:3px solid var(--accent);border-radius:var(--r-sm);padding:9px 13px}
+.why b{color:var(--accent);font-family:var(--font-mono);font-size:11.5px;letter-spacing:.03em}
+.table-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:var(--r);background:var(--bg);margin:14px 0}
+table{border-collapse:collapse;width:100%;min-width:540px;font-size:13.5px}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--border);vertical-align:top}
+th{font-weight:600;color:var(--text-1);background:var(--bg-subtle);white-space:nowrap;font-size:12.5px}
+td{color:var(--text-2)}tbody tr:last-child td{border-bottom:none}tbody tr:hover{background:var(--bg-subtle)}
+footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--border);font-size:12.5px;color:var(--text-3);display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+@media(max-width:720px){.wrap{padding:0 16px 64px}.hero{padding:40px 0 24px}h1{font-size:26px}.sub{font-size:15px}.g3{grid-template-columns:1fr}.toc{gap:5px 14px}.toc a{font-size:11.5px}body{font-size:14px}p,.summary,.card-title{font-size:14px}.item{padding:16px}}
+</style></head><body><div class="wrap">
+<header class="hero"><span class="kicker">X DAILY DIGEST · 2026-12-16</span>
+<h1>X 每日扫描：近三日 AI 关键信息</h1>
+<p class="sub">账号 AI老张 @linus8890 · 覆盖 12-13 至 12-16 · 抓取时点 2026-12-16 04:00–04:10 CST。昨天（12-15）OpenAI 与 Google 接连亮出重磅产品，今天则明显回归平静——<strong>无新的厂商级重磅发布</strong>。近三日的看点转向「工具与整合」：Anthropic 把科研产品 Claude Science 收拢进主应用、HeyGen 开源的视频编辑器 Hyperframes 冲到 10 万星，以及用大模型搭智能体团队、用 Orca 指挥一群 Agent 的社区教程。</p>
+<div class="meta"><span class="meta-chip">关注流去重 <b>10</b></span><span class="meta-chip">推荐流去重 <b>5</b></span><span class="meta-chip">近三日新增书签 <b>0</b></span><span class="meta-chip">重点 <b>2</b></span></div></header>
+<nav class="toc" aria-label="目录"><a href="#s0"><span class="num">00</span>核心结论</a><a href="#s1"><span class="num">01</span>Claude Science 并入</a><a href="#s2"><span class="num">02</span>HeyGen 开源编辑器</a><a href="#s3"><span class="num">03</span>社区教程与简表</a><a href="#s4"><span class="num">04</span>书签与通知</a><a href="#s5"><span class="num">05</span>方法说明</a></nav>
+<section id="s0"><div class="sec-head"><span class="sec-num">00</span><h2>核心结论</h2></div><div class="grid g3">
+<div class="card"><div class="card-title">今日画像</div><p>昨天是久违的发布高峰，今天没有新的厂商级重磅发布。关注流去重 <strong>10 条</strong>、推荐流去重 <strong>5 条</strong>，其中 AI 相关共 <strong>4 条</strong>——1 条官方产品动态、1 个爆火开源工具、2 条社区教程，其余多为社会议题、广告与敏感内容。热度整体平稳，最高的单条约 14 万浏览。</p></div>
+<div class="card"><div class="card-title">今日主线</div><p>主线是<strong>「工具与整合」</strong>而非新品发布：Anthropic 把科研产品 Claude Science 收拢进 Claude 主应用，HeyGen 开源的 AI 视频编辑器 Hyperframes 冲到 10 万余星，社区则在传用 GPT-6.3 一段提示词搭智能体团队、用 Orca 一个人指挥一群 Agent。昨天大厂把助手推向「执行者」，今天社区在补上「怎么用它干活」。</p></div>
+<div class="card"><div class="card-title">可行动项</div><p>① 用 Claude Science 做科研的，注意独立应用<strong>明天停用</strong>，需尽快把项目、聊天记录、文件和项目记忆导入 Claude（第 01 节）；② 想做 AI 视频的，可看 HeyGen 开源的 Hyperframes，写 HTML 就能渲染 MP4（第 02 节）；③ 想上手多智能体，可参考 Orca 教程（第 03 节）；④ 近三日无新增书签，无需翻旧。</p></div>
+</div></section>
+
+<section id="s1"><div class="sec-head"><span class="sec-num">01</span><h2>平台整合：Claude Science 并入 Claude 主应用</h2></div>
+<p class="sec-desc">今天唯一的厂商级产品动态，来自 Anthropic 的 Claude 官方账号，今晨 03:07 发布。</p>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/claudeai/status/2132915468659052919" target="_blank" rel="noopener">Claude Science 的访问权限将迁移至 Claude ↗</a><span class="badge">官方发布</span><span class="badge">@claudeai</span><span class="item-meta">12-16 03:07 · 14 万浏览 · 184 回复 / 157 转帖 / 2265 赞 / 414 收藏</span></div>
+<p class="summary">Claude 官方发帖宣布：Claude Science 的访问权限将迁移至 Claude，让研究人员能在同一个平台上做科研工作，同时使用其他项目与工具；核心功能保持不变，包括在自己的集群上运行任务、迭代分析、生成可复现的结果。关键时间在正文里——<strong>Pro、Max、Ultra 和 Team 套餐的独立应用访问权限将于明天终止</strong>，Enterprise 套餐为 1 月 8 日；官方特别提示，可以随时把项目、聊天记录、文件和项目记忆导入 Claude，即使在访问权限终止之后也可以。帖子附了 claude.com 的说明链接，标题为「让 Claude Science 更易于使用和分享」。以上互动数为抓取时点快照。</p><div class="why"><b>WHY IT MATTERS</b>　这是一次产品线收拢：Anthropic 把面向科研的独立产品并回主平台，减少多应用切换，把研究能力做成 Claude 里的一个场景。对科研用户有两件事要立刻处理——一是独立应用<strong>明天停用</strong>（Enterprise 稍晚），要抓紧把已有工作迁进来；二是官方明确数据随时可导入、且终止后仍可导入，缓解了「迁移会不会丢数据」的顾虑，可以按自己的节奏整理。这一动作也延续了近期的方向：把分散的能力整合进统一入口。</div></div>
+</section>
+
+<section id="s2"><div class="sec-head"><span class="sec-num">02</span><h2>开源工具：HeyGen 开源 AI 视频编辑器 Hyperframes</h2></div>
+<p class="sec-desc">推荐流里热度最高的一条，12-14 发布，指向 HeyGen 新开源的项目。</p>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/AdrianPunk115/status/2132363543018410316" target="_blank" rel="noopener">「这个东西的牛逼之处在于，你用一下就再也停不下来！」↗</a><span class="badge hot">社区热帖</span><span class="badge">@AdrianPunk115</span><span class="item-meta">12-14 14:34 · 13.4 万浏览 · 20 回复 / 70 转帖 / 472 赞 / 1204 收藏</span></div>
+<p class="summary">一条简短的推荐帖，只贴出 GitHub 链接 <a href="https://github.com/heygen-com/hyperframes" target="_blank" rel="noopener">github.com/heygen-com/hyperframes ↗</a>，配文说「用一下就再也停不下来」。顺着链接核对，这是视频生成公司 HeyGen 开源的 AI 视频编辑器 <strong>Hyperframes</strong>：官方简介是「开源 AI 视频编辑器——剪辑你自己的素材，或用 Claude Code、Codex 或免费的 Studio 应用创作和重制任何视频；写 HTML，渲染 MP4」。项目用 TypeScript 编写，截至抓取时约 <strong>10.6 万星</strong>，最近更新在 12-15。帖子本身信息很少，项目性质与数据由 GitHub 仓库页核实补充。</p><div class="why"><b>WHY IT MATTERS</b>　它的意义在于把「AI 视频编辑」做成可编程、可开源的形态：用写 HTML 的方式描述视频，再渲染成 MP4，而且明确支持用 Claude Code、Codex 这类编程智能体来驱动。对做内容的人，这提供了一条「用代码精确控制视频、而不是靠提示词碰运气」的路径；对开发者，一个视频公司把核心编辑器开源、且迅速攒到 10 万余星，值得作为一个可二次开发的视频生成底座来关注。星数为抓取时点快照。</div></div>
+</section>
+
+<section id="s3"><div class="sec-head"><span class="sec-num">03</span><h2>社区教程与简表</h2></div>
+<p class="sec-desc">以下两条为社区分享的使用教程，属经验内容而非厂商公告，按 SOP 只作简表记录，各附说明。</p>
+<div class="table-wrap"><table>
+<thead><tr><th>内容</th><th>作者 / 时间</th><th>说明</th></tr></thead>
+<tbody>
+<tr><td><a href="https://x.com/AnatoliKopadze/status/2132490893597053407" target="_blank" rel="noopener">一段提示词让 GPT-6.3 Astra 搭出完整 AI 智能体团队 ↗</a></td><td>@AnatoliKopadze · 12-14 23:00</td><td>分享提示词，称粘贴到 GPT-6.3 Astra 即可搭好第一个智能体团队，含提示词、工具、工作流；2749 赞 / 4975 收藏。属社区玩法分享，「一段提示词搞定」的说法未核实，按需取用。</td></tr>
+<tr><td><a href="https://x.com/xaiwind/status/2132808136914509988" target="_blank" rel="noopener">超详细 Orca 教程：一个人指挥一群 AI Agent ↗</a></td><td>@xaiwind · 12-15 20:01</td><td>文章教程，讲 Orca（Bots inside your agent IDE）从入门到精通，主打在编辑器里指挥多个 Agent；3.8 万浏览 / 297 赞 / 584 收藏。想上手多智能体编排可作参考。</td></tr>
+<tr><td>迈阿密 G20 峰会全家福站位</td><td>@kugo_A10 · 12-15 09:35</td><td>社会议题，与 AI 主题无关，简表记录。</td></tr>
+<tr><td>「安全翻墙指南」图文</td><td>@Suu766 · 12-15 18:42</td><td>敏感内容，仅记录标题，不展开、不推荐。</td></tr>
+<tr><td>GPT-6.3 Astra 登陆 ChatLLM 一站式订阅</td><td>@abacusai · 12-15 08:47</td><td>明确标注广告帖，剔除。</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="s4"><div class="sec-head"><span class="sec-num">04</span><h2>书签与通知</h2></div>
+<div class="callout info"><span class="t">书签清单：近三日无新增</span>书签页（新版已并入 /i/history，/i/bookmarks 会 302 跳转）逐条用推文 ID（Snowflake）换算收藏时间核对，当前全量 9 条，最新一条为 @Lonely__MH「一个人的自媒体矩阵全线打通」（12-09 20:02），距今 7 天，已超出近三日（12-13 起）窗口。故本期<strong>近三日无新增书签</strong>，不列旧书签充数。</div>
+<div class="callout info"><span class="t">通知：无近三日新增 AI 要闻</span>通知页当前可见 2 条：一条是 @CuiMao 2 小时前关于「代充 GPT 账号比自己充还贵」的个人吐槽，一条是 @数字生命卡兹克 12-01 谈 Agent 调度层交互的旧帖推送。均无实质 AI 新闻。</div>
+</section>
+
+<section id="s5"><div class="sec-head"><span class="sec-num">05</span><h2>方法说明</h2></div>
+<h3>数据来源与口径</h3>
+<p>来源为账号 AI老张 @linus8890 的 X 时间线，抓取顺序按 SOP：书签 → 为你推荐 → 正在关注 → 通知。抓取时点为 2026-12-16 04:00–04:10 CST；「正在关注」去重后 10 条、「为你推荐」去重后 5 条。时间戳由 tweet ID 经 Snowflake 换算为北京时间，即 <code>ts_ms = (id &gt;&gt; 22) + 1288834974657</code> 再按 Asia/Shanghai 格式化。热度为抓取瞬间快照，帖子互动数如实标注，不做估算。</p>
+<h3>限制</h3>
+<p>X 信息流为算法排序且持续刷新，本报告只覆盖抓取时点可见内容，可能遗漏此前发布但未出现在当次信息流中的帖子。今天的两条重点——Claude Science 迁移的内容取自官方推文正文；Hyperframes 的项目性质与星数由 GitHub 仓库页核实补充，因为原始推荐帖本身只有一句配文和一个链接。两条教程帖为社区经验分享，其中「一段提示词搭好智能体团队」的说法未经核实，按需参考。所有内容均为外部信息，未经二次事实核查，实际可用范围请以各厂商官方说明为准。</p>
+</section>
+
+<footer>
+<span>X 每日扫描 · 2026-12-16 · AI老张 @linus8890</span>
+<span class="mono">accent: #2563eb · base: 4px · breakpoint: 720px</span>
+</footer>
+</div></body></html>
