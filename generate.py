@@ -126,6 +126,9 @@ INDEX_STYLE = """
     padding:22px 26px; margin-bottom:20px; box-shadow:var(--shadow); }
   header h1 { font-size:24px; font-weight:800; }
   header .sub { margin-top:6px; font-size:13.5px; opacity:.92; }
+  header .nav { display:flex; gap:16px; margin-top:10px; }
+  header .nav a { font-size:13px; color:#fff; text-decoration:none; opacity:.92; }
+  header .nav a:hover { text-decoration:underline; opacity:1; }
   main { display:flex; gap:18px; align-items:flex-start; }
   .viewer-wrap { flex:1; min-width:0; }
   iframe { width:100%; height:82vh; border:1px solid var(--border); border-radius:12px; background:var(--card);
@@ -324,6 +327,10 @@ def gen_index(manifest):
   <header>
     <h1>🚀 AI HOT 速递 · 归档</h1>
     <div class="sub">每日 AI 资讯精选 · 默认展示最新一期，点击右侧日期查看历史</div>
+    <div class="nav">
+      <a href="xainews/index.html">X AI 资讯速递</a>
+      <a href="Interpret/index.html">深度解读</a>
+    </div>
   </header>
   <main>
     <select id="picker" class="picker" aria-label="选择日期"></select>

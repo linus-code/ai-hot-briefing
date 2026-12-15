@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>X 书签与近3天扫描 · 2026-12-02</title>
+<style>
+:root{
+  --bg:#ffffff; --bg-subtle:#fafafa; --bg-muted:#f4f4f5;
+  --text-1:#18181b; --text-2:#52525b; --text-3:#a1a1aa;
+  --border:#e7e7ea; --border-2:#d4d4d8;
+  --accent:#2563eb; --accent-hover:#1d4ed8; --accent-soft:#eff6ff; --accent-border:#bfdbfe;
+  --dark:#0c0c0f;
+  --success:#059669; --warning:#d97706; --danger:#dc2626;
+  --font-sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif;
+  --font-mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,monospace;
+  --r-sm:6px; --r:8px; --r-lg:10px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text-1);font-family:var(--font-sans);font-size:15px;line-height:1.7;-webkit-font-smoothing:antialiased}
+.wrap{max-width:960px;margin:0 auto;padding:32px 24px 64px}
+.mono{font-family:var(--font-mono)}
+header{display:flex;flex-direction:column;gap:8px;padding-bottom:20px;border-bottom:1px solid var(--border)}
+.kicker{font-family:var(--font-mono);font-size:12px;color:var(--accent);letter-spacing:.04em}
+h1{font-size:27px;font-weight:700;letter-spacing:-.02em;line-height:1.3}
+.meta{font-size:13px;color:var(--text-2)}
+.meta b{color:var(--text-1);font-weight:600}
+section{padding-top:34px}
+.sec-head{display:flex;align-items:baseline;gap:12px;padding-bottom:12px;border-bottom:1px solid var(--border);margin-bottom:18px}
+.sec-num{font-family:var(--font-mono);font-size:12px;color:var(--accent);font-weight:600}
+h2{font-size:19px;font-weight:700;letter-spacing:-.01em}
+h3{font-size:15px;font-weight:650;color:var(--text-1);margin:22px 0 10px}
+p{color:var(--text-2);margin-bottom:12px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.card{background:var(--bg-subtle);border:1px solid var(--border);border-radius:var(--r);padding:16px}
+.card .lbl{font-family:var(--font-mono);font-size:11px;color:var(--accent);margin-bottom:8px}
+.card strong{display:block;font-size:14px;margin-bottom:6px}
+.card p{font-size:13px;margin:0;color:var(--text-2)}
+.item{padding:16px 0;border-bottom:1px solid var(--border)}
+.item:last-child{border-bottom:none}
+.item .top{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:6px}
+.item a.t{color:var(--text-1);font-weight:650;text-decoration:none;border-bottom:1px solid var(--accent-border)}
+.item a.t:hover{color:var(--accent)}
+.tag{font-family:var(--font-mono);font-size:11px;padding:1px 7px;border-radius:var(--r-sm);background:var(--accent-soft);color:var(--accent);border:1px solid var(--accent-border)}
+.tag.g{background:var(--bg-muted);color:var(--text-2);border-color:var(--border)}
+.tag.w{background:#fff7ed;color:var(--warning);border-color:#fed7aa}
+.item .stat{font-family:var(--font-mono);font-size:12px;color:var(--text-3)}
+.item .summary{font-size:14px;color:var(--text-2);margin:4px 0 8px}
+.item .why{font-size:13px;color:var(--text-2);margin-top:6px;padding-left:10px;border-left:2px solid var(--accent-border)}
+.item .why b{color:var(--accent);font-weight:600}
+.table-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:var(--r)}
+table{border-collapse:collapse;width:100%;font-size:13px;min-width:700px}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--border);vertical-align:top}
+th{background:var(--bg-muted);font-weight:600;color:var(--text-1);white-space:nowrap;font-size:12px}
+tr:last-child td{border-bottom:none}
+td a{color:var(--accent);text-decoration:none}
+td a:hover{text-decoration:underline}
+td .d{font-family:var(--font-mono);font-size:12px;color:var(--text-3);white-space:nowrap}
+td .s{font-family:var(--font-mono);font-size:12px;color:var(--text-2);white-space:nowrap}
+.note{background:var(--bg-subtle);border:1px solid var(--border);border-radius:var(--r);padding:14px 16px;font-size:13px;color:var(--text-2);margin-top:14px}
+.note b{color:var(--text-1)}
+code{font-family:var(--font-mono);background:var(--bg-muted);padding:1px 5px;border-radius:4px;font-size:12px;color:var(--text-1)}
+pre{background:var(--dark);color:#e4e4e7;border-radius:var(--r);padding:16px;overflow-x:auto;font-family:var(--font-mono);font-size:12.5px;line-height:1.6;margin:10px 0}
+pre .c{color:#71717a}
+ol,ul{padding-left:20px;color:var(--text-2);font-size:14px}
+li{margin-bottom:6px}
+footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--border);font-size:12px;color:var(--text-3);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+@media(max-width:720px){
+  .wrap{padding:24px 16px 48px}
+  .cards{grid-template-columns:1fr}
+  h1{font-size:22px}
+  body{font-size:14px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <span class="kicker">X DAILY DIGEST · 每日 04:00 自动扫描</span>
+  <h1>X 书签与近 3 天扫描</h1>
+  <div class="meta">扫描时点 <b>2026-12-02 04:00 CST</b> · 近 3 天窗口 <b>11-29 → 12-02</b> · 账号 <b>@linus8890</b> · 数据 <b>书签 33 / 推荐 149 / 关注 107 / 通知 4</b></div>
+</header>
+
+<section id="s0">
+  <div class="sec-head"><span class="sec-num">00</span><h2>核心结论</h2></div>
+  <div class="cards">
+    <div class="card"><div class="lbl">01 · 画像</div><strong>Agent 工程仍是主线，Hermes 成新焦点</strong><p>关注流与推荐流高度重合在 Agent 调度、多智能体验证与 Hermes Agent 上；本期最热帖是卡兹克的「Agent 调度层交互」设计复盘（835 赞），NVIDIA GTC 官方直播帖热度最高（1,193 赞）。</p></div>
+    <div class="card"><div class="lbl">02 · 主线</div><strong>调度范式 + 验证工程 + 国产算力</strong><p>三条线：卡兹克用「预设职位 + @」取代桌面端 APP 的调度交互、23 岁开发者用验证层管 300 个 Claude agent、DeepSeek 开源昇腾 950DT 引擎与算子层（单卡创收仍差 GB300 约 2.7 倍）。</p></div>
+    <div class="card"><div class="lbl">03 · 可行动</div><strong>先读调度交互帖与昇腾开源解读</strong><p>优先看卡兹克 Agent 调度帖（本期最热、可抄的交互范式）、DeepSeek 昇腾开源解读、Hermes 案例征集；Opus 5.5「降智」与 5.6 传闻、AI 降速讨论需注意未经官方确认。</p></div>
+  </div>
+  <div class="note"><b>运行说明</b> · 本次浏览器 CDP 通道曾崩溃（端口漂移、连接反复断开），已通过独立守护进程重建稳定 Chrome（端口 9333）恢复；登录态 Cookie 3 条齐全、个人资料指向 /linus8890，无需重新注入。全程未使用 ego_login_import（macOS 已知 bug）。</div>
+</section>
+
+<section id="s1">
+  <div class="sec-head"><span class="sec-num">01</span><h2>近 3 天关键信息</h2></div>
+  <p>按主题分组，时间为北京时间（CST = UTC+8），热度为抓取时点快照。每条附原帖链接、一段较详细的背景总结与「为什么重要」。已剔除广告（Promoted）、加密行情、情感八卦、交友搭子、番号引流及猎奇内容。</p>
+
+  <h3>A · Agent 调度与多智能体工程</h3>
+
+  <div class="item">
+    <div class="top"><a class="t" href="https://x.com/i/web/status/2127583175929123025" target="_blank" rel="noopener">数字生命卡兹克：Agent 调度层的交互范式——预设职位 + @</a><span class="tag">Agent</span><span class="stat">12-01 09:58 · 835赞 / 76转 / 327评 · 本期最热</span></div>
+    <p class="summary">卡兹克花很久调研了市面上主流的 Agent 调度产品，最后结论是：最符合普通人直觉的方式不是复杂的编排面板，而是「先预设好各个 Agent 的职位，然后像在群里 @同事一样直接调用」——人看回看也容易理解，Agent 之间互相调度也很简单。他自己实测用了 2–3 天后，基本已经不再打开那几家的桌面端 APP。这条在评论区引发了 327 条讨论，是本期互动量最高的一条。</p>
+    <div class="why"><b>WHY IT MATTERS</b> · 这是一个可低成本抄作业的交互设计结论：多 Agent 系统的门槛可能不在编排能力，而在「人能不能直观理解和介入」。对做工作流 / 助手产品的人有直接参考价值。</div>
+  </div>
+
+  <div class="item">
+    <div class="top"><a class="t" href="https://x.com/i/web/status/2127650673525502360" target="_blank" rel="noopener">CoderDaMing：23 岁开发者用验证层管 300 个 Claude agent</a><span class="tag">多智能体</span><span class="stat">12-01 14:27 · 81赞 / 15转 / 4评</span></div>
+    <p class="summary">一条被转了 15 次的工程实践：一位 23 岁开发者同时跑 300 个 Claude 代码 agent，每个输出都必须先过一层验证才算数——打开仪表板能看到 300 个 agent 同时写代码、互相审核，每个输出在 100 毫秒内与源代码对照。他扫了 100 份公司资料三遍、零错误，结果全部直接导入 Obsidian。这被视为「验证工程」从概念走向规模化落地的样本。</p>
+    <div class="why"><b>WHY IT MATTERS</b> · 印证了本期另一条观点「Code Is Easy, Trust Is Hard」：当 agent 数量上去后，瓶颈从「生成」转移到「验证」。这种「验证层 + 知识库沉淀」的架构值得在自建 Agent 流程中借鉴。</div>
+  </div>
+
+  <div class="item">
+    <div class="top"><a class="t" href="https://x.com/i/web/status/2127689410120389008" target="_blank" rel="noopener">witcheer：征集 Hermes Agent 在编码之外的使用案例</a><span class="tag">Hermes</span><span class="stat">12-01 17:01 · 156赞 / 12转 / 59评</span></div>
+    <p class="summary">Hermes Agent 社区正在系统收集「编码以外」的真实用例：你的 agent 现在帮你处理哪一项日常的、非技术性的工作？收集到的案例会直接汇总进一份共享文档。这条有 59 条评论，说明社区对「Agent 走出代码编辑器」的兴趣正在快速上升。同期 Teknium 也发帖宣布「欢迎加入 Hermes Agent 团队」，货架据报道来自 Nous Research 的产品线持续扩张。</p>
+    <div class="why"><b>WHY IT MATTERS</b> · Hermes 正在从编码工具向通用生活/工作 agent 演进，案例库是判断它成熟度的好窗口；如果你在找「非技术岗怎么用 agent」的灵感，这份众包文档值得跟进。</div>
+  </div>
+
+  <div class="item">
+    <div class="top"><a class="t" href="https://x.com/i/web/status/2127611681664585956" target="_blank" rel="noopener">nick_explores：堵车时用 Hermes 在手机上随手做了个游戏</a><span class="tag">Hermes</span><span class="stat">12-01 11:52 · 18赞 / 3转</span></div>
+    <p class="summary">作者感恩节周末因轮胎爆了堵在路上，用 Teknium 的 Hermes 智能体、通过手机随手开发了把 lightning（闪电）装进瓶子的小游戏。这类「碎片时间 + 手机 + agent = 可交付产物」的案例，正好是上一条 Hermes 案例征集想要的那类非编码场景。虽然热度不高，但很能说明 agent 的使用门槛正在下降。</p>
+    <div class="why"><b>WHY IT MATTERS</b> · 移动端 agent 若真能做到「随手出活」，会显著改变碎片时间的利用方式；这类小案例是观察 agent 平民化进程的敏锐信号。</div>
+  </div>
+
+  <h3>B · 国产算力与模型动态</h3>
+
+  <div class="item">
+    <div class="top"><a class="t" href="https://x.com/i/web/status/2127767191403761668" target="_blank" rel="noopener">CuiMao：DeepSeek 开源昇腾 950DT 引擎与算子层，单卡创收仍差 GB300 约 2.7 倍</a><span class="tag">国产算力</span><span class="stat">12-01 22:10 · 385赞 / 32转 / 41评</span></div>
+    <p class="summary">DeepSeek 开源了昇腾 950DT 的引擎与算子层，评论者称赞「梁子配享太庙」，但随即用图中的数据泼了冷水：只有在「长任务 + 缓存命中率大于 97% + 集群维持 80% 功耗」三条同时满足时，单卡创收能力才能达到 GB300 的 37%——也就是 117.9 元 对 318.1 元，差约 2.7 倍。他判断 vLLM 和 SGLang 生态有的忙了。</p>
+    <div class="why"><b>WHY IT MATTERS</b> · 这是少见的「国产算力真实商业性」量化对比：开源补的是软件栈，硬件性价比差距仍在。对关注 AI 基建、部署成本的人是有价值的冷静参考。</div>
+  </div>
+
+  <div class="item">
+    <div class="top"><a class="t" href="https://x.com/i/web/status/2127800034234446225" target="_blank" rel="noopener">CuiMao：Opus 5.5「降智严重」与 5.6 传闻，撞上达里奥的延缓发布表态</a><span class="tag w">待核实</span><span class="stat">12-02 00:20 · 49赞 / 3转 / 13评</span></div>
+    <p class="summary">有用户反映最近 Opus 5.5 降智明显，按惯例 5.6 应该快发布；但 Anthropic CEO 达里奥又公开表示要延缓新模型发布，两条信息形成矛盾。这与此前 xiaohuiyuan 的视频内容呼应——Anthropic 与 OpenAI 的 CEO 同天各发文主张「AI 要降速」，被认为 Anthropic 这次确实有实际举措。这些均属社区观察与传闻，尚无官方确认。</p>
+    <div class="why"><b>WHY IT MATTERS</b> · 「模型降智 + 头部公司主动降速」若成立，会影响选型与节奏规划；但目前证据主要是体感与二手解读，请勿据此做采购或技术栈决策。</div>
+  </div>
+
+  <div class="item">
+    <div class="top"><a class="t" href="https://x.com/i/web/status/2127838642726920292" target="_blank" rel="noopener">NVIDIA 官方：GTC 华盛顿特区直播，聚焦基础设施/安全/物理 AI/开放模型/智能体</a><span class="tag">官方</span><span class="stat">12-02 02:54 · 1,193赞 / 123转 / 76评 · 热度最高</span></div>
+    <p class="summary">NVIDIA 官方账号直播了 GTC 华盛顿特区活动，预告涵盖基础设施、安全、物理 AI、开放模型与智能体等方向的最新发布。这是本期抓取样本里热度最高的一条（1,193 赞、123 转），说明硬件/基建侧的官方动作依然是社区焦距。具体发布内容需回看直播回放，帖子本身只是预告。</p>
+    <div class="why"><b>WHY IT MATTERS</b> · GTC 是 AI 基建的风向标，五个方向里「开放模型 + 智能体 + 物理 AI」与上层应用最相关，值得作为下一阶段工具选型的背景信号。</div>
+  </div>
+
+  <div class="item">
+    <div class="top"><a class="t" href="https://x.com/i/web/status/2127578261681263034" target="_blank" rel="noopener">lanhubiji：Anthropic 密码学新文章解读——抗量子转哈希签名</a><span class="tag">安全</span><span class="stat">12-01 09:39 · 59赞 / 8转 / 17评</span></div>
+    <p class="summary">作者结合 Anthropic 新发的密码学文章与顶尖密码学家的解读给出两点判断：一是量子威胁「不会产生」，因为需要动用量子计算机且当前常数巨大，暂时不用担心；二是「要做好准备」，最好不要再用格（lattice）类方案，而应转向哈希签名（hash-based signatures）。这是一条技术性较强、讨论质量较高的解读。</p>
+    <div class="why"><b>WHY IT MATTERS</b> · 如果「弃格转哈希」成为趋势，会影响长期依赖格密码的系统设计；对负责安全架构的人是一条值得深入读原文的前瞻提示。</div>
+  </div>
+
+  <h3>C · 提示词、设计与内容工具</h3>
+
+  <div class="item">
+    <div class="top"><a class="t" href="https://x.com/i/web/status/2127599413153730643" target="_blank" rel="noopener">数字生命卡兹克：「神经病式 Prompt」——要有想象力</a><span class="tag">提示词</span><span class="stat">12-01 11:03 · 399赞 / 27转 / 66评</span></div>
+    <p class="summary">卡兹克分享了他称之为「神经病式 Prompt」的方法：写提示词时不要拘泥于常规描述，而是要「有想象力」，跳出线性、刻板的指令套路。帖子配了大量示例，引发 66 条讨论、399 赞，是本期互动量第二高的实用向内容。这与他在 Agent 调度帖里的思路一脉相承——都在强调打破「标准答案式」的思维定式。</p>
+    <div class="why"><b>WHY IT MATTERS</b> · 在模型能力趋同的背景下，提示词的结构化想象力正在成为效果差异的来源；这类经验对做生成式内容的人有直接的实操启发。</div>
+  </div>
+
+  <div class="item">
+    <div class="top"><a class="t" href="https://x.com/i/web/status/2127816582684709094" target="_blank" rel="noopener">MrLarus：Images 2.6 把传统日本艺术转成大胆展览海报（附结构化提示词）</a><span class="tag">生图</span><span class="stat">12-02 01:26 · 15赞 / 2转</span></div>
+    <p class="summary">作者用 Images 2.6 把传统日本艺术转化为展览海报：巨型汉字与能剧面具、瓷器、古典绘画和织锦交织，给出四个可直接复用的方向——面具（能剧艺术）、蓝色（瓷器山水）、源氏（金色宫廷故事）、丝线（织成字体）。他还附了一份结构化提示词模板，含「展览主题 / 日英标题 / 传统工艺 / 主体 / 字体交互」等占位字段，适合文化海报与编辑设计。</p>
+    <div class="why"><b>WHY IT MATTERS</b> · 这类「模板化 + 可替换占位符」的提示词比散装描述更易复用和版本管理，适合沉淀成团队的设计资产。</div>
+  </div>
+
+  <div class="item">
+    <div class="top"><a class="t" href="https://x.com/i/web/status/2127650346004852820" target="_blank" rel="noopener">李岳：用 Antigravity + Gemini 4 Neon 做自动化剪辑</a><span class="tag">视频</span><span class="stat">12-01 14:25 · 8赞</span></div>
+    <p class="summary">作者指出，如果不打算用 Opus 5.5 做炫酷视频，可以用 Antigravity 搭配 Gemini 4 Neon 走自动化剪辑，从 0 到 1 一样能做出好看的视频。这与本期另一条「免费无限生视频工具 + 首尾帧参考」的内容一起，构成了低成本视频生产的两条路径：一条走 Agent 剪辑，一条走免费模型 API。</p>
+    <div class="why"><b>WHY IT MATTERS</b> · 「编码 Agent + 多模态模型」正在成为视频剪辑的新组合，对做短视频批量生产的人提供了可尝试的省钱路线。</div>
+  </div>
+
+  <h3>D · 平台、生态与省钱</h3>
+
+  <div class="item">
+    <div class="top"><a class="t" href="https://x.com/i/web/status/2127665702782066719" target="_blank" rel="noopener">Adrian Punk：Gemini 4 内部代号全是化学元素</a><span class="tag w">传闻</span><span class="stat">12-01 15:26 · 16赞 / 2转</span></div>
+    <p class="summary">一个有趣的细节：Gemini 4 这一代的内部代号据传全部采用化学元素——Hydrogen（氢）对应轻量快速版（最轻的元素对应最轻的模型），Carbon（碳）对应主力版（碳能搭出最复杂分子、是生命骨架，对应能处理复杂任务的模型）。这类命名规律属于社区观察，尚未获官方确认，但为理解模型矩阵定位提供了有趣的视角。</p>
+    <div class="why"><b>WHY IT MATTERS</b> · 若代号属实，可据此判断各版本的定位与选型；但本质仍是传闻，请以官方发布为准。</div>
+  </div>
+
+  <div class="item">
+    <div class="top"><a class="t" href="https://x.com/i/web/status/2127767447365468643" target="_blank" rel="noopener">Adrian Punk：增长圈的热词从 SEO 变成 GEO</a><span class="tag">趋势</span><span class="stat">12-01 22:11 · 7赞</span></div>
+    <p class="summary">作者跟几个做增长的朋友吃饭，发现聊得最多的词已经不是 SEO 而是 GEO（生成式引擎优化）：以前用户习惯去百度或谷歌搜、在一堆链接里自己点自己比，运营只要把关键词顶到第一页就有流量；现在越来越多人遇到问题直接问 ChatGPT、Perplexity 这类 AI。他还在另一条帖子里补充：GEO 的典型场景是「你能描述出来但不知道叫什么的东西」，生活中其实早已离不开。</p>
+    <div class="why"><b>WHY IT MATTERS</b> · 内容分发的入口正在从「搜索结果页」转向「AI 回答」，GEO 正在成为新的运营必修课，值得提前布局内容的结构化与可引用性。</div>
+  </div>
+
+  <div class="item">
+    <div class="top"><a class="t" href="https://x.com/i/web/status/2127762892867199442" target="_blank" rel="noopener">ahhhhfs：腾讯又推新输入法 Chatterfly——AI 语音 + 智能润色</a><span class="tag">产品</span><span class="stat">12-01 21:53 · 11赞 / 1转</span></div>
+    <p class="summary">腾讯在已有 QQ 输入法、搜狗输入法、微信输入法之外，又推出一款名为 Chatterfly 的输入法，定位是 AI 语音输入 + 智能文本润色，对标 Wispr Flow、Typeless 这类海外 AI 语音工具。大厂在输入法这个高频入口持续加码 AI，说明「语音即输入、输入即润色」正在成为兵家必争之地。</p>
+    <div class="why"><b>WHY IT MATTERS</b> · 输入法是 AI 落地最高频的场景之一，腾讯的多品牌策略值得观察；对语音输入有刚需的人可以关注实测效果。</div>
+  </div>
+
+  <div class="item">
+    <div class="top"><a class="t" href="https://x.com/i/web/status/2127694588441932053" target="_blank" rel="noopener">OpenDesignHQ / sangngqang：DeepSeek V4.1 Flash 的低价与不限量套餐</a><span class="tag w">时效</span><span class="stat">12-01 17:21 · 11赞；12-01 15:33 · 45赞</span></div>
+    <p class="summary">有两条内容在推 DeepSeek V4.1 Flash 的低价套餐：一条称「全网最高额度、7 天不限量」，Go 套餐 8 美元起、每月可享价值最高 220 美元的模型额度；另一条称找到了「最便宜可靠的 DeepSeek V4.1 Flash 1017」。此类促销时效性强、且多为推广口径，具体价格与额度需以官方页面为准。</p>
+    <div class="why"><b>WHY IT MATTERS</b> · 低价 API 对高频调用场景（如批量 agent）成本影响很大，但请核实套餐真实性与有效期，避免被推广话术误导。</div>
+  </div>
+
+  <div class="item">
+    <div class="top"><a class="t" href="https://x.com/i/web/status/2127595743255183855" target="_blank" rel="noopener">产品经理老王霸：dsh-plugin-save-token 省 Token 插件</a><span class="tag">DSH 生态</span><span class="stat">12-01 10:48 · 3赞 / 1转</span></div>
+    <p class="summary">作者分享了几款「省 Token」插件，首推 dsh-plugin-save-token：当 AI 读文件、查日志时经常一次性读回一大堆内容，这些都要塞进上下文、白白消耗 Token；这个插件会先把读回来的内容压缩一下再交给模型。虽然热度不高，但与我本机正在使用的 DSH 生态直接相关。</p>
+    <div class="why"><b>WHY IT MATTERS</b> · 上下文压缩是降本增效的通用手段，且插件来自我熟悉的 DSH 生态，可按需评估是否安装以控制日常 Token 开销。</div>
+  </div>
+</section>
+
+<section id="s2">
+  <div class="sec-head"><span class="sec-num">02</span><h2>书签全量清单</h2></div>
+  <p>共 <b>33 条</b>（本次抓取可见量），按抓取顺序（近期在前）。每条给出作者、日期、一句话看点与热度，点击「原帖」跳转 X。热度为抓取时点快照。</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>#</th><th>作者</th><th>日期(CST)</th><th>内容看点</th><th>赞</th><th>原帖</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>Ekooo</td><td class="d">11-26 14:52</td><td>读卡兹克「个人意义设计手册」的感想，越读越想哭——原来追寻的东西早已拥有</td><td class="s">4</td><td><a href="https://x.com/Ekoouu/status/2125845244990349519">↗</a></td></tr>
+      <tr><td>2</td><td>DaBin.Binah</td><td class="d">10-18 21:17</td><td>华为云新加坡服务器free 7个月当 VPN 的实战教程（含青龙脚本）</td><td class="s">115</td><td><a href="https://x.com/yedabinbinah/status/2111808868925997518">↗</a></td></tr>
+      <tr><td>3</td><td>Hedy Zhang</td><td class="d">10-22 15:44</td><td>一线 FDE 深度复盘：企业 AI 知识库如何从 demo 走到真正用起来</td><td class="s">132</td><td><a href="https://x.com/xiaomanhedy/status/2113174733344673956">↗</a></td></tr>
+      <tr><td>4</td><td>Dmiao豆苗啊</td><td class="d">10-11 20:09</td><td>「半扎低马尾 + 无袖小黑裙」AI 女友图提示词，私影感人像结构</td><td class="s">1,640</td><td><a href="https://x.com/nima2qisi2/status/2109255101466489280">↗</a></td></tr>
+      <tr><td>5</td><td>龙海</td><td class="d">10-10 20:01</td><td>工位身体重置手册：12 个极简动作 + 自研「监工」插件，可复刻</td><td class="s">236</td><td><a href="https://x.com/longhaiqwe123/status/2108890680118637051">↗</a></td></tr>
+      <tr><td>6</td><td>程序员小灰</td><td class="d">10-11 12:48</td><td>WorkBuddy 最值得推荐的 15 个技能（10月最新版）</td><td class="s">618</td><td><a href="https://x.com/XiaohuiAI666/status/2109144149064900980">↗</a></td></tr>
+      <tr><td>7</td><td>山羊赚钱笔记</td><td class="d">10-03 23:21</td><td>跨境「二道贩子」选品思路，用 findniche 找便宜货卖给需要的人</td><td class="s">98</td><td><a href="https://x.com/shanyanggm/status/2106404380597801337">↗</a></td></tr>
+      <tr><td>8</td><td>数字生命卡兹克</td><td class="d">09-17 11:51</td><td>大幅节省 Codex 额度的「邪修」方法，别浪费 ChatGPT Pro 会员</td><td class="s">514</td><td><a href="https://x.com/Khazix0918/status/2100432539563569216">↗</a></td></tr>
+      <tr><td>9</td><td>Adrian Punk</td><td class="d">08-12 19:02</td><td>把公众号长文转小红书的排版 Skill，免去重复排版</td><td class="s">260</td><td><a href="https://x.com/AdrianPunk115/status/2087494970341257385">↗</a></td></tr>
+      <tr><td>10</td><td>陈硕_Kaige</td><td class="d">08-31 10:42</td><td>数字人介绍视频流水线跑通：本地模型 + ComfyUI + TTS + Fish 2 Pro + Codex</td><td class="s">231</td><td><a href="https://x.com/Kaige1218/status/2094254474856657014">↗</a></td></tr>
+      <tr><td>11</td><td>刘屿之外</td><td class="d">09-01 19:37</td><td>如何把 AI 调教成私人家教，实现系统学习的流程分享</td><td class="s">213</td><td><a href="https://x.com/Lucian_Lc7/status/2094751447539953810">↗</a></td></tr>
+      <tr><td>12</td><td>杂学大师✨</td><td class="d">09-01 15:23</td><td>GitHub awesome-ceo：融资/产品/销售等 8 大创业资源模块</td><td class="s">104</td><td><a href="https://x.com/Techbruneth/status/2094687457669505242">↗</a></td></tr>
+      <tr><td>13</td><td>Kimberly</td><td class="d">09-01 07:22</td><td>3:4 高端编辑海报提示词模板，上下分栏构图</td><td class="s">1,531</td><td><a href="https://x.com/king1818888/status/2094566588087509050">↗</a></td></tr>
+      <tr><td>14</td><td>空格.space</td><td class="d">09-01 11:05</td><td>用 21 个 Skill 让 Codex 做产品经理全流程工作</td><td class="s">228</td><td><a href="https://x.com/kongge_space/status/2094622724924838322">↗</a></td></tr>
+      <tr><td>15</td><td>Kyrie</td><td class="d">08-12 21:23</td><td>GitHub / Z-Library 等「最接近共产主义」的开源资源清单</td><td class="s">2,645</td><td><a href="https://x.com/KyrieCheungYep/status/2087530482770886852">↗</a></td></tr>
+      <tr><td>16</td><td>Serena 木瓜</td><td class="d">07-25 18:00</td><td>last30days-skill：查话题近 30 天真实讨论，帮内容创作者找选题</td><td class="s">1,025</td><td><a href="https://x.com/369Serena/status/2080956230064075202">↗</a></td></tr>
+      <tr><td>17</td><td>哥飞</td><td class="d">07-25 10:49</td><td>PayPal.cn 支持国内个人身份证注册，向全球收美元（附避坑）</td><td class="s">1,053</td><td><a href="https://x.com/gefei55/status/2080847789236666695">↗</a></td></tr>
+      <tr><td>18</td><td>Cell 细胞</td><td class="d">07-20 18:00</td><td>造物雷达：8000+ GitHub 精选项目，够发一年内容</td><td class="s">715</td><td><a href="https://x.com/cellinlab/status/2079144322889400793">↗</a></td></tr>
+      <tr><td>19</td><td>Amarillo</td><td class="d">07-05 06:39</td><td>Anthropic 120 万美元工程师分享完整 .claude/ 文件夹，同模型不同结果</td><td class="s">1,700</td><td><a href="https://x.com/anyelamarillo/status/2073537213149635002">↗</a></td></tr>
+      <tr><td>20</td><td>Cevenif</td><td class="d">07-05 18:47</td><td>AI 会员全球比价网站，土耳其/阿根廷/印度区性价比之王</td><td class="s">108</td><td><a href="https://x.com/0x8888/status/2073720292497830121">↗</a></td></tr>
+      <tr><td>21</td><td>余小财</td><td class="d">07-05 15:18</td><td>开源健身私平替 workout-cool：按器材部位生成训练计划</td><td class="s">187</td><td><a href="https://x.com/Huahuazo/status/2073667695879586156">↗</a></td></tr>
+      <tr><td>22</td><td>科技混子Chris</td><td class="d">07-05 20:51</td><td>10 个 GitHub 仓库从互联网提取几乎任何数据（Firecrawl 等）</td><td class="s">97</td><td><a href="https://x.com/ChrisSlacker/status/2073751515760885900">↗</a></td></tr>
+      <tr><td>23</td><td>余温</td><td class="d">07-04 18:04</td><td>TikHub：打通 16 个社交平台数据的 API 集合站</td><td class="s">1,396</td><td><a href="https://x.com/gkxspace/status/2073347102424355027">↗</a></td></tr>
+      <tr><td>24</td><td>知识猫</td><td class="d">07-05 23:47</td><td>content-to-skill：把任何文章/内容蒸馏成可复用 Skill，开源</td><td class="s">407</td><td><a href="https://x.com/GeekCatX/status/2073795959147131013">↗</a></td></tr>
+      <tr><td>25</td><td>Dreameryanyan</td><td class="d">06-10 10:14</td><td>小红书运营（下）：0-20 万粉的变现、个人IP与长期主义</td><td class="s">322</td><td><a href="https://x.com/yanliudreamer/status/2064531701783732656">↗</a></td></tr>
+      <tr><td>26</td><td>Smartpig</td><td class="d">05-25 15:39</td><td>不到 2 小时玩转 Codex + GPT-5.5 的免费中文实战课</td><td class="s">3,198</td><td><a href="https://x.com/Smartpigai/status/2058815119946293552">↗</a></td></tr>
+      <tr><td>27</td><td>serein</td><td class="d">06-02 12:53</td><td>中文 Prompt 网站 prompt123.cn：分类实用、免费，找表达结构</td><td class="s">81</td><td><a href="https://x.com/sereinworld/status/2061672493153464804">↗</a></td></tr>
+      <tr><td>28</td><td>鸟哥 | 蓝鸟会</td><td class="d">06-01 18:37</td><td>10 个免费开源 GitHub 仓库 + book-to-skill 把书变技能</td><td class="s">217</td><td><a href="https://x.com/NFTCPS/status/2061396654352466317">↗</a></td></tr>
+      <tr><td>29</td><td>Serena 木瓜</td><td class="d">06-01 12:40</td><td>Codex 中文创作者十大必装 Skills（去 AI 味/配图/封面/卡片）</td><td class="s">3,603</td><td><a href="https://x.com/369Serena/status/2061306852990931229">↗</a></td></tr>
+      <tr><td>30</td><td>歸藏(guizang.ai)</td><td class="d">05-28 09:43</td><td>开源 Skill：解决小红书/小绿书 3:4 配图难题</td><td class="s">2,355</td><td><a href="https://x.com/op7418/status/2059812895803011449">↗</a></td></tr>
+      <tr><td>31</td><td>nini</td><td class="d">05-31 23:14</td><td>SIT 工具：把岗位 JD 变成高含金量项目，补齐简历拿 offer</td><td class="s">471</td><td><a href="https://x.com/Layla_KCEX/status/2061103999139414444">↗</a></td></tr>
+      <tr><td>32</td><td>币世王</td><td class="d">06-01 09:19</td><td>汇总 Hermes Agent 237 个真实用户故事，含编码外案例</td><td class="s">67</td><td><a href="https://x.com/0xKingsKuan/status/2061256220313632873">↗</a></td></tr>
+      <tr><td>33</td><td>阿泽 AZe</td><td class="d">05-26 22:47</td><td>30 个「感觉非法却合法」的 AI 网站（免费生图/放大/去背景等）</td><td class="s">5,929</td><td><a href="https://x.com/Chenzeze777/status/2059285311293886946">↗</a></td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section id="s3">
+  <div class="sec-head"><span class="sec-num">03</span><h2>通知与趋势</h2></div>
+  <h3>通知（4 条，多为非即时）</h3>
+  <div class="item">
+    <div class="top"><span class="t">清茶里 关注了你</span><span class="tag">2小时前</span></div>
+    <p class="summary">新关注者「清茶里」在约 2 小时前关注了账号，属于社交动态，无直接内容价值。</p>
+  </div>
+  <div class="item">
+    <div class="top"><span class="t">来自 数字生命卡兹克 的最新帖子</span><span class="tag">5小时前</span></div>
+    <p class="summary">即本期核心结论中提到的 Agent 调度层交互帖（预设职位 + @ 调用），5 小时前发布后互动快速攀升至 835 赞、327 评，是本期讨论最热烈的一条，说明关注的人对「多 Agent 如何被普通人直观使用」这一话题高度关注。</p>
+  </div>
+  <div class="item">
+    <div class="top"><span class="t">You've got X Money</span><span class="tag g">11-05</span></div>
+    <p class="summary">X 官方推广 X Money 功能的通知，无操作价值。</p>
+  </div>
+  <div class="item">
+    <div class="top"><span class="t">X 周年纪念日</span><span class="tag g">11-03</span></div>
+    <p class="summary">平台周年纪念日推送，无操作价值。</p>
+  </div>
+  <div class="note"><b>信息质量提示</b> · 推荐流本次累积 149 条（近 3 天 121 条），其中混入大量情感八卦、交友搭子、加密行情、OKX 活动、券商广告、B站教程引流、达里奥粉丝互喷及部分擦边内容，本报告已全部过滤，仅保留 AI 技术/工具/产品/效率类。关注流与推荐流本期重合度高，说明算法推荐与本人兴趣较为一致。</div>
+</section>
+
+<section id="s4">
+  <div class="sec-head"><span class="sec-num">04</span><h2>方法说明</h2></div>
+  <ol>
+    <li><b>登录态</b>：ego agent 浏览器持久化 profile。本次启动时 CDP 通道崩溃，已通过独立守护进程重建稳定 Chrome（端口 9333）恢复；随后用 <code>node x-cookie-inject.mjs --check-only</code> 验证 auth_token / ct0 / twid 三条齐全，个人资料链接指向 <code>/linus8890</code>，无需解密注入。全程未使用 ego_login_import（macOS 已知 bug）。</li>
+    <li><b>抓取</b>：在页面上下文用 <code>article[data-testid="tweet"]</code> 提取，按 status 链接 ID 去重；书签页 <code>/i/bookmarks</code> 会 302 至 <code>/i/history</code>，滚动到底部累积；通知用 <code>[data-testid="notification"]</code>。作者只有显示名无 @handle 时用 X 用户搜索补全。</li>
+    <li><b>时间与热度</b>：tweet ID 为 Snowflake，UTC 毫秒 = <code>(id &gt;&gt; 22) + 1288834974657</code>，再加 8 小时得北京时间；热度为抓取时点（2026-12-02 04:00 CST）快照；广告帖（Promoted）与低质内容已剔除。</li>
+    <li><b>本期格式</b>：按用户 2026-12-02 要求，每条信息附一段 2–4 句的较详细总结（交代背景、关键数据与来龙去脉），再给出 WHY IT MATTERS；书签表格每条附一句看点说明。</li>
+  </ol>
+  <pre><span class="c"># Snowflake → 北京时间(CST)</span>
+ms = (tweet_id &gt;&gt; 22) + 1288834974657
+dt = datetime.fromtimestamp(ms/1000, tz=timezone.utc) + timedelta(hours=8)</pre>
+  <div class="note"><b>口径与免责</b> · 热度为抓取时点快照，会随时间变化；标注「待核实」「传闻」「时效」的内容尚未获官方确认或有时间限制，请勿据此直接决策；报告为个人信息系统整理，不构成投资或采购建议。</div>
+</section>
+
+<footer>
+  <span>X 书签与近3天扫描 · 2026-12-02 · 自动生成</span>
+  <span class="mono">accent: #2563eb · base: 4px · breakpoint: 720px</span>
+</footer>
+</div>
+</body>
+</html>

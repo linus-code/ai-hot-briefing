@@ -1,0 +1,113 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>X 每日扫描 · 2026-12-11</title><meta name="description" content="AI老张 @linus8890 的 X 每日扫描：近三日 AI 关键信息。本期为硬新闻日，Anthropic 与 OpenAI 同日凌晨各发一个 Agent 新品——Claude Duet 正式开放、ChatGPT「点点」亮相。"><meta property="og:title" content="X 每日扫描 · 2026-12-11"><meta property="og:description" content="Claude Duet 主动式 Agent 结束预览正式开放；OpenAI 在 ChatGPT 推出「点点」；附 Claude 防封号与自媒体工具动态。"><meta property="og:type" content="article"><style>
+:root{--bg:#ffffff;--bg-subtle:#fafafa;--bg-muted:#f4f4f5;--text-1:#18181b;--text-2:#52525b;--text-3:#a1a1aa;--border:#e7e7ea;--border-2:#d4d4d8;--accent:#2563eb;--accent-hover:#1d4ed8;--accent-soft:#eff6ff;--accent-border:#bfdbfe;--dark:#0c0c0f;--success:#059669;--success-soft:#ecfdf5;--warning:#d97706;--warning-soft:#fffbeb;--danger:#dc2626;--danger-soft:#fef2f2;--up:#dc2626;--down:#059669;--font-sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;--font-mono:"SF Mono","JetBrains Mono","Fira Code",ui-monospace,Menlo,Consolas,monospace;--r-sm:6px;--r:8px;--r-lg:10px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:var(--font-sans);font-size:15px;line-height:1.7;color:var(--text-1);background:var(--bg-subtle);-webkit-font-smoothing:antialiased}
+.wrap{max-width:980px;margin:0 auto;padding:0 24px 96px}
+a{color:var(--accent);text-decoration:none}a:hover{color:var(--accent-hover);text-decoration:underline}
+code,.mono{font-family:var(--font-mono);font-size:.88em}
+.hero{padding:64px 0 32px;border-bottom:1px solid var(--border)}
+.kicker{display:inline-block;font-family:var(--font-mono);font-size:12px;letter-spacing:.08em;color:var(--accent);background:var(--accent-soft);border:1px solid var(--accent-border);padding:4px 10px;border-radius:999px;margin-bottom:20px}
+h1{font-size:32px;line-height:1.3;font-weight:700;letter-spacing:-.02em;margin-bottom:12px}
+.sub{font-size:16px;color:var(--text-2);max-width:720px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.meta-chip{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;color:var(--text-2);background:var(--bg);border:1px solid var(--border);border-radius:999px;padding:5px 12px}
+.meta-chip b{font-family:var(--font-mono);font-weight:500;color:var(--text-1)}
+.toc{display:flex;flex-wrap:wrap;gap:6px 18px;padding:18px 0;margin-bottom:8px;border-bottom:1px solid var(--border);position:sticky;top:0;z-index:10;background:rgba(250,250,250,.94);backdrop-filter:blur(10px)}
+.toc a{font-size:12.5px;color:var(--text-2);font-family:var(--font-mono)}.toc a:hover{color:var(--accent);text-decoration:none}.toc a .num{color:var(--accent);margin-right:5px}
+section{padding-top:52px}.sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:8px}
+.sec-num{font-family:var(--font-mono);font-size:13px;color:var(--accent);font-weight:600}
+h2{font-size:21px;font-weight:650;letter-spacing:-.01em;line-height:1.4}
+.sec-desc{color:var(--text-2);font-size:14px;margin-bottom:22px;max-width:760px}
+h3{font-size:15px;font-weight:600;margin:26px 0 10px}h3::before{content:"";width:3px;height:14px;background:var(--accent);border-radius:2px;display:inline-block;vertical-align:-2px;margin-right:8px}
+p{margin:10px 0;color:var(--text-2);font-size:14px}strong{color:var(--text-1);font-weight:600}
+.card{background:var(--bg);border:1px solid var(--border);border-radius:var(--r-lg);padding:20px 22px;margin:14px 0}
+.card-title{font-weight:600;font-size:14px;margin-bottom:6px;color:var(--text-1)}
+.grid{display:grid;gap:12px}.g3{grid-template-columns:repeat(3,1fr)}
+.callout{border:1px solid var(--border);border-left-width:3px;border-radius:var(--r);padding:12px 16px;margin:14px 0;font-size:13.5px;line-height:1.65;color:var(--text-2);background:var(--bg)}
+.callout .t{font-weight:600;color:var(--text-1);display:block;margin-bottom:2px}
+.callout.info{border-left-color:var(--accent);background:var(--accent-soft);border-color:var(--accent-border)}
+.item{background:var(--bg);border:1px solid var(--border);border-radius:var(--r-lg);padding:18px 20px;margin:14px 0}
+.item-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;margin-bottom:8px}
+.item-h a.title{font-size:15px;font-weight:650;color:var(--text-1)}
+.item-h a.title:hover{color:var(--accent)}
+.item-meta{font-family:var(--font-mono);font-size:11.5px;color:var(--text-3)}
+.badge{font-family:var(--font-mono);font-size:10.5px;color:var(--accent);background:var(--accent-soft);border:1px solid var(--accent-border);border-radius:4px;padding:1px 6px}
+.summary{font-size:14px;color:var(--text-2);margin:8px 0 10px}
+.why{font-size:13px;color:var(--text-1);background:var(--accent-soft);border-left:3px solid var(--accent);border-radius:var(--r-sm);padding:9px 13px}
+.why b{color:var(--accent);font-family:var(--font-mono);font-size:11.5px;letter-spacing:.03em}
+.table-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:var(--r);background:var(--bg);margin:14px 0}
+table{border-collapse:collapse;width:100%;min-width:540px;font-size:13.5px}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--border);vertical-align:top}
+th{font-weight:600;color:var(--text-1);background:var(--bg-subtle);white-space:nowrap;font-size:12.5px}
+td{color:var(--text-2)}tbody tr:last-child td{border-bottom:none}tbody tr:hover{background:var(--bg-subtle)}
+footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--border);font-size:12.5px;color:var(--text-3);display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+@media(max-width:720px){.wrap{padding:0 16px 64px}.hero{padding:40px 0 24px}h1{font-size:26px}.sub{font-size:15px}.g3{grid-template-columns:1fr}.toc{gap:5px 14px}.toc a{font-size:11.5px}body{font-size:14px}p,.summary,.card-title{font-size:14px}.item{padding:16px}}
+</style></head><body><div class="wrap">
+<header class="hero"><span class="kicker">X DAILY DIGEST · 2026-12-11</span>
+<h1>X 每日扫描：近三日 AI 关键信息</h1>
+<p class="sub">账号 AI老张 @linus8890 · 覆盖 12-08 至 12-11 · 抓取时点 2026-12-11 04:00–04:04 CST。今天是个久违的硬新闻日：Anthropic 与 OpenAI 在同一凌晨前后各放一个 Agent 新品——Claude Duet 正式结束研究预览、ChatGPT 推出「点点」。两路信息流去重后 13 条，近三日新增书签 0。</p>
+<div class="meta"><span class="meta-chip">推荐 / 关注去重 <b>13</b></span><span class="meta-chip">近三日新增书签 <b>0</b></span><span class="meta-chip">精选 <b>4</b></span><span class="meta-chip">AI 硬新闻 <b>2</b></span></div></header>
+<nav class="toc" aria-label="目录"><a href="#s0"><span class="num">00</span>核心结论</a><a href="#s1"><span class="num">01</span>Claude Duet 正式开放</a><a href="#s2"><span class="num">02</span>ChatGPT「点点」亮相</a><a href="#s3"><span class="num">03</span>工具与实用动态</a><a href="#s4"><span class="num">04</span>简表</a><a href="#s5"><span class="num">05</span>通知与书签</a><a href="#s6"><span class="num">06</span>方法说明</a></nav>
+<section id="s0"><div class="sec-head"><span class="sec-num">00</span><h2>核心结论</h2></div><div class="grid g3">
+<div class="card"><div class="card-title">今日画像</div><p>近一周信息量最大的一天。近三日窗口内、推荐与关注两路去重后共 <strong>13 条</strong>可见内容，其中 <strong>2 条</strong>是厂商级硬新闻：Anthropic 的 Claude Duet（主动式 Agent）结束研究预览正式开放，OpenAI 在 ChatGPT 推出名为「点点 / dot」的新入口——两家头部在同一天凌晨对撞，通用个人助理赛道的节奏明显加快。</p></div>
+<div class="card"><div class="card-title">今日主线</div><p>方向高度一致：<strong>Agent 从「你问它答」走向「它主动干活」</strong>。Duet 会自己检查你连接的邮件和日历、主动接手任务，无需开口；dot 的官方措辞是「几乎能帮你做任何事」。再叠加两条工具向动态（Claude 防封号的干净 IP 方案、自媒体选题工作台升级），今天的关键词就是「把 AI 真正用起来」。</p></div>
+<div class="card"><div class="card-title">可行动项</div><p>① Claude 用户在 150+ 国家已无排队可用 Duet，<strong>值得实际试一手</strong>；② dot 信息量还太少，<strong>先标记待跟踪</strong>、别急着下结论；③ 遇到 Claude 封号/KYC 的，可自查出口 IP（方法见第 03 节，但注意合规风险）；④ 今天无新增书签、通知无要闻，可放心跳过这两块。</p></div>
+</div></section>
+
+<section id="s1"><div class="sec-head"><span class="sec-num">01</span><h2>Claude Duet 正式开放：会自己盯着邮件、日历主动干活的 Agent</h2></div>
+<p class="sec-desc">今天最硬的一条，来自 Anthropic 官方账号 @claudeai，12-11 02:17 CST 连发多条宣布结束研究预览。</p>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/claudeai/status/2131090969177334183" target="_blank" rel="noopener">Claude Duet 结束研究预览，正式向 150+ 国家开放 ↗</a><span class="badge">@claudeai</span><span class="item-meta">12-11 02:17 · 90.1 万浏览 · 约 1.1 万赞</span></div>
+<p class="summary">Anthropic 官方宣布 Claude Duet 结束研究预览（graduate from research preview），正式开放。它的定位是「主动为你处理工作的智能体」——不同于需要用户一步步下指令的常规对话，Duet 会主动检查你已经连接的工具（例如电子邮件和日历），发现待办就接手处理，无需你开口吩咐。目前面向 Pro、Max、Ultra 和 Team 套餐在 150 多个国家开放、无需排队等候；企业版用户可通过销售团队申请私有测试版访问，接下来正努力推广到欧洲经济区、英国和瑞士。官方另有补充帖提到：许多早期用户喜欢用一个独立应用来协调在 Claude 上的工作，现在可以直接从 Duet 启动项目或 Claude Code 会话，并选择它能够读取和操作的内容。热度方面，主帖抓取时约 90.1 万浏览、约 1.1 万赞，是近期少见的官方高热度发布。</p><div class="why"><b>WHY IT MATTERS</b>　这是「主动式 Agent」从实验室走向规模化商用的一个标志性节点——Claude 正从「你问它答」转向「它替你盯着邮件和日历、主动把活干了」。对你一直在跟的企业 Agent、知识库自动化主线，Duet 的方向（连接工具 + 主动接手 + 可从 Claude Code 直接起会话）几乎就是个人/团队助理的终局形态，值得亲自试一手。落地判断：已在 150+ 国家无排队开放、Pro 以上套餐都能用，门槛不高；但企业私有测试版要找销售申请、欧盟英国瑞士还没开，先看你在不在可用范围。另外它和昨天的 Claude Explore 是两条完全不同的线——一个是主动干活的 Agent，一个是 Artifact 社区，别混为一谈。</div></div>
+<div class="table-wrap"><table>
+<thead><tr><th>配套帖</th><th>关键信息</th><th>热度（抓取时点）</th></tr></thead>
+<tbody>
+<tr><td><a href="https://x.com/claudeai/status/2131090969177334183" target="_blank" rel="noopener">发布主帖 ↗</a></td><td>结束研究预览；主动检查邮件/日历并接手任务；Pro/Max/Ultra/Team、150+ 国家、无需排队。</td><td>90.1 万浏览 · 约 1.1 万赞</td></tr>
+<tr><td><a href="https://x.com/claudeai/status/2131090978971033981" target="_blank" rel="noopener">独立应用帖 ↗</a></td><td>早期用户爱用独立应用协调 Claude 工作；现在可从 Duet 启动项目或 Claude Code 会话，并自选它能读取/操作的内容。</td><td>7.2 万浏览 · 约 344 赞</td></tr>
+<tr><td><a href="https://x.com/claudeai/status/2131090980371575010" target="_blank" rel="noopener">平台覆盖帖 ↗</a></td><td>已登陆 iOS、Android、Mac 和网页端；企业版可找销售申请私有测试版；正推进欧盟经济区、英国、瑞士。</td><td>与发布主帖同期（02:17）</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="s2"><div class="sec-head"><span class="sec-num">02</span><h2>ChatGPT 推出「点点 / dot」：官方只给了一句话，先标记待跟踪</h2></div>
+<p class="sec-desc">今天第二条硬新闻，来自 OpenAI 官方账号 @OpenAI，12-11 03:01 CST 发布。</p>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/OpenAI/status/2131102053875544569" target="_blank" rel="noopener">Meet your dot in ChatGPT——它几乎能帮你做任何事 ↗</a><span class="badge">@OpenAI</span><span class="item-meta">12-11 03:01 · 25.8 万浏览 · 约 2473 赞</span></div>
+<p class="summary">OpenAI 官方发帖：「Meet your dot in ChatGPT— it can help you with just about anything.」（在 ChatGPT 里认识你的『点点』——它几乎能帮你做任何事），并配了一段演示视频。抓取时该帖约 25.8 万浏览、约 2473 赞，热度不低。但从帖文本身看，官方没有展开 dot 具体是什么、怎么用、面向哪些套餐——从「dot（点）」这个命名和「几乎能做任何事」的宽泛表述推测，像是 ChatGPT 内一个全新的通用助手入口或角色，不过这只是基于有限信息的推测，不足以确认其形态和能力边界。</p><div class="why"><b>WHY IT MATTERS</b>　真正值得记的不是 dot 本身，而是时间点的对撞：OpenAI 和 Anthropic 在同一天凌晨前后各放一个 Agent 相关新品（Claude Duet 主动 Agent、ChatGPT dot 通用助手），头部厂商在「通用个人助理」赛道上的竞争肉眼可见地提速。这对你的直接意义是：接下来一两周工具侧可能会有连环更新，值得保持关注。但 dot 现在信息量太少，先标记待跟踪、不做过度解读、也不支撑任何选型动作——明天若有官方进一步说明或实测反馈，接着跟。</div></div>
+<div class="callout warn"><span class="t">待验证</span>dot 的具体形态、能力范围、可用套餐均未在原帖说明；上文「通用助手入口」仅为基于措辞的推测，待官方后续信息或实测确认，不作为结论。</div>
+</section>
+
+<section id="s3"><div class="sec-head"><span class="sec-num">03</span><h2>工具与实用动态</h2></div>
+<p class="sec-desc">两条跟日常使用相关的经验/产品更新，热度不高，但可操作性较强。</p>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/WY_mask/status/2131094093552132308" target="_blank" rel="noopener">Claude 频繁封号？先自查出口 IP 干不干净 ↗</a><span class="badge">@WY_mask</span><span class="item-meta">12-11 02:30 · 783 浏览 · 约 8 赞</span></div>
+<p class="summary">博主 @WY_mask 发了一条实用帖：Claude 频繁封号、弹 KYC 身份验证，多半是出口 IP 不干净导致的，并列出 6 个自查工具——针对 Claude 的 IP 环境检测 ipqc.cc/claude、一站式 IP 纯净度检测 ippure.com、多数据源交叉验证的 ipinfo.cv、IP 质量/风险评分 ipjiance.net、检查真实 IP 泄漏与代理配置的 browserleaks.com/ip、基础查询免费免注册的 ping0.cc。他还引述技术博主 @ferdie_jhovie 在 12-08 的方法：配一个约 10 元/月的独享纯净静态住宅 IP，通过链式分流把 Claude 相关流量强制锁死在这条干净 IP 上，能比较稳定地避免封号。</p><div class="why"><b>WHY IT MATTERS</b>　这条跟你的日常可能直接相关：如果用 Claude 时遇到过封号或 KYC 提示，问题也许不在账号本身，而在出口 IP——这给出了一个低成本的排查方向。方法本身（干净住宅 IP + 流量分流）不算贵、可操作。但必须提醒：绕过平台风控涉及服务条款风险，且这类「防封号」技巧的有效性会随平台策略变化，仅供参考、务必先评估合规性，不要当成稳妥方案。</div></div>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/laowangbabababa/status/2131063227870326989" target="_blank" rel="noopener">自媒体工作台升级：12 赛道选题库 + 视频号带货直搜 + 自定义搜题 ↗</a><span class="badge">@laowangbabababa</span><span class="item-meta">12-11 00:27 · 405 浏览 · 约 1 赞</span></div>
+<p class="summary">博主 @laowangbabababa 宣布其 AI 自媒体工作台上线三项升级：① 选题库从原来的 AI/效率扩到 12 个大类（职场商业、美妆穿搭、美食探店、家居装修、母婴教育、健康减脂、数码汽车、情感婚恋、影视萌宠等），常用赛道可星标置顶，还能切「低粉高赞」和细分标签找同行爆款；② 新增视频号带货视频直搜，纯视频号通道，按视频时间/时长/数量搜索，结果自带真实点赞、转发、收藏、评论，可一键生成微信二维码跳进视频号看挂车商品；③ 新增自定义选题和自主搜题，可自建专属分类、输入关键词实时抓小红书/抖音爆款、把历史记录归档。抓取时约 405 浏览。</p><div class="why"><b>WHY IT MATTERS</b>　对做内容运营的人有参考价值：它把「看数据—找选题—盯对标」这三件最费时的事集成进一个工作台，思路值得借鉴。如果你自己在做自媒体工具或内容流水线，它的「低粉高赞」「细分标签」「视频号直搜」三个切入点可以直接参考。不过热度很低、属个人产品更新，不是行业级动态，按简报级别看待即可。</div></div>
+</section>
+
+<section id="s4"><div class="sec-head"><span class="sec-num">04</span><h2>简表</h2></div>
+<p class="sec-desc">以下条目相关度较低、属传闻/段子或广告，按 SOP 只作简表记录，不展开。</p>
+<div class="table-wrap"><table>
+<thead><tr><th>内容</th><th>作者 / 时间</th><th>一句话说明</th></tr></thead>
+<tbody>
+<tr><td><a href="https://x.com/liyue_ai/status/2131064450375676362" target="_blank" rel="noopener">GPT 6.3 Astra「今晚发布」传言 ↗</a></td><td>@liyue_ai、@GeekCatX · 12-11 约 01:00</td><td>李岳称 Astra 在 3D 建模上「宛如神」、暗示今晚发布，知识猫跟着说「犹豫今晚要不要睡觉」——均为发布前传闻/玩梗，无官方确认，待验证。</td></tr>
+<tr><td><a href="https://x.com/fluence_project/status/2125701976289886289" target="_blank" rel="noopener">Fluence 推理端点推广 ↗</a></td><td>@fluence_project · 近期</td><td>标注「广告」，推一个兼容 OpenAI 的端点（号称同时提供 Claude/GPT/Gemini 等），按 SOP 剔除。</td></tr>
+<tr><td>无颜引述的 Claude Pro 省封号方法原帖</td><td>@WY_mask 引 @ferdie_jhovie · 12-08 07:00</td><td>即第 03 节干净住宅 IP 方法的出处，近三日内，补充说明于此。</td></tr>
+<tr><td>尤可欣个人吐槽帖</td><td>@isadora288881 · 12-11 约 01:00</td><td>与 AI 主题无关，省略。</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="s5"><div class="sec-head"><span class="sec-num">05</span><h2>通知与书签</h2></div>
+<div class="callout info"><span class="t">通知：无近三日未读要闻</span>通知页「全部」仅 3 条，且与昨天相同：芙宁娜娜 7 小时前的一条社会类帖、清茶里 12-02 的关注、卡兹克 12-01 的旧帖推送。均无 12-11 新增要闻，不列入主表。</div>
+<div class="callout info"><span class="t">书签清单：近三日无新增</span>书签页（新版已并入 /i/history，/i/bookmarks 会 302 跳转）逐条用推文 ID（Snowflake）换算收藏时间核对，共 9 条：最新一条为 @yyyole 的 Diagram Design Skill（12-04 12:43），已在 12-05 报告收录；其余均为 10–11 月旧书签。按今天 12-11 算，近三日（12-08 起）确无新增，故不列旧书签充数。</div>
+</section>
+
+<section id="s6"><div class="sec-head"><span class="sec-num">06</span><h2>方法说明</h2></div>
+<h3>数据来源与口径</h3>
+<p>来源为账号 AI老张 @linus8890 的 X 时间线，抓取顺序按 SOP：书签 → 为你推荐 → 正在关注 → 通知。抓取时点为 2026-12-11 04:00–04:04 CST；本次「为你推荐」与「正在关注」两路内容高度重叠、去重后共 13 条。时间戳由 tweet ID 经 Snowflake 换算为北京时间，即 <code>ts_ms = (id &gt;&gt; 22) + 1288834974657</code> 再按 Asia/Shanghai 格式化。热度为抓取瞬间快照，部分帖子的互动数未在列表中完整显示，故如实标注，不做估算。</p>
+<h3>限制</h3>
+<p>X 信息流为算法排序且持续刷新，本报告只覆盖抓取时点可见内容，可能遗漏此前发布但未出现在当次信息流中的帖子。今天「正在关注」与「为你推荐」内容几乎完全一致，两路去重后数量偏少——这是信息流实际状态，不是抓取失败；已尝试切换标签、回到顶部、跳至页底等多种方式确认列表到底（13 条稳定不再加载）。广告帖（Fluence 等）已剔除；社会、生活类及与 AI 主题无关的帖子只作简表或省略。关于 ChatGPT「点点」和 GPT 6.3 Astra 的描述含推测成分，已明确标注，请以官方后续信息或原帖为准。所有内容均为外部信息，未经二次事实核查。</p>
+</section>
+
+<footer>
+<span>X 每日扫描 · 2026-12-11 · AI老张 @linus8890</span>
+<span class="mono">accent: #2563eb · base: 4px · breakpoint: 720px</span>
+</footer>
+</div></body></html>
