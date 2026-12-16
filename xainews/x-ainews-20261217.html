@@ -1,0 +1,105 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>X 每日扫描 · 2026-12-17</title><meta name="description" content="AI老张 @linus8890 的 X 每日扫描：近三日 AI 关键信息。今天的主线是 Claude 补齐办公全家桶（Claude for Outlook 全面开放）与 Anthropic 用内部数据披露 Agent 规模化（4.3 万 Agent 对 5300 员工），周边是 OpenAI 官方 Skills、同花顺开源金融数据 API、Agent 四层架构等社区工具与教程，附近三日书签核查。"><meta property="og:title" content="X 每日扫描 · 2026-12-17"><meta property="og:description" content="Claude for Outlook 全面开放、Anthropic 披露 4.3 万内部 Agent；OpenAI 官方 Skills、同花顺金融 API 等社区资源；近三日无新增书签。"><meta property="og:type" content="article"><style>
+:root{--bg:#ffffff;--bg-subtle:#fafafa;--bg-muted:#f4f4f5;--text-1:#18181b;--text-2:#52525b;--text-3:#a1a1aa;--border:#e7e7ea;--border-2:#d4d4d8;--accent:#2563eb;--accent-hover:#1d4ed8;--accent-soft:#eff6ff;--accent-border:#bfdbfe;--dark:#0c0c0f;--success:#059669;--success-soft:#ecfdf5;--warning:#d97706;--warning-soft:#fffbeb;--danger:#dc2626;--danger-soft:#fef2f2;--up:#dc2626;--down:#059669;--font-sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;--font-mono:"SF Mono","JetBrains Mono","Fira Code",ui-monospace,Menlo,Consolas,monospace;--r-sm:6px;--r:8px;--r-lg:10px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:var(--font-sans);font-size:15px;line-height:1.7;color:var(--text-1);background:var(--bg-subtle);-webkit-font-smoothing:antialiased}
+.wrap{max-width:980px;margin:0 auto;padding:0 24px 96px}
+a{color:var(--accent);text-decoration:none}a:hover{color:var(--accent-hover);text-decoration:underline}
+code,.mono{font-family:var(--font-mono);font-size:.88em}
+.hero{padding:64px 0 32px;border-bottom:1px solid var(--border)}
+.kicker{display:inline-block;font-family:var(--font-mono);font-size:12px;letter-spacing:.08em;color:var(--accent);background:var(--accent-soft);border:1px solid var(--accent-border);padding:4px 10px;border-radius:999px;margin-bottom:20px}
+h1{font-size:32px;line-height:1.3;font-weight:700;letter-spacing:-.02em;margin-bottom:12px}
+.sub{font-size:16px;color:var(--text-2);max-width:720px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.meta-chip{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;color:var(--text-2);background:var(--bg);border:1px solid var(--border);border-radius:999px;padding:5px 12px}
+.meta-chip b{font-family:var(--font-mono);font-weight:500;color:var(--text-1)}
+.toc{display:flex;flex-wrap:wrap;gap:6px 18px;padding:18px 0;margin-bottom:8px;border-bottom:1px solid var(--border);position:sticky;top:0;z-index:10;background:rgba(250,250,250,.94);backdrop-filter:blur(10px)}
+.toc a{font-size:12.5px;color:var(--text-2);font-family:var(--font-mono)}.toc a:hover{color:var(--accent);text-decoration:none}.toc a .num{color:var(--accent);margin-right:5px}
+section{padding-top:52px}.sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:8px}
+.sec-num{font-family:var(--font-mono);font-size:13px;color:var(--accent);font-weight:600}
+h2{font-size:21px;font-weight:650;letter-spacing:-.01em;line-height:1.4}
+.sec-desc{color:var(--text-2);font-size:14px;margin-bottom:22px;max-width:760px}
+h3{font-size:15px;font-weight:600;margin:26px 0 10px}h3::before{content:"";width:3px;height:14px;background:var(--accent);border-radius:2px;display:inline-block;vertical-align:-2px;margin-right:8px}
+p{margin:10px 0;color:var(--text-2);font-size:14px}strong{color:var(--text-1);font-weight:600}
+.card{background:var(--bg);border:1px solid var(--border);border-radius:var(--r-lg);padding:20px 22px;margin:14px 0}
+.card-title{font-weight:600;font-size:14px;margin-bottom:6px;color:var(--text-1)}
+.grid{display:grid;gap:12px}.g3{grid-template-columns:repeat(3,1fr)}
+.callout{border:1px solid var(--border);border-left-width:3px;border-radius:var(--r);padding:12px 16px;margin:14px 0;font-size:13.5px;line-height:1.65;color:var(--text-2);background:var(--bg)}
+.callout .t{font-weight:600;color:var(--text-1);display:block;margin-bottom:2px}
+.callout.info{border-left-color:var(--accent);background:var(--accent-soft);border-color:var(--accent-border)}
+.callout.warn{border-left-color:var(--warning);background:var(--warning-soft);border-color:#fde68a}
+.item{background:var(--bg);border:1px solid var(--border);border-radius:var(--r-lg);padding:18px 20px;margin:14px 0}
+.item-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;margin-bottom:8px}
+.item-h a.title{font-size:15px;font-weight:650;color:var(--text-1)}
+.item-h a.title:hover{color:var(--accent)}
+.item-meta{font-family:var(--font-mono);font-size:11.5px;color:var(--text-3)}
+.badge{font-family:var(--font-mono);font-size:10.5px;color:var(--accent);background:var(--accent-soft);border:1px solid var(--accent-border);border-radius:4px;padding:1px 6px}
+.badge.hot{color:var(--danger);background:var(--danger-soft);border-color:#fecaca}
+.summary{font-size:14px;color:var(--text-2);margin:8px 0 10px}
+.why{font-size:13px;color:var(--text-1);background:var(--accent-soft);border-left:3px solid var(--accent);border-radius:var(--r-sm);padding:9px 13px}
+.why b{color:var(--accent);font-family:var(--font-mono);font-size:11.5px;letter-spacing:.03em}
+.table-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:var(--r);background:var(--bg);margin:14px 0}
+table{border-collapse:collapse;width:100%;min-width:540px;font-size:13.5px}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--border);vertical-align:top}
+th{font-weight:600;color:var(--text-1);background:var(--bg-subtle);white-space:nowrap;font-size:12.5px}
+td{color:var(--text-2)}tbody tr:last-child td{border-bottom:none}tbody tr:hover{background:var(--bg-subtle)}
+footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--border);font-size:12.5px;color:var(--text-3);display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+@media(max-width:720px){.wrap{padding:0 16px 64px}.hero{padding:40px 0 24px}h1{font-size:26px}.sub{font-size:15px}.g3{grid-template-columns:1fr}.toc{gap:5px 14px}.toc a{font-size:11.5px}body{font-size:14px}p,.summary,.card-title{font-size:14px}.item{padding:16px}}
+</style></head><body><div class="wrap">
+<header class="hero"><span class="kicker">X DAILY DIGEST · 2026-12-17</span>
+<h1>X 每日扫描：近三日 AI 关键信息</h1>
+<p class="sub">账号 AI老张 @linus8890 · 覆盖 12-14 至 12-17 · 抓取时点 2026-12-17 04:00–04:14 CST。今天有两条硬信息：Anthropic 官方把 <strong>Claude for Outlook 向所有付费套餐全面开放</strong>，补齐办公全家桶；同属 Anthropic 的研究报告<strong>《Evidence from scaling agents at Anthropic》</strong>披露内部同时运行约 4.3 万个 Agent、员工约 5300 人，成为社区热议话题。两条均已对照官方一手来源核实。周边则是 OpenAI 官方 Skills、同花顺开源金融数据 API、Agent 四层架构等工具与教程。</p>
+<div class="meta"><span class="meta-chip">关注流去重 <b>42</b></span><span class="meta-chip">推荐流去重 <b>41</b></span><span class="meta-chip">近三日新增书签 <b>0</b></span><span class="meta-chip">重点 <b>2</b></span></div></header>
+<nav class="toc" aria-label="目录"><a href="#s0"><span class="num">00</span>核心结论</a><a href="#s1"><span class="num">01</span>Claude for Outlook</a><a href="#s2"><span class="num">02</span>Anthropic Agent 数据</a><a href="#s3"><span class="num">03</span>社区工具与简表</a><a href="#s4"><span class="num">04</span>书签与通知</a><a href="#s5"><span class="num">05</span>方法说明</a></nav>
+<section id="s0"><div class="sec-head"><span class="sec-num">00</span><h2>核心结论</h2></div><div class="grid g3">
+<div class="card"><div class="card-title">今日画像</div><p>关注流去重 <strong>42 条</strong>、推荐流去重 <strong>41 条</strong>，信息量比前几天明显增大，AI 相关帖占比很高，但多为工具、教程与模型能力的社区讨论。真正带一手来源的硬信息只有两条——一条官方产品动态、一条官方研究报告，均已核实。其余为社区资源、传闻与社会议题；热度最高的 AI 帖是 Claude for Outlook 官方发布，约 5406 赞。</p></div>
+<div class="card"><div class="card-title">今日主线</div><p>主线是<strong>「办公入口 + Agent 规模化」</strong>：Anthropic 一边把 Claude for Outlook 开放给所有付费套餐，与 Excel、PowerPoint、Word 凑齐 Microsoft 365 全家桶；一边用内部数据回答「Agent 到底能不能规模用」——4.3 万个 Agent 对 5300 名员工、72% 在十人以上团队里协同。社区侧继续围绕「怎么编排 Agent」：OpenAI 官方 Skills、Agent 四层架构、Orca 工作流、同花顺开源的 A 股数据 API。</p></div>
+<div class="card"><div class="card-title">可行动项</div><p>① 用 Microsoft 365 办公的，Claude for Outlook 现已对所有付费套餐开放，Word 新增修订功能、PowerPoint 出稿提速（第 01 节）；② 关心 Agent 规模化落地的，可看 Anthropic 官方报告（第 02 节）；③ 想给编程智能体配官方技能的可看 OpenAI 12 个 Skills，做 A 股数据的可看同花顺开源的 Financial-API（第 03 节）；④ 近三日无新增书签，无需翻旧。</p></div>
+</div></section>
+
+<section id="s1"><div class="sec-head"><span class="sec-num">01</span><h2>官方动态：Claude for Outlook 向所有付费套餐开放</h2></div>
+<p class="sec-desc">今天唯一的厂商级官方产品发布，来自 Anthropic 的 Claude 官方账号，今晨 01:14 发出，已对照 claude.com 官方文章核实。</p>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/claudeai/status/2133249367868092649" target="_blank" rel="noopener">Claude for Outlook 现已全面开放 ↗</a><span class="badge">官方发布</span><span class="badge">@claudeai</span><span class="item-meta">12-17 01:14 · 319 回复 / 414 转帖 / 5406 赞 / 1161 收藏</span></div>
+<p class="summary">Claude 官方发帖宣布：<strong>Claude for Outlook 现已全面开放</strong>，与已有的 Claude for Excel、PowerPoint、Word 一样，适用于所有付费套餐；同时还<strong>在 Word 中新增了修订（redlining）功能</strong>，并<strong>提升了 PowerPoint 中制作演示文稿的速度</strong>。帖子附了 claude.com 的说明链接。对照官方文章《Advancing Claude for Microsoft 365》确认：Claude for Outlook 已在所有付费套餐全面开放，加入 Excel、PowerPoint、Word 阵营，Word 的修订功能经过重新设计，PowerPoint 的出稿能力也做了改进，与推文表述一致。以上互动数为抓取时点快照。</p><div class="why"><b>WHY IT MATTERS</b>　这一步补上了 Claude 在 Microsoft 365 办公套件里的最后一块常用入口——邮件。此前 Excel、Word、PowerPoint 已陆续接入，Outlook 全面开放后，Claude 覆盖了「查邮件、写文档、做表格、出幻灯片」的完整办公链路，而且面向所有付费套餐而非少数高阶套餐，意味着普通团队也能直接用。Word 修订功能与 PowerPoint 提速属于顺手的体验补齐。对已经用 Microsoft 365 办公的团队，这降低了把 Claude 真正嵌进日常工作流的门槛。</div></div>
+</section>
+
+<section id="s2"><div class="sec-head"><span class="sec-num">02</span><h2>行业数据：Anthropic 内部同时运行约 4.3 万个 Agent</h2></div>
+<p class="sec-desc">今天社区热议的一份研究报告，数据来自 Anthropic 官方研究机构，已对照 anthropic.com 原始报告页核实。</p>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/0xGky/status/2133269927960498323" target="_blank" rel="noopener">5300 人的 AI 公司，内部同时跑着 4.3 万个 Agent ↗</a><span class="badge hot">社区热议</span><span class="badge">@0xGky</span><span class="item-meta">12-17 02:35 · 4 回复 / 3 赞（抓取时点）</span></div>
+<p class="summary">帖子转述 Anthropic 旗下研究机构 The Anthropic Institute 于 <strong>12 月 15 日</strong>发布的报告<strong>《Evidence from scaling agents at Anthropic》</strong>：截至 2026 年 10 月，其使用最多的内部 Agent 平台上，任一时刻约有 <strong>4.3 万个 Agent</strong>在运行，而公司员工约 <strong>5300 人</strong>，「人还没 Agent 多」。对照官方报告页确认，报告主题是八个月的 Agent 实际运行经验对 AI 在科研中应用的启示；多家媒体进一步援引报告称，Agent 数量从 8 月的约 3 万增长到 10 月的约 4.3 万，约 <strong>72% 的 Agent 在十人以上的团队中协同</strong>（3 月这一比例仅 1%）。另有社区用户（@xiaohuiyuan）提到读了这份报告。帖子本身互动数很低，热度来自内容本身而非转发量；报告中更细的数字为媒体转述，以官方原文为准。</p><div class="why"><b>WHY IT MATTERS</b>　这是一份少见的、来自厂商自身的 Agent 规模化一手数据，而非演示或营销口径。它回答了一个很多人关心的问题：Agent 是不是只能在小范围试点？4.3 万对 5300（约每人 8 个）、以及协作团队比例从 1% 跃升到 72%，说明 Anthropic 已把 Agent 投入大规模日常运转，而且重心从「单体 Agent」转向「团队协作」。对正在评估是否要上多智能体的团队，这组数据和配套报告提供了可参照的量级与演进方向；但这是 Anthropic 内部场景的经验，能否复制到别处需结合自己的业务判断。</div></div>
+</section>
+
+<section id="s3"><div class="sec-head"><span class="sec-num">03</span><h2>社区工具、教程与简表</h2></div>
+<p class="sec-desc">以下为社区分享的工具与教程，属经验内容而非厂商公告，按 SOP 只作简表记录，各附说明。</p>
+<div class="table-wrap"><table>
+<thead><tr><th>内容</th><th>作者 / 时间</th><th>说明</th></tr></thead>
+<tbody>
+<tr><td><a href="https://x.com/ggboy16888/status/2133057029988127137" target="_blank" rel="noopener">OpenAI 免费公开 12 个官方 Skills ↗</a></td><td>@ggboy16888 · 12-16 12:30</td><td>称出自 openai/skills 与 openai/plugins 两个官方仓库，作者逐个按实用度排序。想给 Codex 等编程智能体配官方技能可作线索，仓库细节未逐一核实。</td></tr>
+<tr><td><a href="https://x.com/linlin454136/status/2132984046921957697" target="_blank" rel="noopener">同花顺开源 Financial-API，给 AI Agent 喂 A 股数据 ↗</a></td><td>@linlin454136 · 12-16 07:40</td><td>称官方下场开源、GitHub 约 5.8K 星，专为 AI Agent 提供 A 股金融数据，省去自写爬虫；1022 赞 / 1268 收藏。做 A 股数据应用可关注，接口能力以官方仓库为准。</td></tr>
+<tr><td><a href="https://x.com/Hamburgerai/status/2132873173784027518" target="_blank" rel="noopener">Agent 四层架构排障长文：Prompt / Context / Loop / Harness ↗</a></td><td>@Hamburgerai · 12-16 00:19</td><td>译文长文，主张 Agent 出问题的病根多在 Context、Loop、Harness 而非只改 Prompt，给出四层排障地图；181 赞 / 276 收藏。属经验方法，按需参考。</td></tr>
+<tr><td><a href="https://x.com/ggboy16888/status/2133136299964104908" target="_blank" rel="noopener">Google 开源 gemini-api-cli 多模态命令行工具 ↗</a></td><td>@ggboy16888 · 12-16 17:45</td><td>称是零依赖的 Go 单文件，作为 Gemini 4 Agent 的多模态外挂；288 赞 / 301 收藏。项目细节以官方仓库为准。</td></tr>
+<tr><td><a href="https://x.com/liziyume/status/2133123439452135674" target="_blank" rel="noopener">从 Session-Base 切到 Bot-Base 的多项目工作流 ↗</a></td><td>@liziyume · 12-16 16:53</td><td>个人长文，称在 Orca 里托管 59 个代码仓库、累计跑 12109 小时 Agent、交付 1045 个 PR，讲工作流切换；105 赞 / 168 收藏。属个人实践，数据未经独立核实。</td></tr>
+<tr><td><a href="https://x.com/abskoop/status/2133178494670582032" target="_blank" rel="noopener">Free Book Translator：在线翻译整本 EPUB/PDF ↗</a></td><td>@abskoop · 12-16 20:32</td><td>在线工具，尽量保留排版、目录、脚注与图片，可生成中英对照，支持自定义术语、断点续翻，可接 DeepSeek、Gemini、Claude 等 27 家服务；108 收藏。</td></tr>
+<tr><td><a href="https://x.com/liyue_ai/status/2133151468374880447" target="_blank" rel="noopener">传闻：DeepSeek 正在接触网易 LobsterAI 团队 ↗</a></td><td>@liyue_ai · 12-16 18:45</td><td>网传消息，附会 DeepSeek 近期在 GitHub 招募 Harness 人才、有道 12-09 发布 LobsterAI 3.0 等线索。属未经证实的传闻，仅作记录，请以双方官方信息为准。</td></tr>
+<tr><td>用 Astra 6.3 分析二十大胡锦涛离场视频</td><td>@EthanWanderss 等多条 · 近两日</td><td>社会议题，多条相关帖，与 AI 产品主题无关，不予展开、不推荐。</td></tr>
+<tr><td>Muse / Claude / Codex 的 UI、动效、剪辑 GitHub 资源合集</td><td>@lwssfxhj、@wuyi_ai、@GeekCatX 等多条 · 近两日</td><td>大量「15 个前端神器 / 14 个动效仓库」式资源清单帖，同质化内容，按需取用，不逐条核实。</td></tr>
+<tr><td>Explee 自动获客邮件工具</td><td>@vovudebosh · 近两日</td><td>明确标注「广告」帖，按 SOP 剔除。</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="s4"><div class="sec-head"><span class="sec-num">04</span><h2>书签与通知</h2></div>
+<div class="callout info"><span class="t">书签清单：近三日无新增</span>书签页（新版已并入 /i/history，/i/bookmarks 会 302 跳转）逐条用推文 ID（Snowflake）换算收藏时间核对，当前全量 9 条，最新一条为 @Lonely__MH「一个人的自媒体矩阵全线打通」（12-09 20:02），距今 8 天，已超出近三日（12-14 起）窗口。故本期<strong>近三日无新增书签</strong>，不列旧书签充数。</div>
+<div class="callout info"><span class="t">通知：无近三日新增 AI 要闻</span>通知页当前可见 2 条：一条是 2 小时前关于「用 Astra 6.3 分析二十大相关视频」的推送，一条是 @数字生命卡兹克 12-01 谈 Agent 调度层交互的旧帖推送。均无实质 AI 产品新闻。</div>
+</section>
+
+<section id="s5"><div class="sec-head"><span class="sec-num">05</span><h2>方法说明</h2></div>
+<h3>数据来源与口径</h3>
+<p>来源为账号 AI老张 @linus8890 的 X 时间线，抓取顺序按 SOP：书签 → 为你推荐 → 正在关注 → 通知。抓取时点为 2026-12-17 04:00–04:14 CST；「正在关注」去重后 42 条、「为你推荐」去重后 41 条。时间戳由 tweet ID 经 Snowflake 换算为北京时间，即 <code>ts_ms = (id &gt;&gt; 22) + 1288834974657</code> 再按 Asia/Shanghai 格式化。热度为抓取瞬间快照，帖子互动数如实标注，不做估算。</p>
+<h3>核实与限制</h3>
+<p>两条重点均做了外部核实：Claude for Outlook 的开放范围与 Word、PowerPoint 增强，对照 claude.com 官方文章《Advancing Claude for Microsoft 365》确认，与推文一致；Anthropic 报告的核心数字对照 anthropic.com 原始报告页《Evidence from scaling agents at Anthropic》确认，其中 4.3 万 Agent、5300 员工为官方口径，而「72% 在十人以上团队、8 月约 3 万」等更细数字为媒体转述，以官方原文为准。X 信息流为算法排序且持续刷新，本报告只覆盖抓取时点可见内容，可能遗漏此前发布但未出现在当次信息流中的帖子。第 03 节均为社区经验分享或传闻，其中 DeepSeek 接触 LobsterAI 一条未经证实，按需参考。所有内容均为外部信息，实际可用范围请以各厂商官方说明为准。</p>
+</section>
+
+<footer>
+<span>X 每日扫描 · 2026-12-17 · AI老张 @linus8890</span>
+<span class="mono">accent: #2563eb · base: 4px · breakpoint: 720px</span>
+</footer>
+</div></body></html>
