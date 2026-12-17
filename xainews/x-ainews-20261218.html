@@ -1,0 +1,114 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>X 每日扫描 · 2026-12-18</title><meta name="description" content="AI老张 @linus8890 的 X 每日扫描：近三日 AI 关键信息。今天的主线是 Claude 语音与输入能力大更新（quick write 全应用口述、实时翻译、60/50 语言）与企业数据合规（ZDR+EFS 公测），另有 Anthropic 分子生物学 Claude 猜想与最高 1 亿美元资助计划，附近三日书签核查。"><meta property="og:title" content="X 每日扫描 · 2026-12-18"><meta property="og:description" content="Claude 语音与输入大更新、ZDR+EFS 公测、Anthropic 分子生物学 1 亿美元资助；近三日无新增书签。"><meta property="og:type" content="article"><style>
+:root{--bg:#ffffff;--bg-subtle:#fafafa;--bg-muted:#f4f4f5;--text-1:#18181b;--text-2:#52525b;--text-3:#a1a1aa;--border:#e7e7ea;--border-2:#d4d4d8;--accent:#2563eb;--accent-hover:#1d4ed8;--accent-soft:#eff6ff;--accent-border:#bfdbfe;--dark:#0c0c0f;--success:#059669;--success-soft:#ecfdf5;--warning:#d97706;--warning-soft:#fffbeb;--danger:#dc2626;--danger-soft:#fef2f2;--up:#dc2626;--down:#059669;--font-sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;--font-mono:"SF Mono","JetBrains Mono","Fira Code",ui-monospace,Menlo,Consolas,monospace;--r-sm:6px;--r:8px;--r-lg:10px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:var(--font-sans);font-size:15px;line-height:1.7;color:var(--text-1);background:var(--bg-subtle);-webkit-font-smoothing:antialiased}
+.wrap{max-width:980px;margin:0 auto;padding:0 24px 96px}
+a{color:var(--accent);text-decoration:none}a:hover{color:var(--accent-hover);text-decoration:underline}
+code,.mono{font-family:var(--font-mono);font-size:.88em}
+.hero{padding:64px 0 32px;border-bottom:1px solid var(--border)}
+.kicker{display:inline-block;font-family:var(--font-mono);font-size:12px;letter-spacing:.08em;color:var(--accent);background:var(--accent-soft);border:1px solid var(--accent-border);padding:4px 10px;border-radius:999px;margin-bottom:20px}
+h1{font-size:32px;line-height:1.3;font-weight:700;letter-spacing:-.02em;margin-bottom:12px}
+.sub{font-size:16px;color:var(--text-2);max-width:720px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.meta-chip{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;color:var(--text-2);background:var(--bg);border:1px solid var(--border);border-radius:999px;padding:5px 12px}
+.meta-chip b{font-family:var(--font-mono);font-weight:500;color:var(--text-1)}
+.toc{display:flex;flex-wrap:wrap;gap:6px 18px;padding:18px 0;margin-bottom:8px;border-bottom:1px solid var(--border);position:sticky;top:0;z-index:10;background:rgba(250,250,250,.94);backdrop-filter:blur(10px)}
+.toc a{font-size:12.5px;color:var(--text-2);font-family:var(--font-mono)}.toc a:hover{color:var(--accent);text-decoration:none}.toc a .num{color:var(--accent);margin-right:5px}
+section{padding-top:52px}.sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:8px}
+.sec-num{font-family:var(--font-mono);font-size:13px;color:var(--accent);font-weight:600}
+h2{font-size:21px;font-weight:650;letter-spacing:-.01em;line-height:1.4}
+.sec-desc{color:var(--text-2);font-size:14px;margin-bottom:22px;max-width:760px}
+h3{font-size:15px;font-weight:600;margin:26px 0 10px}h3::before{content:"";width:3px;height:14px;background:var(--accent);border-radius:2px;display:inline-block;vertical-align:-2px;margin-right:8px}
+p{margin:10px 0;color:var(--text-2);font-size:14px}strong{color:var(--text-1);font-weight:600}
+.card{background:var(--bg);border:1px solid var(--border);border-radius:var(--r-lg);padding:20px 22px;margin:14px 0}
+.card-title{font-weight:600;font-size:14px;margin-bottom:6px;color:var(--text-1)}
+.grid{display:grid;gap:12px}.g3{grid-template-columns:repeat(3,1fr)}
+.callout{border:1px solid var(--border);border-left-width:3px;border-radius:var(--r);padding:12px 16px;margin:14px 0;font-size:13.5px;line-height:1.65;color:var(--text-2);background:var(--bg)}
+.callout .t{font-weight:600;color:var(--text-1);display:block;margin-bottom:2px}
+.callout.info{border-left-color:var(--accent);background:var(--accent-soft);border-color:var(--accent-border)}
+.callout.warn{border-left-color:var(--warning);background:var(--warning-soft);border-color:#fde68a}
+.item{background:var(--bg);border:1px solid var(--border);border-radius:var(--r-lg);padding:18px 20px;margin:14px 0}
+.item-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;margin-bottom:8px}
+.item-h a.title{font-size:15px;font-weight:650;color:var(--text-1)}
+.item-h a.title:hover{color:var(--accent)}
+.item-meta{font-family:var(--font-mono);font-size:11.5px;color:var(--text-3)}
+.badge{font-family:var(--font-mono);font-size:10.5px;color:var(--accent);background:var(--accent-soft);border:1px solid var(--accent-border);border-radius:4px;padding:1px 6px}
+.badge.hot{color:var(--danger);background:var(--danger-soft);border-color:#fecaca}
+.summary{font-size:14px;color:var(--text-2);margin:8px 0 10px}
+.why{font-size:13px;color:var(--text-1);background:var(--accent-soft);border-left:3px solid var(--accent);border-radius:var(--r-sm);padding:9px 13px}
+.why b{color:var(--accent);font-family:var(--font-mono);font-size:11.5px;letter-spacing:.03em}
+.table-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:var(--r);background:var(--bg);margin:14px 0}
+table{border-collapse:collapse;width:100%;min-width:540px;font-size:13.5px}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--border);vertical-align:top}
+th{font-weight:600;color:var(--text-1);background:var(--bg-subtle);white-space:nowrap;font-size:12.5px}
+td{color:var(--text-2)}tbody tr:last-child td{border-bottom:none}tbody tr:hover{background:var(--bg-subtle)}
+footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--border);font-size:12.5px;color:var(--text-3);display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+@media(max-width:720px){.wrap{padding:0 16px 64px}.hero{padding:40px 0 24px}h1{font-size:26px}.sub{font-size:15px}.g3{grid-template-columns:1fr}.toc{gap:5px 14px}.toc a{font-size:11.5px}body{font-size:14px}p,.summary,.card-title{font-size:14px}.item{padding:16px}}
+</style></head><body><div class="wrap">
+<header class="hero"><span class="kicker">X DAILY DIGEST · 2026-12-18</span>
+<h1>X 每日扫描：近三日 AI 关键信息</h1>
+<p class="sub">账号 AI老张 @linus8890 · 覆盖 12-15 至 12-18 · 抓取时点 2026-12-18 04:00–04:14 CST。今天的主线来自 Claude 官方账号的一小时连发：一边是<strong>语音与输入能力大更新</strong>（全应用口述 quick write、实时口语翻译、60 种语言口述/50 种语言语音模式），一边是面向企业客户的<strong>零数据保留 ZDR + 企业级前沿安全防护 EFS 公测</strong>；另有 Anthropic 官方<strong>分子生物学 Claude 猜想与最高 1 亿美元验证资助</strong>。三条均已对照官方一手来源核实。</p>
+<div class="meta"><span class="meta-chip">关注流去重 <b>50</b></span><span class="meta-chip">推荐流去重 <b>43</b></span><span class="meta-chip">近三日新增书签 <b>0</b></span><span class="meta-chip">重点 <b>3</b></span></div></header>
+<nav class="toc" aria-label="目录"><a href="#s0"><span class="num">00</span>核心结论</a><a href="#s1"><span class="num">01</span>Claude 语音与输入更新</a><a href="#s2"><span class="num">02</span>ZDR+EFS 公测</a><a href="#s3"><span class="num">03</span>分子生物学资助</a><a href="#s4"><span class="num">04</span>社区工具与简表</a><a href="#s5"><span class="num">05</span>书签与通知</a><a href="#s6"><span class="num">06</span>方法说明</a></nav>
+<section id="s0"><div class="sec-head"><span class="sec-num">00</span><h2>核心结论</h2></div><div class="grid g3">
+<div class="card"><div class="card-title">今日画像</div><p>关注流去重 <strong>50 条</strong>、推荐流去重 <strong>43 条</strong>，几乎全部为 12-17 当日帖。今天的信息高度集中在 Claude 官方账号——一小时内连发五条产品与安全更新，其中 quick write 与分子生物学资助两条分别达到约 <strong>9665 赞</strong>与 <strong>10471 赞</strong>，是本日 AI 帖的热度前列。三条重点均有官方一手来源；其余为社区工具、教程与羊毛信息。</p></div>
+<div class="card"><div class="card-title">今日主线</div><p>主线是<strong>「Claude 走进日常使用 + 企业合规」</strong>：输入侧把语音口述做成跨应用可用（quick write）、加上实时翻译和多语言支持，让说话代替打字；企业侧用 ZDR + EFS 打消数据留存顾虑；科研侧抛出分子生物学的 Claude 猜想并提供最高 1 亿美元验证资助。社区侧则继续围绕「怎么构建与编排 Agent」：20 篇 Agent 教科书、Pi Agent Harness 架构长文、DeepSeek 写作去 AI 味 Skill 等。</p></div>
+<div class="card"><div class="card-title">可行动项</div><p>① 想免去打字的，可试 Claude 桌面端的 quick write 与手机端实时翻译，多数套餐可用但部分处于测试阶段（第 01 节）；② 在 Claude 平台上做产品、客户关心数据合规的，可关注 ZDR+EFS 公测（第 02 节）；③ 生命科学领域研究者可留意分子生物学 Claude 猜想与资助计划（第 03 节）；④ 想补 Agent 基础的可看 20 篇教科书与 Pi 架构长文（第 04 节）；⑤ 近三日无新增书签，无需翻旧。</p></div>
+</div></section>
+
+<section id="s1"><div class="sec-head"><span class="sec-num">01</span><h2>官方动态：Claude 语音与输入能力大更新</h2></div>
+<p class="sec-desc">Claude 官方账号今晨连发三条更新，均对照 claude.com 官方文章《Talk instead of type with Claude》核实，功能覆盖桌面端与手机端。</p>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/claudeai/status/2133624240683589660" target="_blank" rel="noopener">快速输入 quick write：几乎在任何应用里说话代替打字 ↗</a><span class="badge hot">本日高热</span><span class="badge">官方发布</span><span class="badge">@claudeai</span><span class="item-meta">12-17 · 577 回复 / 960 转帖 / 9665 赞 / 3294 收藏</span></div>
+<p class="summary">Claude 官方宣布推出 <strong>quick write（快速输入）</strong>：在 <strong>Mac、Windows、Linux 桌面应用</strong>中开启后，可在电脑上几乎任何应用或网站里按住快捷键直接说话，把口述内容写入当前输入框，或让 Claude 起草一段回复再粘贴使用。此功能处于<strong>测试（beta）阶段</strong>，面向 <strong>Free / Pro / Max / Ultra 全部付费与免费套餐</strong>。对照官方文章《Talk instead of type with Claude》确认，其描述为「用说话代替打字、让 Claude 在你几乎任何应用里书写或编辑内容」，与推文一致。这是本日 AI 帖中互动最高的一条，互动数为抓取时点快照。</p><div class="why"><b>WHY IT MATTERS</b>　这条把 Claude 从「打开一个对话框再提问」变成「在任何应用里随时调用」的隐式输入层。对大量需要打字的用户，跨应用口述省去了切换窗口和复制粘贴；让它起草回复再粘贴，则把生成能力嵌进了邮件、聊天、文档等原本不属于 Claude 的场景。全部套餐可用、且不局限单一应用，意味着普通用户也能直接用。测试阶段说明体验仍在打磨，生产环境依赖需留意稳定性。</div></div>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/claudeai/status/2133624242889687348" target="_blank" rel="noopener">手机端实时口语翻译 ↗</a><span class="badge">官方发布</span><span class="badge">@claudeai</span><span class="item-meta">12-17 · 18 回复 / 44 转帖 / 935 赞 / 140 收藏</span></div>
+<p class="summary">官方发布手机端的<strong>实时口语翻译</strong>：在同一部手机上把双方对话实时翻译出来，适合与说不同语言的人当面交流。该功能处于<strong>测试阶段</strong>，面向 <strong>iPhone 与 Android 上的 Pro / Max / Ultra 套餐</strong>。与桌面端 quick write 同属官方文章《Talk instead of type with Claude》介绍的输入与语音能力矩阵。</p><div class="why"><b>WHY IT MATTERS</b>　实时翻译把手机变成随身的双向口译工具，面向的是跨语言当面沟通这一高频刚需。限定较高套餐且处于测试阶段，说明当前更像是给付费用户的尝鲜功能；对经常需要跨语言交流的用户，这是把翻译从「打开 App 逐句输入」推进到「对话即译」的体验升级。</div></div>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/claudeai/status/2133624245741580689" target="_blank" rel="noopener">语音能力扩展到 60 种语言口述、50 种语言语音模式 ↗</a><span class="badge">官方发布</span><span class="badge">@claudeai</span><span class="item-meta">12-17 · 16 回复 / 16 转帖 / 583 赞 / 75 收藏</span></div>
+<p class="summary">官方宣布口述（dictation）支持扩展到 <strong>60 种语言</strong>、语音模式（voice mode）支持 <strong>50 种语言</strong>，新增包括阿拉伯语、他加禄语、泰米尔语、泰语、乌尔都语等。口述功能<strong>所有套餐可用</strong>，英语之外的语音模式处于<strong>测试阶段</strong>。这是本轮语音更新中覆盖面最广的一条，同样出自官方文章《Talk instead of type with Claude》。</p><div class="why"><b>WHY IT MATTERS</b>　把语音能力从英语为主扩到几十种语言，直接决定这些功能对非英语用户是否真正可用。口述全套餐开放、语音模式非英语测试中的组合，意味着中文等语言的口述已可日常使用，而语音对话仍在稳步放开。对多语言团队和非英语市场，这是 Claude 可用性的一次实质补齐。</div></div>
+</section>
+
+<section id="s2"><div class="sec-head"><span class="sec-num">02</span><h2>企业合规：Claude 平台可向客户提供零数据保留（ZDR）</h2></div>
+<p class="sec-desc">Claude 官方账号今晨发布的面向企业客户的安全更新，已对照 claude.com 官方文章核实。</p>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/claudeai/status/2133640163351777650" target="_blank" rel="noopener">用 ZDR + 企业级前沿安全防护服务你的客户，现开放公测 ↗</a><span class="badge">官方发布</span><span class="badge">@claudeai</span><span class="item-meta">12-17 · 109 回复 / 88 转帖 / 1272 赞 / 376 收藏</span></div>
+<p class="summary">Claude 官方宣布：在 Claude 平台上构建产品的公司，现在可以为其<strong>符合条件的客户提供零数据保留（ZDR, zero data retention）</strong>能力，配合<strong>企业级前沿安全防护（EFS, Enterprise Frontier Safeguards）</strong>，即日进入<strong>公开测试（public beta）</strong>。官方文章《Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers》确认：客户可在产品中、在 ZDR 与自动化安全防护下，使用 Claude Fable 5.2 等能力最强的模型。互动数为抓取时点快照。</p><div class="why"><b>WHY IT MATTERS</b>　数据是否留存，是医疗、金融、法律等敏感行业采用 AI 时最常见的合规拦路虎。让平台方可以把「零数据保留」作为一项能力提供给自己的下游客户，意味着基于 Claude 构建的 SaaS 产品能直接满足这类合规要求，而不必自建整套数据处理隔离。配合自动化安全防护、且覆盖最强模型，说明这不是降级版的妥协方案。对做 to B 产品的团队，这降低了把 Claude 嵌进合规敏感场景的门槛；公测阶段需关注资格条件与具体条款。</div></div>
+</section>
+
+<section id="s3"><div class="sec-head"><span class="sec-num">03</span><h2>科研投入：Anthropic 提出分子生物学 Claude 猜想，并提供最高 1 亿美元验证资助</h2></div>
+<p class="sec-desc">来自 Anthropic 官方账号 @AnthropicAI、由 @claudeai 转帖的消息，是本日互动量最高的 AI 帖之一。</p>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/claudeai/status/2133613460378243115" target="_blank" rel="noopener">Claude 在分子生物学提出数以万计候选发现，将设最高 1 亿美元资助 ↗</a><span class="badge hot">本日高热</span><span class="badge">官方转帖</span><span class="badge">@claudeai</span><span class="item-meta">12-17 · 525 回复 / 1979 转帖 / 10471 赞 / 2534 收藏</span></div>
+<p class="summary">@claudeai 转帖 Anthropic 官方账号 @AnthropicAI 的消息：与 Claude 合作，在<strong>分子生物学领域提出了数以万计的候选发现</strong>；官方将<strong>分享首批数百项由 Claude 提出的猜想（hypotheses）</strong>，并为科学家提供<strong>最高 1 亿美元的资助</strong>用于实验验证。该帖是本日互动量最高的 AI 帖之一（约 10471 赞、2534 收藏）。这条来自官方账号转帖，尚无独立官方文章页可逐条核对，具体资助范围、申请条件与猜想清单以 Anthropic 后续官方公布为准。互动数为抓取时点快照。</p><div class="why"><b>WHY IT MATTERS</b>　把 AI 的用途从「辅助写作、写代码」推进到「提出可供实验验证的科学猜想」，并配套真金白银的验证资助，是观察和衡量 AI for Science 能否产出实际成果的一次大跨度尝试。数以万计的候选发现与最高 1 亿美元的验证预算，说明 Anthropic 想用资源把「AI 提出的假设」真正推进到湿实验检验环节。对生命科学研究者，这意味着可能有机会拿到现成的猜想方向和经费支持；但猜想能否站得住仍需实验回答，资助细节也待官方明确。</div></div>
+</section>
+
+<section id="s4"><div class="sec-head"><span class="sec-num">04</span><h2>社区工具、教程与简表</h2></div>
+<p class="sec-desc">以下为社区分享的工具与教程，属经验内容而非厂商公告，按 SOP 只作简表记录，各附说明。</p>
+<div class="table-wrap"><table>
+<thead><tr><th>内容</th><th>作者 / 时间</th><th>说明</th></tr></thead>
+<tbody>
+<tr><td><a href="https://x.com/mr_mofun/status/2133530353814192356" target="_blank" rel="noopener">Anthropic 工程师的 20 篇构建 AI Agent 教科书 ↗</a></td><td>@mr_mofun · 12-17</td><td>称 20 篇教科书完整免费、无付费墙，覆盖模式/工具/运行框架/安全/规模化等；约 860 赞 / 160 转。与 12-13 @EdgeFillAI 所推同源，属学习资料线索，直达 anthropic.com/research。</td></tr>
+<tr><td><a href="https://x.com/jasonbuildai/status/2133065206184173833" target="_blank" rel="noopener">一文读懂 Pi 架构设计：从零理解 Agent Harness ↗</a></td><td>@jasonbuildai · 12-16</td><td>对照 Pi 1.8 源码讲 Agent Harness 设计的长文，约 2279 赞 / 330 转，是本期社区侧热度最高的一条。想理解 Harness 如何搭可按需精读。</td></tr>
+<tr><td><a href="https://x.com/bei351009016" target="_blank" rel="noopener">DeepSeek 官方 GitHub 写作去 AI 味 Skill ↗</a></td><td>@bei351009016 · 12-16</td><td>称 DeepSeek 官方 GitHub 上有一个写作去 AI 味的 Skill，约 1317 赞。项目能力以官方仓库为准。</td></tr>
+<tr><td>土豆姐 Agent 提示词蒸馏成开源 Skill（poteto.fyi）</td><td>@DeaglePc / @meow2149 · 近两日</td><td>把 @poteto 的 Agent 提示词蒸馏为开源 Skill，站点 poteto.fyi。属社区分享，按需参考。</td></tr>
+<tr><td>12 个主流 AI Agent 框架对比（LangGraph / CrewAI 等）</td><td>@suraj_sharma14 · 12-16</td><td>框架清单式科普帖，可作选型线索，未逐一核实。</td></tr>
+<tr><td>企业 RAG 架构图、Agent 执行平台架构图</td><td>@szw666888 等 · 近两日</td><td>架构图分享（部分为 @ConsciousRide 原图），图示类内容，按需取用。</td></tr>
+<tr><td><a href="https://x.com/jackluos" target="_blank" rel="noopener">圣诞节 AI 御三家抢着撒钱 ↗</a></td><td>@jackluos · 12-17（通知）</td><td>福利汇总帖：称 Claude 每周送 500 刀、GPT 最高送 290 刀、谷歌反重力免费送 5 席位。羊毛信息，活动条款以各家官方为准。</td></tr>
+<tr><td>X Money 向全部美国用户开放</td><td>@XMoney 等 · 12-17</td><td>被社区称为「马斯克美国版微信支付」的支付功能开放，非 AI 产品主题，仅作记录。</td></tr>
+<tr><td>GPT Image / Kling 4.5 海报与视频提示词帖</td><td>@MrLarus / @liyue_ai 等多条 · 近两日</td><td>大量提示词与生成效果展示帖，同质化内容，按需取用，不逐条核实。</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="s5"><div class="sec-head"><span class="sec-num">05</span><h2>书签与通知</h2></div>
+<div class="callout info"><span class="t">书签清单：近三日无新增</span>书签页（新版已并入 /i/history，/i/bookmarks 会 302 跳转）逐条用推文 ID（Snowflake）换算收藏时间核对，当前全量 38 条，最新一条为 @Lonely__MH「一个人的自媒体矩阵全线打通」（12-09），距今约 9 天，已超出近三日（12-15 起）窗口。故本期<strong>近三日无新增书签</strong>，不列旧书签充数。</div>
+<div class="callout info"><span class="t">通知：无近三日新增 AI 要闻</span>通知页当前可见 2 条：一条是 2 小时前 @jackluos 的「圣诞节 AI 御三家撒钱」福利汇总，一条是 @数字生命卡兹克 12-01 的旧帖推送。前者为羊毛信息（已列入第 04 节），后者为旧帖，均无实质 AI 产品新闻。</div>
+</section>
+
+<section id="s6"><div class="sec-head"><span class="sec-num">06</span><h2>方法说明</h2></div>
+<h3>数据来源与口径</h3>
+<p>来源为账号 AI老张 @linus8890 的 X 时间线，抓取顺序按 SOP：书签 → 为你推荐 → 正在关注 → 通知。抓取时点为 2026-12-18 04:00–04:14 CST；「正在关注」去重后 50 条、「为你推荐」去重后 43 条。时间戳由 tweet ID 经 Snowflake 换算为北京时间，即 <code>ts_ms = (id &gt;&gt; 22) + 1288834974657</code> 再按 Asia/Shanghai 格式化。热度为抓取瞬间快照，帖子互动数如实标注，不做估算。</p>
+<h3>核实与限制</h3>
+<p>三条重点均做了外部核实：Claude 语音与输入更新（quick write、实时翻译、多语言）、ZDR+EFS 公测，分别对照 claude.com 官方文章《Talk instead of type with Claude》与《Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers》确认，与推文一致；分子生物学猜想与资助一条来自 Anthropic 官方账号 @AnthropicAI 的转帖，尚无独立官方文章页逐条核对，具体资助范围、条件与猜想清单以官方后续公布为准。X 信息流为算法排序且持续刷新，本报告只覆盖抓取时点可见内容，可能遗漏此前发布但未出现在当次信息流中的帖子。第 04 节均为社区经验分享或福利信息，按需参考。所有内容均为外部信息，实际可用范围请以各厂商官方说明为准。</p>
+</section>
+
+<footer>
+<span>X 每日扫描 · 2026-12-18 · AI老张 @linus8890</span>
+<span class="mono">accent: #2563eb · base: 4px · breakpoint: 720px</span>
+</footer>
+</div></body></html>
