@@ -1,0 +1,115 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>X 每日扫描 · 2026-12-19</title><meta name="description" content="AI老张 @linus8890 的 X 每日扫描：近三日 AI 关键信息。今天的主线是 OpenAI 官方发布 GPT-Live-1.2 全双工视频语音模型（ChatGPT 能同时听、说、看，成为付费套餐默认语音模型），并公布人类监督 AI 辅助研究的内部实测；附近三日书签核查。"><meta property="og:title" content="X 每日扫描 · 2026-12-19"><meta property="og:description" content="OpenAI 发布 GPT-Live-1.2 全双工视频语音模型、公布人类监督 AI 研究；近三日无新增书签。"><meta property="og:type" content="article"><style>
+:root{--bg:#ffffff;--bg-subtle:#fafafa;--bg-muted:#f4f4f5;--text-1:#18181b;--text-2:#52525b;--text-3:#a1a1aa;--border:#e7e7ea;--border-2:#d4d4d8;--accent:#2563eb;--accent-hover:#1d4ed8;--accent-soft:#eff6ff;--accent-border:#bfdbfe;--dark:#0c0c0f;--success:#059669;--success-soft:#ecfdf5;--warning:#d97706;--warning-soft:#fffbeb;--danger:#dc2626;--danger-soft:#fef2f2;--up:#dc2626;--down:#059669;--font-sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;--font-mono:"SF Mono","JetBrains Mono","Fira Code",ui-monospace,Menlo,Consolas,monospace;--r-sm:6px;--r:8px;--r-lg:10px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:var(--font-sans);font-size:15px;line-height:1.7;color:var(--text-1);background:var(--bg-subtle);-webkit-font-smoothing:antialiased}
+.wrap{max-width:980px;margin:0 auto;padding:0 24px 96px}
+a{color:var(--accent);text-decoration:none}a:hover{color:var(--accent-hover);text-decoration:underline}
+code,.mono{font-family:var(--font-mono);font-size:.88em}
+.hero{padding:64px 0 32px;border-bottom:1px solid var(--border)}
+.kicker{display:inline-block;font-family:var(--font-mono);font-size:12px;letter-spacing:.08em;color:var(--accent);background:var(--accent-soft);border:1px solid var(--accent-border);padding:4px 10px;border-radius:999px;margin-bottom:20px}
+h1{font-size:32px;line-height:1.3;font-weight:700;letter-spacing:-.02em;margin-bottom:12px}
+.sub{font-size:16px;color:var(--text-2);max-width:720px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.meta-chip{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;color:var(--text-2);background:var(--bg);border:1px solid var(--border);border-radius:999px;padding:5px 12px}
+.meta-chip b{font-family:var(--font-mono);font-weight:500;color:var(--text-1)}
+.toc{display:flex;flex-wrap:wrap;gap:6px 18px;padding:18px 0;margin-bottom:8px;border-bottom:1px solid var(--border);position:sticky;top:0;z-index:10;background:rgba(250,250,250,.94);backdrop-filter:blur(10px)}
+.toc a{font-size:12.5px;color:var(--text-2);font-family:var(--font-mono)}.toc a:hover{color:var(--accent);text-decoration:none}.toc a .num{color:var(--accent);margin-right:5px}
+section{padding-top:52px}.sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:8px}
+.sec-num{font-family:var(--font-mono);font-size:13px;color:var(--accent);font-weight:600}
+h2{font-size:21px;font-weight:650;letter-spacing:-.01em;line-height:1.4}
+.sec-desc{color:var(--text-2);font-size:14px;margin-bottom:22px;max-width:760px}
+h3{font-size:15px;font-weight:600;margin:26px 0 10px}h3::before{content:"";width:3px;height:14px;background:var(--accent);border-radius:2px;display:inline-block;vertical-align:-2px;margin-right:8px}
+p{margin:10px 0;color:var(--text-2);font-size:14px}strong{color:var(--text-1);font-weight:600}
+.card{background:var(--bg);border:1px solid var(--border);border-radius:var(--r-lg);padding:20px 22px;margin:14px 0}
+.card-title{font-weight:600;font-size:14px;margin-bottom:6px;color:var(--text-1)}
+.grid{display:grid;gap:12px}.g3{grid-template-columns:repeat(3,1fr)}
+.callout{border:1px solid var(--border);border-left-width:3px;border-radius:var(--r);padding:12px 16px;margin:14px 0;font-size:13.5px;line-height:1.65;color:var(--text-2);background:var(--bg)}
+.callout .t{font-weight:600;color:var(--text-1);display:block;margin-bottom:2px}
+.callout.info{border-left-color:var(--accent);background:var(--accent-soft);border-color:var(--accent-border)}
+.callout.warn{border-left-color:var(--warning);background:var(--warning-soft);border-color:#fde68a}
+.item{background:var(--bg);border:1px solid var(--border);border-radius:var(--r-lg);padding:18px 20px;margin:14px 0}
+.item-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;margin-bottom:8px}
+.item-h a.title{font-size:15px;font-weight:650;color:var(--text-1)}
+.item-h a.title:hover{color:var(--accent)}
+.item-meta{font-family:var(--font-mono);font-size:11.5px;color:var(--text-3)}
+.badge{font-family:var(--font-mono);font-size:10.5px;color:var(--accent);background:var(--accent-soft);border:1px solid var(--accent-border);border-radius:4px;padding:1px 6px}
+.badge.hot{color:var(--danger);background:var(--danger-soft);border-color:#fecaca}
+.summary{font-size:14px;color:var(--text-2);margin:8px 0 10px}
+.why{font-size:13px;color:var(--text-1);background:var(--accent-soft);border-left:3px solid var(--accent);border-radius:var(--r-sm);padding:9px 13px}
+.why b{color:var(--accent);font-family:var(--font-mono);font-size:11.5px;letter-spacing:.03em}
+.table-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:var(--r);background:var(--bg);margin:14px 0}
+table{border-collapse:collapse;width:100%;min-width:540px;font-size:13.5px}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--border);vertical-align:top}
+th{font-weight:600;color:var(--text-1);background:var(--bg-subtle);white-space:nowrap;font-size:12.5px}
+td{color:var(--text-2)}tbody tr:last-child td{border-bottom:none}tbody tr:hover{background:var(--bg-subtle)}
+footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--border);font-size:12.5px;color:var(--text-3);display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+@media(max-width:720px){.wrap{padding:0 16px 64px}.hero{padding:40px 0 24px}h1{font-size:26px}.sub{font-size:15px}.g3{grid-template-columns:1fr}.toc{gap:5px 14px}.toc a{font-size:11.5px}body{font-size:14px}p,.summary,.card-title{font-size:14px}.item{padding:16px}}
+</style></head><body><div class="wrap">
+<header class="hero"><span class="kicker">X DAILY DIGEST · 2026-12-19</span>
+<h1>X 每日扫描：近三日 AI 关键信息</h1>
+<p class="sub">账号 AI老张 @linus8890 · 覆盖 12-16 至 12-19 · 抓取时点 2026-12-19 04:00–04:08 CST。今天的主线来自 OpenAI 官方账号：正式发布 <strong>GPT-Live-1.2 全双工视频语音模型</strong>（ChatGPT 能同时听、说、看，成为付费套餐默认语音模型），并公布<strong>人类监督 AI 辅助研究</strong>的内部实测。两条均已对照 openai.com 官方文章核实；社区侧围绕 Agent 评测与编排继续发酵。附近三日书签核查。</p>
+<div class="meta"><span class="meta-chip">关注流去重 <b>约 40</b></span><span class="meta-chip">推荐流去重 <b>约 30</b></span><span class="meta-chip">近三日新增书签 <b>0</b></span><span class="meta-chip">重点 <b>4</b></span></div></header>
+<nav class="toc" aria-label="目录"><a href="#s0"><span class="num">00</span>核心结论</a><a href="#s1"><span class="num">01</span>GPT-Live-1.2 发布</a><a href="#s2"><span class="num">02</span>人类监督研究</a><a href="#s3"><span class="num">03</span>Agent 评测与框架</a><a href="#s4"><span class="num">04</span>社区简表</a><a href="#s5"><span class="num">05</span>书签与通知</a><a href="#s6"><span class="num">06</span>方法说明</a></nav>
+<section id="s0"><div class="sec-head"><span class="sec-num">00</span><h2>核心结论</h2></div><div class="grid g3">
+<div class="card"><div class="card-title">今日画像</div><p>关注流去重约 <strong>40 条</strong>、推荐流去重约 <strong>30 条</strong>，绝大多数为 12-18 与 12-19 当日帖。今天的绝对主角是 OpenAI 官方账号：GPT-Live-1.2 主帖达 <strong>约 1.4 万赞 / 1966 转帖</strong>，是本日 AI 帖热度第一，且已落地为 ChatGPT、Codex 的默认语音模型。另有官方研究帖、Nous Research 的 Hermes Mobile，以及社区侧数条 Agent 评测与编排内容。</p></div>
+<div class="card"><div class="card-title">今日主线</div><p>主线是<strong>「语音交互从听见升级到看见 + 把人类监督量化」</strong>：OpenAI 把语音模型做到全双工视频——模型在同一时间听、说、看，实时处理摄像头画面和屏幕共享，并把它设为付费用户默认模型、开放 API；同日公布内部研究，用 15 万个上下文窗口量化「Codex 替人做了多少设计决策」，发现 11 月是 4 月的 <strong>16 倍</strong>。社区侧则继续围绕 Agent 怎么评、怎么编排：Skill 反而拖累表现的实测、RELAI 开源评测工具、Orca 多智能体实战路线等。</p></div>
+<div class="card"><div class="card-title">可行动项</div><p>① Plus/Pro/Business/Enterprise 用户可在 iOS/Android 版 ChatGPT 发起语音对话后点右上角视频图标，直接体验实时视频对话，开启视频不额外加快额度消耗（第 01 节）；② 开发者可在 OpenAI API 中使用 GPT-Live-1.2 构建带视频的实时应用（第 01 节）；③ 关注 Agent 质量的可看「热门 Skill 反而让表现变差」的实测与 RELAI 开源评测工具（第 03 节）；④ 多智能体编排可看 Orca 六步实战路线（第 04 节）；⑤ 近三日无新增书签，无需翻旧。</p></div>
+</div></section>
+
+<section id="s1"><div class="sec-head"><span class="sec-num">01</span><h2>官方发布：GPT-Live-1.2 全双工视频语音模型</h2></div>
+<p class="sec-desc">OpenAI 官方账号今晨连发多条，对照 openai.com 官方文章《Introducing GPT-Live-1.2 with full-duplex video》核实，功能已进入 ChatGPT、Codex 与 API。</p>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/OpenAI/status/2133960979360985268" target="_blank" rel="noopener">GPT-Live-1.2：一个能同时听、说、看的语音模型 ↗</a><span class="badge hot">本日高热</span><span class="badge">官方发布</span><span class="badge">@OpenAI</span><span class="item-meta">12-19 · 975 回复 / 1966 转帖 / 约 1.4万 赞</span></div>
+<p class="summary">OpenAI 官方发布 <strong>GPT-Live-1.2</strong>：官方描述为「迄今为止最智能、听感最自然的语音模型，原生支持全双工视频」。核心变化是 <strong>ChatGPT 在同一时间听、说、看</strong>，并保持与早期 GPT-Live 模型一样的自然来回对话节奏。新增能力包括：实时视频（可以边看摄像头画面边聊）、更强的推理与指令遵循、屏幕共享（展示手机上正在发生的事）、ChatGPT 新增 15 种语音及更自然的多语言口音。官方文章确认其描述为「listen, speak, and see all at once」，与推文一致。这是本日互动量最高的 AI 帖，互动数为抓取时点快照。</p><div class="why"><b>WHY IT MATTERS</b>　语音助手此前大多是「听完再答」的半双工模式，GPT-Live-1.2 把模型推到「边听边说边看」的全双工，并首次把摄像头与屏幕画面纳入实时理解。这把语音交互从「听见」升级到「看见」，可支撑边操作边讲解、实物识别、无障碍辅助等此前做不到的场景。官方同时说明，使用实时视频时模型仍可能漏看快速动作、误读小字、或声称完成了其实跳过的步骤，体验仍在打磨。</div></div>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/OpenAI/status/2133960987606991335" target="_blank" rel="noopener">成为付费套餐默认语音模型，并向开发者开放 API ↗</a><span class="badge">官方发布</span><span class="badge">@OpenAI</span><span class="item-meta">12-19 · 19 回复 / 24 转帖 / 456 赞</span></div>
+<p class="summary">官方补充帖与文章确认了可用范围：<strong>GPT-Live-1.2 现已成为 ChatGPT、Codex 与 Dots 中 Plus / Pro / Business / Enterprise 用户的默认语音模型</strong>；面向 Free 与 Go 用户的默认模型是 <strong>GPT-Live-1.2 Quip</strong>。<strong>实时视频与屏幕共享</strong>已在 iOS、Android 版 ChatGPT 向 Plus / Pro / Business / Enterprise 开放，不再由本月早些时候退役的 Advanced Voice 提供。开发者可在 OpenAI API 中使用 GPT-Live-1.2（含全双工视频能力），API 同时新增 10 种语音，覆盖土耳其语、普通话、西班牙语、韩语、埃及阿拉伯语与印度英语等。另有回复帖说明：在 iOS/Android 发起语音对话后点右上角视频图标即可使用，Plus 等用户开启视频不加快额度消耗。</p><div class="why"><b>WHY IT MATTERS</b>　「设为默认」意味着这不是一个小范围测试，而是绝大多数付费用户打开就会用到的能力，实际影响面远大于一条新品公告。对普通用户，实时视频直接可用且不额外消耗额度，降低了尝试门槛；对开发者，API 同步开放全双工视频和多语种语音，意味着可以基于它搭建「能看见用户所处环境」的实时应用，而不只局限在 ChatGPT 内部。</div></div>
+</section>
+
+<section id="s2"><div class="sec-head"><span class="sec-num">02</span><h2>官方研究：量化人类对 AI 辅助研究的监督</h2></div>
+<p class="sec-desc">OpenAI 官方账号今晨发布的内部研究，对照 openai.com 官方文章《Staying in the loop: Measuring human oversight of agent-mediated AI research》核实。</p>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/OpenAI/status/2134016302587035725" target="_blank" rel="noopener">人类监督 AI 辅助研究的初步发现 ↗</a><span class="badge">官方发布</span><span class="badge">@OpenAI</span><span class="item-meta">12-19 · 16 回复 / 24 转帖 / 127 赞</span></div>
+<p class="summary">OpenAI 表示，在开发前沿 AI 的同时保持人类对相关工作的理解至关重要——即便在今天，研究人员也并非总能轻松判断 Codex 做出了哪些选择。官方分享了关于<strong>人类监督 AI 辅助研究</strong>的初步发现，基于内部使用情况以及对研究人员和项目经理的访谈。官方文章披露了方法细节：为衡量「智能体驱动的设计决策」的频率，团队对一个提示词分类器应用于 <strong>15 万个内部上下文窗口</strong>（时间跨度 4 月 1 日至 11 月 30 日）；由于智能体使用量上升，<strong>Codex 在 11 月做出的设计决策数量是 4 月的 16 倍</strong>。互动数为抓取时点快照。</p><div class="why"><b>WHY IT MATTERS</b>　当 AI 从「回答问题」走向「替人做研究」，一个现实风险是人越来越难看清它到底做了哪些决定。这篇研究把「人类是否还在环内」从口号变成了可量化的指标，并直接暴露了趋势：智能体替人做的设计决策在几个月内涨到 16 倍。对任何把编码或研究智能体纳入流程的团队，这提示监督机制本身需要跟着扩展——否则人的理解速度会跟不上智能体的决策速度。</div></div>
+</section>
+
+<section id="s3"><div class="sec-head"><span class="sec-num">03</span><h2>Agent 评测与框架：技能未必 helper，评测工具开源</h2></div>
+<p class="sec-desc">以下为近三日社区侧的实证研究开源项目，附原帖链接与说明。</p>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/FeiziSoheil/status/2133615160140992996" target="_blank" rel="noopener">实测：最受欢迎的编程智能体技能，反而让表现更差 ↗</a><span class="badge">实证研究</span><span class="badge">@FeiziSoheil</span><span class="item-meta">12-18 · 21 回复 / 15 转帖 / 108 赞</span></div>
+<p class="summary">Soheil Feizi 分享的一项实测：在 <strong>Claude Code、Codex 和 Antigravity</strong> 上，用已合并 PR 中的 <strong>15 个真实 bug</strong>，测试了 <strong>6 个最受欢迎的编程智能体技能</strong>（合计约 120 万颗 GitHub 星标）。结果显示，在 24 种「技能–智能体」组合中，有 18 种表现更差。原帖正文在此处被截断，完整结论以作者后续发布为准。</p><div class="why"><b>WHY IT MATTERS</b>　Skill 正快速成为给智能体「加能力」的主流方式，但这条实测提示了一个反直觉的风险：装了高星标的技能未必让智能体更能干，在真实 bug 上甚至可能更差。对正在给智能体堆 Skill 的团队，这提示应当用自己真实任务做回归评测，而不是以星标数或技能数量论优劣。</div></div>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/shao__meng/status/2133731840515301795" target="_blank" rel="noopener">RELAI 开源 Agent Eval Loop：从真实任务中发现、评估、改进 ↗</a><span class="badge">开源工具</span><span class="badge">@shao__meng</span><span class="item-meta">12-18 · 21 回复 / 15 转帖 / 108 赞</span></div>
+<p class="summary">@shao__meng 分享：RELAI 开源了 <strong>Agent Eval Loop</strong>，一套用于评估和改进 AI Agent 的工具，支持 Claude Code、Codex 等 Coding Agent，也适用于开发者自己构建的 AI Agent，目标是让 Agent 从真实任务中发现问题、评估表现并持续改进。项目地址见原帖 github.com/relai-ai/agent…。</p><div class="why"><b>WHY IT MATTERS</b>　与上一条「技能未必有效」相呼应：真正决定 Agent 好不好用的是评测闭环，而不是堆功能。Agent Eval Loop 把「发现问题—评估—改进」做成可复用工具，并覆盖主流 Coding Agent，对想把 Agent 优化从凭感觉变成可测量的团队是一条可直接上手的线索。</div></div>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/NousResearch/status/2133997777839604022" target="_blank" rel="noopener">Nous Research 推出 Hermes Mobile 智能体应用 ↗</a><span class="badge">产品发布</span><span class="badge">@NousResearch</span><span class="item-meta">12-19 · 52 回复 / 39 转帖 / 333 赞</span></div>
+<p class="summary">Nous Research 发布 <strong>Hermes Mobile</strong> 应用，称它能应对交给它的任何任务，从最简单的任务到运营整个公司，全部通过一个简洁流畅、直观易用且高度可定制的界面完成，官方称其为「你需要的最后一个智能体」。入口为 hermesagent.com/mobile。</p><div class="why"><b>WHY IT MATTERS</b>　多数智能体产品仍以桌面端或命令行为主，Hermes Mobile 把智能体搬进手机界面，指向「随时随地下任务」的使用方式。其「运营整个公司」的定位属于营销表述，实际能力需实测；对关注移动端智能体形态的读者，这是一条值得跟踪的新产品线索。</div></div>
+</section>
+
+<section id="s4"><div class="sec-head"><span class="sec-num">04</span><h2>社区工具、教程与简表</h2></div>
+<p class="sec-desc">以下为社区分享的工具、教程与观点，属经验内容而非厂商公告，按 SOP 只作简表记录，各附说明。</p>
+<div class="table-wrap"><table>
+<thead><tr><th>内容</th><th>作者 / 时间</th><th>说明</th></tr></thead>
+<tbody>
+<tr><td><a href="https://x.com/shjinjn14110/status/2133866896998994408" target="_blank" rel="noopener">用上 Orca 后效率翻三四倍：六步搭多 agent 团队 ↗</a></td><td>@shjinjn14110 · 12-18</td><td>作者总结踩过的坑、L0–L3 四层分级、自研界面化审核插件与个人 LLM Wiki，整理成 6 步实战路线；强调效率不是靠狂开窗口换来，第二周常陷入救火、Token 烧穿、Bot 左右互搏。多智能体编排的一手经验，按需参考。</td></tr>
+<tr><td><a href="https://x.com/AdrianPunk115/status/2133830877079568628" target="_blank" rel="noopener">未来人人都要学会多线程管理智能体 ↗</a></td><td>@AdrianPunk115 · 12-18</td><td>作者举例称 Anthropic 员工平均每人管理 55 个 agent，认为「管理智能体」会成为普遍能力。属个人观点与转述，数字未独立核实，作为趋势讨论线索。</td></tr>
+<tr><td><a href="https://x.com/boss_leo_liu/status/2133979559230087627" target="_blank" rel="noopener">Elad Gil《AI 10X acceleration in 2027》中文译介 ↗</a></td><td>@boss_leo_liu 等多人 · 12-18</td><td>硅谷投资人 Elad Gil 12-17 的英文长文，被多位账号转述、马斯克点赞，核心判断是 2027 年 AI 迎来十倍加速。属观点文章，广泛传播但结论待时间检验。</td></tr>
+<tr><td><a href="https://x.com/claudeai/status/2133949120301912506" target="_blank" rel="noopener">Claude Code 用于艺术作品 3D 模拟 ↗</a></td><td>@claudeai · 12-18</td><td>官方账号展示艺术家 Boris Acket 用 Claude Code 构建 3D 模拟，预览织物悬挂前的运动方式；约 3515 赞。属应用案例展示。</td></tr>
+<tr><td><a href="https://x.com/itsjdraven/status/2133871309792977138" target="_blank" rel="noopener">Google Antigravity 个人版免费 ↗</a></td><td>@itsjdraven · 12-18</td><td>称个人版每月 $0、无需订阅，可用 Gemini 4 Hydrogen、每周刷新智能体额度及 IDE 扩展。优惠信息，条款以 antigravity.google/pricing 官方为准。</td></tr>
+<tr><td><a href="https://x.com/laobaishare/status/2133778062462664856" target="_blank" rel="noopener">本周 GitHub 热门 AI 仓库 10 选 ↗</a></td><td>@laobaishare · 12-18</td><td>清单式推荐，首推 orca；另有「AI × 交易 16 个 GitHub」等同质帖子。属仓库线索，未逐一核实。</td></tr>
+<tr><td>HappyWan 数字人 / 多镜头视频生成效果展示</td><td>@dashiAIxz、@alibaba_cloud 等 · 近两日</td><td>多条帖展示 HappyWan 直出数字人与多镜头视频剪辑效果，称可单次生成 45 秒片段、支持多参考素材。官方账号亦有介绍，实际效果以官方与实测为准。</td></tr>
+<tr><td>GPT-6.3 Astra 图像/视频提示词与生成效果帖</td><td>@WY_mask、@liyue_ai、@xiaxiaoyubing 等多条 · 12-17~18</td><td>大量提示词与生成效果展示、免费网关与薅羊毛教程，同质化内容，按需取用，不逐条核实。</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="s5"><div class="sec-head"><span class="sec-num">05</span><h2>书签与通知</h2></div>
+<div class="callout info"><span class="t">书签清单：近三日无新增</span>书签页（新版已并入 /i/history，/i/bookmarks 会 302 跳转）逐条用推文 ID（Snowflake）换算收藏时间核对，当前全量 <strong>8 条</strong>，最新一条为 @Lonely__MH「一个人的自媒体矩阵全线打通」（12-09 20:02），距今约 10 天，已超出近三日（12-16 起）窗口。其余书签依次为 12-04、11-26 及 10 月的多条，均为旧内容。故本期<strong>近三日无新增书签</strong>，不列旧书签充数。</div>
+<div class="callout info"><span class="t">通知：无近三日新增 AI 要闻</span>通知页当前可见 3 条：一条是 2 小时前 @CuiMao 的个人收益感慨，一条是「清茶里」12-02 的关注提醒，一条是 @数字生命卡兹克 12-01 的旧帖推送（谈 Agent 调度层的 @ 交互方式）。无实质 AI 产品新闻。</div>
+</section>
+
+<section id="s6"><div class="sec-head"><span class="sec-num">06</span><h2>方法说明</h2></div>
+<h3>数据来源与口径</h3>
+<p>来源为账号 AI老张 @linus8890 的 X 时间线，抓取顺序按 SOP：书签 → 为你推荐 → 正在关注 → 通知。抓取时点为 2026-12-19 04:00–04:08 CST；「正在关注」与「为你推荐」各滚动多屏后去重（约 40 条与约 30 条，含转帖合并）。时间戳由 tweet ID 经 Snowflake 换算为北京时间，即 <code>ts_ms = (id &gt;&gt; 22) + 1288834974657</code> 再按 Asia/Shanghai 格式化。热度为抓取瞬间快照，帖子互动数如实标注，不做估算。</p>
+<h3>核实与限制</h3>
+<p>两条重点均做了外部核实：GPT-Live-1.2 对照 openai.com 官方文章《Introducing GPT-Live-1.2 with full-duplex video》确认，其全双工视频、默认模型范围、API 开放与新增语音等表述与推文一致；人类监督研究对照官方文章《Staying in the loop: Measuring human oversight of agent-mediated AI research》确认，15 万个上下文窗口、11 月设计决策为 4 月 16 倍等数据来自该文。第 03 节两条为社区实证与开源项目，原帖正文部分被截断，完整结论以原作者发布为准。X 信息流为算法排序且持续刷新，本报告只覆盖抓取时点可见内容，可能遗漏此前发布但未出现在当次信息流中的帖子。第 04 节均为社区经验分享或福利信息，按需参考；所有内容均为外部信息，实际可用范围请以各厂商官方说明为准。</p>
+</section>
+
+<footer>
+<span>X 每日扫描 · 2026-12-19 · AI老张 @linus8890</span>
+<span class="mono">accent: #2563eb · base: 4px · breakpoint: 720px</span>
+</footer>
+</div></body></html>
