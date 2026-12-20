@@ -1,0 +1,96 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>X 每日扫描 · 2026-12-21</title><meta name="description" content="AI老张 @linus8890 的 X 每日扫描：近三日 AI 关键信息。今天是连续第二个轻新闻日，无大厂官方硬新闻，唯一 AI 主线是 Hermes Mobile 使用指南（延续 Nous Research 的 Hermes 生态）；附近三日书签核查。"><meta property="og:title" content="X 每日扫描 · 2026-12-21"><meta property="og:description" content="连续第二个轻新闻日，Hermes Mobile 使用指南为主；近三日无新增书签。"><meta property="og:type" content="article"><style>
+:root{--bg:#ffffff;--bg-subtle:#fafafa;--bg-muted:#f4f4f5;--text-1:#18181b;--text-2:#52525b;--text-3:#a1a1aa;--border:#e7e7ea;--border-2:#d4d4d8;--accent:#2563eb;--accent-hover:#1d4ed8;--accent-soft:#eff6ff;--accent-border:#bfdbfe;--dark:#0c0c0f;--success:#059669;--success-soft:#ecfdf5;--warning:#d97706;--warning-soft:#fffbeb;--danger:#dc2626;--danger-soft:#fef2f2;--up:#dc2626;--down:#059669;--font-sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;--font-mono:"SF Mono","JetBrains Mono","Fira Code",ui-monospace,Menlo,Consolas,monospace;--r-sm:6px;--r:8px;--r-lg:10px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:var(--font-sans);font-size:15px;line-height:1.7;color:var(--text-1);background:var(--bg-subtle);-webkit-font-smoothing:antialiased}
+.wrap{max-width:980px;margin:0 auto;padding:0 24px 96px}
+a{color:var(--accent);text-decoration:none}a:hover{color:var(--accent-hover);text-decoration:underline}
+code,.mono{font-family:var(--font-mono);font-size:.88em}
+.hero{padding:64px 0 32px;border-bottom:1px solid var(--border)}
+.kicker{display:inline-block;font-family:var(--font-mono);font-size:12px;letter-spacing:.08em;color:var(--accent);background:var(--accent-soft);border:1px solid var(--accent-border);padding:4px 10px;border-radius:999px;margin-bottom:20px}
+h1{font-size:32px;line-height:1.3;font-weight:700;letter-spacing:-.02em;margin-bottom:12px}
+.sub{font-size:16px;color:var(--text-2);max-width:720px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.meta-chip{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;color:var(--text-2);background:var(--bg);border:1px solid var(--border);border-radius:999px;padding:5px 12px}
+.meta-chip b{font-family:var(--font-mono);font-weight:500;color:var(--text-1)}
+.toc{display:flex;flex-wrap:wrap;gap:6px 18px;padding:18px 0;margin-bottom:8px;border-bottom:1px solid var(--border);position:sticky;top:0;z-index:10;background:rgba(250,250,250,.94);backdrop-filter:blur(10px)}
+.toc a{font-size:12.5px;color:var(--text-2);font-family:var(--font-mono)}.toc a:hover{color:var(--accent);text-decoration:none}.toc a .num{color:var(--accent);margin-right:5px}
+section{padding-top:52px}.sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:8px}
+.sec-num{font-family:var(--font-mono);font-size:13px;color:var(--accent);font-weight:600}
+h2{font-size:21px;font-weight:650;letter-spacing:-.01em;line-height:1.4}
+.sec-desc{color:var(--text-2);font-size:14px;margin-bottom:22px;max-width:760px}
+h3{font-size:15px;font-weight:600;margin:26px 0 10px}h3::before{content:"";width:3px;height:14px;background:var(--accent);border-radius:2px;display:inline-block;vertical-align:-2px;margin-right:8px}
+p{margin:10px 0;color:var(--text-2);font-size:14px}strong{color:var(--text-1);font-weight:600}
+.card{background:var(--bg);border:1px solid var(--border);border-radius:var(--r-lg);padding:20px 22px;margin:14px 0}
+.card-title{font-weight:600;font-size:14px;margin-bottom:6px;color:var(--text-1)}
+.grid{display:grid;gap:12px}.g3{grid-template-columns:repeat(3,1fr)}
+.callout{border:1px solid var(--border);border-left-width:3px;border-radius:var(--r);padding:12px 16px;margin:14px 0;font-size:13.5px;line-height:1.65;color:var(--text-2);background:var(--bg)}
+.callout .t{font-weight:600;color:var(--text-1);display:block;margin-bottom:2px}
+.callout.info{border-left-color:var(--accent);background:var(--accent-soft);border-color:var(--accent-border)}
+.callout.warn{border-left-color:var(--warning);background:var(--warning-soft);border-color:#fde68a}
+.item{background:var(--bg);border:1px solid var(--border);border-radius:var(--r-lg);padding:18px 20px;margin:14px 0}
+.item-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;margin-bottom:8px}
+.item-h a.title{font-size:15px;font-weight:650;color:var(--text-1)}
+.item-h a.title:hover{color:var(--accent)}
+.item-meta{font-family:var(--font-mono);font-size:11.5px;color:var(--text-3)}
+.badge{font-family:var(--font-mono);font-size:10.5px;color:var(--accent);background:var(--accent-soft);border:1px solid var(--accent-border);border-radius:4px;padding:1px 6px}
+.badge.hot{color:var(--danger);background:var(--danger-soft);border-color:#fecaca}
+.summary{font-size:14px;color:var(--text-2);margin:8px 0 10px}
+.why{font-size:13px;color:var(--text-1);background:var(--accent-soft);border-left:3px solid var(--accent);border-radius:var(--r-sm);padding:9px 13px}
+.why b{color:var(--accent);font-family:var(--font-mono);font-size:11.5px;letter-spacing:.03em}
+.table-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:var(--r);background:var(--bg);margin:14px 0}
+table{border-collapse:collapse;width:100%;min-width:540px;font-size:13.5px}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--border);vertical-align:top}
+th{font-weight:600;color:var(--text-1);background:var(--bg-subtle);white-space:nowrap;font-size:12.5px}
+td{color:var(--text-2)}tbody tr:last-child td{border-bottom:none}tbody tr:hover{background:var(--bg-subtle)}
+footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--border);font-size:12.5px;color:var(--text-3);display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+@media(max-width:720px){.wrap{padding:0 16px 64px}.hero{padding:40px 0 24px}h1{font-size:26px}.sub{font-size:15px}.g3{grid-template-columns:1fr}.toc{gap:5px 14px}.toc a{font-size:11.5px}body{font-size:14px}p,.summary,.card-title{font-size:14px}.item{padding:16px}}
+</style></head><body><div class="wrap">
+<header class="hero"><span class="kicker">X DAILY DIGEST · 2026-12-21</span>
+<h1>X 每日扫描：近三日 AI 关键信息</h1>
+<p class="sub">账号 AI老张 @linus8890 · 覆盖 12-18 至 12-21 · 抓取时点 2026-12-21 04:00–04:03 CST。今天是<strong>连续第二个轻新闻日</strong>，且比昨天更清淡：关注流去重 9 条里只有 1 条 AI 内容，推荐流去重 6 条里 4 条是引流广告，没有出现大厂官方新品或研究公告。唯一 AI 主线是 <strong>Hermes Mobile 使用指南</strong>，延续昨日 Nous Research 的 Hermes 生态。附近三日书签核查。</p>
+<div class="meta"><span class="meta-chip">关注流去重 <b>9</b></span><span class="meta-chip">推荐流去重 <b>6</b></span><span class="meta-chip">近三日新增书签 <b>0</b></span><span class="meta-chip">重点 <b>2</b></span></div></header>
+<nav class="toc" aria-label="目录"><a href="#s0"><span class="num">00</span>核心结论</a><a href="#s1"><span class="num">01</span>Hermes Mobile 指南</a><a href="#s2"><span class="num">02</span>观点与简表</a><a href="#s3"><span class="num">03</span>书签与通知</a><a href="#s4"><span class="num">04</span>方法说明</a></nav>
+<section id="s0"><div class="sec-head"><span class="sec-num">00</span><h2>核心结论</h2></div><div class="grid g3">
+<div class="card"><div class="card-title">今日画像</div><p>关注流去重 <strong>9 条</strong>、推荐流去重 <strong>6 条</strong>。关注流绝大部分是社会议题、养生和个人动态，AI 相关只有 1 条；推荐流 6 条里有 4 条是「免费领 GPT / Gemini / Claude」类引流广告，已按 SOP 剔除。今天没有出现 OpenAI、Anthropic、Google 等厂商的官方新品或研究公告。</p></div>
+<div class="card"><div class="card-title">今日主线</div><p>唯一 AI 主线是 <strong>Hermes Mobile 使用指南</strong>（@Yan_xbt，12-21 03:24），由 Nous Research 核心成员 Teknium 转帖。指南把手机定位为智能体的「遥控器」：智能体仍运行在云端或电脑上，手机负责连接与操控。已核对 hermesagent.com 官方页面，Hermes Mobile 已在 iOS、Android 上线，功能表述与指南一致。这是昨日 Hermes 生态集中曝光的延续，产品本身没有新发布。</p></div>
+<div class="card"><div class="card-title">可行动项</div><p>① 关注移动端智能体的可看第 01 节 Hermes Mobile 的五件事与产品定位，并对照官方页面自行核实；② 想跟上多智能体趋势的可看第 02 节 Miles Ma 的判断；③ 推荐流里的「免费领会员」链接均为引流广告，建议不点；④ 近三日无新增书签，无需翻旧。</p></div>
+</div></section>
+
+<section id="s1"><div class="sec-head"><span class="sec-num">01</span><h2>Hermes Mobile 使用指南：手机作为智能体的遥控器</h2></div>
+<p class="sec-desc">今天唯一的 AI 主线，来自 Nous Research 核心成员 Teknium 转帖的一篇使用指南。产品信息已对照 hermesagent.com 官方页面核实。</p>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/Yan_xbt/status/2134731787741929840" target="_blank" rel="noopener">Hermes Mobile 让你的手机成为智能体的遥控器 ↗</a><span class="badge">生态延续</span><span class="badge">@Yan_xbt · Teknium 转帖</span><span class="item-meta">12-21 03:24 · 885 浏览 / 2 回复 / 8 赞</span></div>
+<p class="summary">指南的核心观点是：手机本身并不运行智能体，Hermes 继续在 Hermes Cloud、个人电脑或笔记本上运行，移动应用负责把这些设备集中到一个入口连接。用手机可以做五件事：延续桌面端进行的同一段对话；在对话中途切换模型（Nous Portal、OpenAI、Anthropic、Google 等）；用自然语言设置例行任务；通过实时语音对话或通过分享面板发送内容；在耗时任务完成或需要批准时收到推送通知。帖文还附了一篇 12-17 的完整指南，覆盖安装、四种连接方式（Cloud、Tailscale、Cloudflare Tunnel、SSH）、各界面讲解及推送、语音场景。互动数为抓取时点快照。</p><div class="why"><b>WHY IT MATTERS</b>　这篇指南把「移动端智能体」的产品形态讲清楚：手机不是算力中心，而是远程操控与通知的入口，智能体仍在云端或本地机器上执行。这解释了为什么它支持对话延续、跨模型切换、任务审批推送这些能力——本质是把运行中的智能体装进一个随时可达的遥控器。对关注智能体使用形态的读者，这是一条把概念落到具体操作的一手材料；hermesagent.com 官方页面对功能的表述与指南一致，可自行下载核验。</div></div>
+</section>
+
+<section id="s2"><div class="sec-head"><span class="sec-num">02</span><h2>观点与引流内容简表</h2></div>
+<p class="sec-desc">以下为近三日社区观点与推广内容。观点属个人判断，推广链接按 SOP 剔除，不做背书。</p>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/miles_mazy/status/2134564460215914872" target="_blank" rel="noopener">Miles Ma：Multi-Agent 一定是 2027 年 AI 的主流范式 ↗</a><span class="badge">观点</span><span class="badge">@miles_mazy</span><span class="item-meta">12-20 16:20 · 37 回复 / 70 转帖 / 411 赞</span></div>
+<p class="summary">Miles Ma 发文判断「Multi-Agent 一定是 2027 年 AI 的主流范式」，建议趁早学习。帖文未给出论据或数据来源，是一条方向性判断。该账号昨日还分享过企业 RAG 架构图，属于持续输出 AI 工程内容的账号。</p><div class="why"><b>WHY IT MATTERS</b>　多智能体是否是 2027 年主流目前没有定论，这条属于个人观点而非事实。它与近三日社区里持续出现的 Agent 编排、多智能体实战内容方向一致，可作为趋势讨论的线索；是否成立需结合实际落地效果与时间验证。</div></div>
+<div class="table-wrap"><table>
+<thead><tr><th>内容</th><th>作者 / 时间</th><th>处理</th></tr></thead>
+<tbody>
+<tr><td>免费使用 GPT-Astra 6.3（free-gpt-astra.pages.dev）</td><td>@GMIDave · 12-21 02:31</td><td>引流推广帖，已剔除。无厂商来源，链接安全性未知。</td></tr>
+<tr><td>Claude Ultra 和 GPT-6.3 Astra 免费 6 个月（nolimitai.app/ultra）</td><td>@0xCarnagee · 12-20 21:18</td><td>引流推广帖，已剔除。属第三方站点，非官方渠道。</td></tr>
+<tr><td>Gemini 免费一年（vynqorxe.com/freegemini）</td><td>@Vynqorxe · 12-20 17:10</td><td>引流推广帖，已剔除。自称「谷歌官方」但无官方来源佐证。</td></tr>
+<tr><td>用 AI 赚钱的 10 种方法（附全套提示词）</td><td>@Timojoy713 · 12-20 16:10</td><td>引流软文，已剔除。带「14 天见第一笔钱」式话术。</td></tr>
+<tr><td>ergonbrief.com 每周 AI 简报订阅</td><td>@aicreativmedia · 12-18 17:03</td><td>标注「广告」，已剔除。</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="s3"><div class="sec-head"><span class="sec-num">03</span><h2>书签与通知</h2></div>
+<div class="callout info"><span class="t">书签清单：近三日无新增</span>书签页（新版已并入 /i/history，/i/bookmarks 会 302 跳转）逐条用推文 ID（Snowflake）换算收藏时间核对，当前全量 <strong>8 条</strong>，最新一条为 @Lonely__MH「一个人的自媒体矩阵全线打通」（12-09 20:02），距今约 11 天，已超出近三日（12-18 起）窗口。其余书签为 12-04、11-26 及 10 月的多条，均为旧内容。故本期<strong>近三日无新增书签</strong>，不列旧书签充数。</div>
+<div class="callout info"><span class="t">通知：无近三日新增 AI 要闻</span>通知页当前可见 2 条：一条是「清茶里」12-02 的关注提醒，一条是 @数字生命卡兹克 12-01 的旧帖推送（谈 Agent 调度层的 @ 交互方式）。无实质 AI 产品新闻。</div>
+</section>
+
+<section id="s4"><div class="sec-head"><span class="sec-num">04</span><h2>方法说明</h2></div>
+<h3>数据来源与口径</h3>
+<p>来源为账号 AI老张 @linus8890 的 X 时间线，抓取顺序按 SOP：书签 → 为你推荐 → 正在关注 → 通知。抓取时点为 2026-12-21 04:00–04:03 CST；「为你推荐」与「正在关注」各滚动至页面底部后去重，分别得到 6 条与 9 条（含转帖合并）。时间戳由 tweet ID 经 Snowflake 换算为北京时间，即 <code>ts_ms = (id &gt;&gt; 22) + 1288834974657</code> 再按 Asia/Shanghai 格式化。热度为抓取瞬间快照，帖子互动数如实标注，不做估算。</p>
+<h3>核实与限制</h3>
+<p>今日重点做了外部核实：Hermes Mobile 的产品信息对照 hermesagent.com/mobile 官方页面确认，Hermes Mobile 已在 iOS、Android 上线，多模型供应商切换、例行任务、跨设备管理等表述与指南一致。第 02 节的多智能体判断属个人观点，帖文未给出论据。推荐流中的「免费领会员」链接为第三方引流内容，已剔除，不建议点击。X 信息流为算法排序且持续刷新，本报告只覆盖抓取时点可见内容，可能遗漏此前发布但未出现在当次信息流中的帖子；今天没有出现大厂官方硬新闻，是当次信息流可见内容的实际结果。所有内容均为外部信息，实际可用范围请以各厂商官方说明为准。</p>
+</section>
+
+<footer>
+<span>X 每日扫描 · 2026-12-21 · AI老张 @linus8890</span>
+<span class="mono">accent: #2563eb · base: 4px · breakpoint: 720px</span>
+</footer>
+</div></body></html>
