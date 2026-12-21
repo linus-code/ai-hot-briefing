@@ -1,0 +1,105 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>X 每日扫描 · 2026-12-22</title><meta name="description" content="AI老张 @linus8890 的 X 每日扫描：近三日 AI 关键信息。今日硬新闻：Anthropic 官方发布 Claude Opus 5.6 与 Sonnet 5.6，编程/分析/设计能力大幅提升，Sonnet 5.6 成为免费版默认模型，付费套餐额度翻倍至 1 月 3 日。附发布前泄露信号、引流内容剔除与近三日书签核查。"><meta property="og:title" content="X 每日扫描 · 2026-12-22"><meta property="og:description" content="Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6；Sonnet 5.6 成免费版默认；付费额度翻倍至 1 月 3 日。"><meta property="og:type" content="article"><style>
+:root{--bg:#ffffff;--bg-subtle:#fafafa;--bg-muted:#f4f4f5;--text-1:#18181b;--text-2:#52525b;--text-3:#a1a1aa;--border:#e7e7ea;--border-2:#d4d4d8;--accent:#2563eb;--accent-hover:#1d4ed8;--accent-soft:#eff6ff;--accent-border:#bfdbfe;--dark:#0c0c0f;--success:#059669;--success-soft:#ecfdf5;--warning:#d97706;--warning-soft:#fffbeb;--danger:#dc2626;--danger-soft:#fef2f2;--up:#dc2626;--down:#059669;--font-sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;--font-mono:"SF Mono","JetBrains Mono","Fira Code",ui-monospace,Menlo,Consolas,monospace;--r-sm:6px;--r:8px;--r-lg:10px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:var(--font-sans);font-size:15px;line-height:1.7;color:var(--text-1);background:var(--bg-subtle);-webkit-font-smoothing:antialiased}
+.wrap{max-width:980px;margin:0 auto;padding:0 24px 96px}
+a{color:var(--accent);text-decoration:none}a:hover{color:var(--accent-hover);text-decoration:underline}
+code,.mono{font-family:var(--font-mono);font-size:.88em}
+.hero{padding:64px 0 32px;border-bottom:1px solid var(--border)}
+.kicker{display:inline-block;font-family:var(--font-mono);font-size:12px;letter-spacing:.08em;color:var(--accent);background:var(--accent-soft);border:1px solid var(--accent-border);padding:4px 10px;border-radius:999px;margin-bottom:20px}
+h1{font-size:32px;line-height:1.3;font-weight:700;letter-spacing:-.02em;margin-bottom:12px}
+.sub{font-size:16px;color:var(--text-2);max-width:720px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.meta-chip{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;color:var(--text-2);background:var(--bg);border:1px solid var(--border);border-radius:999px;padding:5px 12px}
+.meta-chip b{font-family:var(--font-mono);font-weight:500;color:var(--text-1)}
+.toc{display:flex;flex-wrap:wrap;gap:6px 18px;padding:18px 0;margin-bottom:8px;border-bottom:1px solid var(--border);position:sticky;top:0;z-index:10;background:rgba(250,250,250,.94);backdrop-filter:blur(10px)}
+.toc a{font-size:12.5px;color:var(--text-2);font-family:var(--font-mono)}.toc a:hover{color:var(--accent);text-decoration:none}.toc a .num{color:var(--accent);margin-right:5px}
+section{padding-top:52px}.sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:8px}
+.sec-num{font-family:var(--font-mono);font-size:13px;color:var(--accent);font-weight:600}
+h2{font-size:21px;font-weight:650;letter-spacing:-.01em;line-height:1.4}
+.sec-desc{color:var(--text-2);font-size:14px;margin-bottom:22px;max-width:760px}
+h3{font-size:15px;font-weight:600;margin:26px 0 10px}h3::before{content:"";width:3px;height:14px;background:var(--accent);border-radius:2px;display:inline-block;vertical-align:-2px;margin-right:8px}
+p{margin:10px 0;color:var(--text-2);font-size:14px}strong{color:var(--text-1);font-weight:600}
+.card{background:var(--bg);border:1px solid var(--border);border-radius:var(--r-lg);padding:20px 22px;margin:14px 0}
+.card-title{font-weight:600;font-size:14px;margin-bottom:6px;color:var(--text-1)}
+.grid{display:grid;gap:12px}.g3{grid-template-columns:repeat(3,1fr)}
+.callout{border:1px solid var(--border);border-left-width:3px;border-radius:var(--r);padding:12px 16px;margin:14px 0;font-size:13.5px;line-height:1.65;color:var(--text-2);background:var(--bg)}
+.callout .t{font-weight:600;color:var(--text-1);display:block;margin-bottom:2px}
+.callout.info{border-left-color:var(--accent);background:var(--accent-soft);border-color:var(--accent-border)}
+.callout.warn{border-left-color:var(--warning);background:var(--warning-soft);border-color:#fde68a}
+.item{background:var(--bg);border:1px solid var(--border);border-radius:var(--r-lg);padding:18px 20px;margin:14px 0}
+.item-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;margin-bottom:8px}
+.item-h a.title{font-size:15px;font-weight:650;color:var(--text-1)}
+.item-h a.title:hover{color:var(--accent)}
+.item-meta{font-family:var(--font-mono);font-size:11.5px;color:var(--text-3)}
+.badge{font-family:var(--font-mono);font-size:10.5px;color:var(--accent);background:var(--accent-soft);border:1px solid var(--accent-border);border-radius:4px;padding:1px 6px}
+.badge.hot{color:var(--danger);background:var(--danger-soft);border-color:#fecaca}
+.summary{font-size:14px;color:var(--text-2);margin:8px 0 10px}
+.why{font-size:13px;color:var(--text-1);background:var(--accent-soft);border-left:3px solid var(--accent);border-radius:var(--r-sm);padding:9px 13px}
+.why b{color:var(--accent);font-family:var(--font-mono);font-size:11.5px;letter-spacing:.03em}
+.table-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:var(--r);background:var(--bg);margin:14px 0}
+table{border-collapse:collapse;width:100%;min-width:540px;font-size:13.5px}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--border);vertical-align:top}
+th{font-weight:600;color:var(--text-1);background:var(--bg-subtle);white-space:nowrap;font-size:12.5px}
+td{color:var(--text-2)}tbody tr:last-child td{border-bottom:none}tbody tr:hover{background:var(--bg-subtle)}
+footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--border);font-size:12.5px;color:var(--text-3);display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+@media(max-width:720px){.wrap{padding:0 16px 64px}.hero{padding:40px 0 24px}h1{font-size:26px}.sub{font-size:15px}.g3{grid-template-columns:1fr}.toc{gap:5px 14px}.toc a{font-size:11.5px}body{font-size:14px}p,.summary,.card-title{font-size:14px}.item{padding:16px}}
+</style></head><body><div class="wrap">
+<header class="hero"><span class="kicker">X DAILY DIGEST · 2026-12-22</span>
+<h1>X 每日扫描：近三日 AI 关键信息</h1>
+<p class="sub">账号 AI老张 @linus8890 · 覆盖 12-19 至 12-22 · 抓取时点 2026-12-22 04:00–04:05 CST。今天结束连续两个轻新闻日，出现<strong>本周期第一条大厂官方硬新闻</strong>：Anthropic 发布 <strong>Claude Opus 5.6 与 Sonnet 5.6</strong>，编程、分析、设计能力大幅提升，Sonnet 5.6 成为免费版默认模型，付费套餐额度在假期翻倍。发布前已有版本号泄露信号。附近三日书签核查。</p>
+<div class="meta"><span class="meta-chip">关注流去重 <b>10</b></span><span class="meta-chip">推荐流去重 <b>5</b></span><span class="meta-chip">近三日新增书签 <b>0</b></span><span class="meta-chip">重点 <b>2</b></span></div></header>
+<nav class="toc" aria-label="目录"><a href="#s0"><span class="num">00</span>核心结论</a><a href="#s1"><span class="num">01</span>Claude 5.6 发布</a><a href="#s2"><span class="num">02</span>泄露信号与创作</a><a href="#s3"><span class="num">03</span>广告剔除与书签</a><a href="#s4"><span class="num">04</span>方法说明</a></nav>
+<section id="s0"><div class="sec-head"><span class="sec-num">00</span><h2>核心结论</h2></div><div class="grid g3">
+<div class="card"><div class="card-title">今日画像</div><p>关注流去重 <strong>10 条</strong>，其中 6 条围绕 Claude 5.6 发布（官方 3 条 + 社区转述 3 条）；推荐流去重 <strong>5 条</strong>全是引流软文和广告，已按 SOP 剔除。今天信息质量明显高于前两日，主线是 Anthropic 的一次正式模型发布。</p></div>
+<div class="card"><div class="card-title">今日主线</div><p>Anthropic 于 12-22 03:36（北京时间）通过官方账号 @claudeai 发布 <strong>Claude Opus 5.6 与 Sonnet 5.6</strong>，主帖抓取时点 66.1 万浏览、1.7 万赞。两款模型定价与前代持平；Sonnet 5.6 成为 claude.ai 免费版新默认模型；符合条件的付费套餐额度翻倍至 1 月 3 日。已对照 Anthropic 官方新闻页与发布详情页核实。</p></div>
+<div class="card"><div class="card-title">可行动项</div><p>① 想了解新模型能力、价格和额度福利的看第 01 节，已列出官方细节；② 关注发布节奏的可看第 02 节的版本号泄露信号；③ 推荐流里的「免费领会员」和「AI 赚钱提示词」均为引流内容，建议不点；④ 近三日无新增书签，无需翻旧。</p></div>
+</div></section>
+
+<section id="s1"><div class="sec-head"><span class="sec-num">01</span><h2>Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6</h2></div>
+<p class="sec-desc">今日硬新闻。以下事实已从 Anthropic 官方新闻页（anthropic.com/news，发布日期 12-21）与官方发布详情页（/claude-opus-5-6-and-sonnet-5-6）核实，官方账号 @claudeai 于北京时间 12-22 03:36 在 X 同步发布。</p>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/claudeai/status/2135097185549070631" target="_blank" rel="noopener">Claude 官方：隆重推出 Opus 5.6 和 Sonnet 5.6 ↗</a><span class="badge hot">官方发布</span><span class="badge">@claudeai</span><span class="item-meta">12-22 03:36 · 66.1万浏览 / 1080回复 / 3953转帖 / 1.7万赞</span></div>
+<p class="summary">Anthropic 官方发布两款新模型。<strong>Opus 5.6</strong> 面向复杂编程、知识工作与交互作品，官方称其比 Opus 5.5 更审慎，会深入阅读资料并核查自己的成果，在视觉与空间感知方面进步尤为明显——构建模拟与可视化、协助前端网页工作、阅读密集图表与文档、制作 3D 模型、自行生成图像和视频等方面都明显强于前代。<strong>Sonnet 5.6</strong> 面向日常报告、审阅和缺陷修复，智能水平较 Sonnet 5.5 大幅提升，大批量工作更可靠，早期测试者反馈其对话回答更清晰易读。两款模型正逐步上线到日常主动式智能体 Claude Duet，其空间能力也支撑新型 artifact「Claude 3D Builds」。官方博客还提到一个使用细节：在代码修复与回归测试混合任务上，medium 推理档完成量与 high 接近，但每次运行少用约 45% 的输出 token。互动数为抓取时点快照。</p><div class="why"><b>WHY IT MATTERS</b>　这是本周期第一条大厂正式模型发布，结束了前两日没有硬新闻的状态。两款模型的能力焦点各有分工：Opus 5.6 押注复杂编程与视觉空间任务，Sonnet 5.6 押注高频日常办公与规模化调用。对使用者而言，最实际的变化是 Sonnet 5.6 成为免费版默认模型，免费账户也能用到接近前沿的智能水平；medium 档省约 45% 输出 token 的公开经验，对控制 API 成本有直接参考。所有能力描述来自 Anthropic 官方，实际效果以官方说明与自身测试为准。</div></div>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/claudeai/status/2135097200468177302" target="_blank" rel="noopener">Claude 官方：定价不变，Sonnet 5.6 成免费版默认 ↗</a><span class="badge">官方发布</span><span class="badge">@claudeai</span><span class="item-meta">12-22 03:36 · 18回复 / 45转帖 / 868赞</span></div>
+<p class="summary">官方在发布帖的回复中明确：Opus 5.6 与 Sonnet 5.6 现已上线，每 token 价格与 Opus 5.5、Sonnet 5.5 相同。据财联社报道的具体价格，Sonnet 5.6 为每百万输入 token 2 美元、输出 10 美元；Opus 5.6 为每百万输入 4 美元、输出 20 美元。同时宣布 Sonnet 5.6 成为免费套餐的新默认模型，为所有 Claude 账户带来接近前沿水平的智能。</p><div class="why"><b>WHY IT MATTERS</b>　「能力与价格脱钩」是这次发布对用户最有利的一点：能力提升的同时单位成本不变，意味着现有工作流的调用成本不会因升级而上升。免费版默认切换到 Sonnet 5.6，则直接抬高了零成本用户能用的模型基线。价格数字来自公开的财联社报道，与官方「价格与前代持平」的表述一致。</div></div>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/claudeai/status/2135101202266481127" target="_blank" rel="noopener">Claude 官方：假期付费套餐额度最高翻倍 ↗</a><span class="badge">官方福利</span><span class="badge">@claudeai</span><span class="item-meta">12-22 03:52 · 7回复 / 15转帖 / 359赞</span></div>
+<p class="summary">官方宣布为迎接假期，将符合条件的付费套餐使用额度最高提升至原来的 2 倍，时间从 12 月 21 日持续到 1 月 3 日太平洋时间下午 4 点。适用套餐包括 Pro、Max、Ultra、Team 和按席位计费的 Enterprise 计划；账户（或 Team、Enterprise 的组织）须在太平洋时间 12 月 21 日上午 10 点前创建才能自动获得。官方发布详情页也写明了同一条款。</p><div class="why"><b>WHY IT MATTERS</b>　额度翻倍直接影响付费用户在假期两周内的可用量，是这次发布里唯一有明确截止时间的好处：1 月 3 日下午 4 点（太平洋时间）结束后恢复原有额度。有重度使用需求的用户可据此安排这段时间的任务；资格条件（套餐类型、账户创建时间）已由官方列明。</div></div>
+</section>
+
+<section id="s2"><div class="sec-head"><span class="sec-num">02</span><h2>发布前泄露信号与社区创作</h2></div>
+<p class="sec-desc">以下为发布前后的社区信号与创作内容，非官方新闻。</p>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/CuiMao/status/2135079790076113001" target="_blank" rel="noopener">CuiMao：Claude Code 2.1.354 已出现 5.6 模型字样 ↗</a><span class="badge">泄露信号</span><span class="badge">@CuiMao</span><span class="item-meta">12-22 02:27 · 2回复 / 11赞</span></div>
+<p class="summary">在官方发布约一小时前，@CuiMao 发文称「claude-opus-5-6」和「claude-sonnet-5-6」的模型字样已经在 Claude Code 2.1.354 版本里出现。外部搜索结果也显示有账号提到 Claude Code 2.1.354 出现模型 ID、AWS Bedrock 跨区域 ID 全部就位，属于发布前的版本号泄露信号。</p><div class="why"><b>WHY IT MATTERS</b>　这条信号的时间价值在于它早于官方发布约一小时：大型模型发布常先在客户端版本、云服务商配置里留下痕迹，再正式官宣。对关注发布节奏的读者，这类版本号泄露是判断「即将发布」的可观察线索；该信息来自社区帖子与外部搜索结果，已在事后由官方发布印证。</div></div>
+<div class="item"><div class="item-h"><a class="title" href="https://x.com/MrLarus/status/2135067205218050405" target="_blank" rel="noopener">Larus Canus：把夏日零食做成度假胜地的图像提示词 ↗</a><span class="badge">创作分享</span><span class="badge">@MrLarus</span><span class="item-meta">12-22 01:37</span></div>
+<p class="summary">@MrLarus 分享一组 AI 图像创作提示词：把水果放大、游客缩小，生成西瓜帆船、意式冰淇淋缆车、柠檬岛、桃子热气球等微缩度假场景，适用于旅行海报、夏季活动和美食广告，提示词附在帖文下方。他此前还用 Images2.6 做过「水果迷你假日世界」系列，风格一致。</p><div class="why"><b>WHY IT MATTERS</b>　这条内容展示了图像生成提示词的一种可复用思路——通过尺度反转（物体放大、人物缩小）把日常题材变成微缩场景，适合需要微缩景观视觉的海报与广告场景。属于创作方法分享，与当日模型发布主线无关，作为关注流里的实用内容保留。</div></div>
+</section>
+
+<section id="s3"><div class="sec-head"><span class="sec-num">03</span><h2>广告剔除、书签与通知</h2></div>
+<h3>引流与广告内容（已剔除）</h3>
+<div class="table-wrap"><table>
+<thead><tr><th>内容</th><th>作者 / 时间</th><th>处理</th></tr></thead>
+<tbody>
+<tr><td>免费领 Gemini Pro 一年 / GPT-6.3 Astra / Claude Ultra（chatgpt.site 域名）</td><td>@peng11_ai · 12-21 15:04</td><td>引流推广帖，已剔除。第三方域名，非官方渠道。</td></tr>
+<tr><td>8 张图让 AI 帮你搭建第一支 AI 团队</td><td>@AIFinderLab · 12-21 20:31</td><td>引流软文，已剔除。带「先收藏、今晚就折腾」话术。</td></tr>
+<tr><td>Explee 自动找客户并预约通话，送 $30</td><td>@AlexKataev · 12-21 19:34</td><td>标注「广告」，已剔除。</td></tr>
+<tr><td>用 AI 赚钱的 10 种方法（附提示词）</td><td>@Timojoy713 · 12-20 16:10</td><td>引流软文，已剔除。带「14 天见第一笔钱」话术。</td></tr>
+<tr><td>Multi-Agent 一定是 2027 年 AI 的主流范式</td><td>@miles_mazy · 12-20 16:20</td><td>个人观点，无论据；非本周期新增重点，不单列。</td></tr>
+</tbody></table></div>
+<h3>书签清单</h3>
+<div class="callout info"><span class="t">近三日无新增</span>书签页（/i/bookmarks 会 302 跳转到 /i/history）逐条用推文 ID（Snowflake）换算收藏时间核对，当前全量 <strong>8 条</strong>，最新一条为 @Lonely__MH「一个人的自媒体矩阵全线打通」（12-09 20:02），距今约 13 天，已超出近三日（12-19 起）窗口。其余书签为 12-04、11-26 及 10 月的多条，均为旧内容。故本期<strong>近三日无新增书签</strong>，不列旧书签充数。</div>
+<h3>通知</h3>
+<div class="callout info"><span class="t">无近三日新增 AI 要闻</span>通知页可见 3 条：一条是 @CuiMao 约 2 小时前的观点帖（谈 2027 年 AI 爆发与不同代际的机会），一条是「清茶里」12-02 的关注提醒，一条是 @数字生命卡兹克 12-01 的旧帖推送（谈 Agent 调度层的 @ 交互方式）。无实质 AI 产品新闻。</div>
+</section>
+
+<section id="s4"><div class="sec-head"><span class="sec-num">04</span><h2>方法说明</h2></div>
+<h3>数据来源与口径</h3>
+<p>来源为账号 AI老张 @linus8890 的 X 时间线，抓取顺序按 SOP：书签 → 为你推荐 → 正在关注 → 通知。抓取时点为 2026-12-22 04:00–04:05 CST；「为你推荐」与「正在关注」各滚动至页面底部后去重，分别得到 5 条与 10 条（含转帖合并）。时间戳由 tweet ID 经 Snowflake 换算为北京时间，即 <code>ts_ms = (id &gt;&gt; 22) + 1288834974657</code> 再按 Asia/Shanghai 格式化。热度为抓取瞬间快照，帖子互动数如实标注，不做估算。</p>
+<h3>核实与限制</h3>
+<p>今日重点做了外部核实：Claude Opus 5.6 / Sonnet 5.6 的发布、能力描述、免费版默认与额度翻倍条款，对照 Anthropic 官方新闻页（anthropic.com/news，发布日期 12-21）与官方发布详情页（anthropic.com/claude-opus-5-6-and-sonnet-5-6）确认；具体价格在财联社报道（cls.cn）中与官方「价格与前代持平」的表述一致。第 02 节的版本号泄露属社区信号，已由官方发布印证。推荐流中的「免费领会员」「AI 赚钱提示词」链接为第三方引流内容，已剔除，不建议点击。X 信息流为算法排序且持续刷新，本报告只覆盖抓取时点可见内容，可能遗漏此前发布但未出现在当次信息流中的帖子。所有内容均为外部信息，产品能力与价格请以 Anthropic 官方说明为准。</p>
+</section>
+
+<footer>
+<span>X 每日扫描 · 2026-12-22 · AI老张 @linus8890</span>
+<span class="mono">accent: #2563eb · base: 4px · breakpoint: 720px</span>
+</footer>
+</div></body></html>
